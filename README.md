@@ -1,28 +1,76 @@
 # NCC Sentiment Analyser
 
-Scrape social media and financial news, score the sentiment, and use machine learning to predict whether stock and commodity prices will rise or fall.
+Scrape financial text (news + Reddit), score its sentiment, and use machine
+learning to predict whether a stock's price will rise or fall the next day.
 
-Started in 2023 by Jasper Meyer and Harry Holt; revived in 2026.
+Started in 2023 by Jasper Meyer and Harry Holt; rebuilt in 2026.
+
+## What it does
+
+```
+prices (yfinance) ─┐
+                   ├─> feature table ─> next-day direction model ─> report
+news + Reddit ─> sentiment ─┘
+```
+
+1. **Prices** — daily OHLCV per ticker, turned into lagged, leak-free features
+   (returns, RSI, momentum vs moving averages, realised volatility).
+2. **Text** — headlines from free news RSS feeds (no API key) and, optionally,
+   Reddit posts mentioning each ticker (needs Reddit API credentials).
+3. **Sentiment** — VADER scores every item; scores are aggregated to one row
+   per ticker per day (mean, positive/negative share, volume).
+4. **Model** — a binary classifier predicts whether the next day closes up,
+   evaluated on a **chronological** split with walk-forward cross-validation
+   and compared against a majority-class baseline.
 
 ## Setup
 
 ```bash
-python -m venv .venv && source .venv/bin/activate
+python -m venv .venv
+.venv\Scripts\activate        # Windows;  source .venv/bin/activate on macOS/Linux
 pip install -r requirements.txt
-cp .env.example .env   # then fill in your own API credentials
+copy .env.example .env         # cp on macOS/Linux; fill in Reddit creds if using --reddit
 ```
 
-Credentials are read from `.env` (git-ignored) via `config.py`. Never commit real keys.
+## Run
 
-## Current components
+```bash
+# News sentiment + prices (no keys needed):
+python main.py --tickers AAPL MSFT NVDA --start 2023-01-01
 
-| File | Purpose | Status |
-|---|---|---|
-| `reddit_scraper.py` | Finds high-karma authors on finance subreddits | Working |
-| `authors_most_influential_posts.py` | Pulls those authors' top posts, filters for ticker mentions | Working |
-| `top_level_load.py` | Top-level comment loader | Working |
-| `twitter_scraper.py` | Pulls tweets for a user | Stub; X API now paid |
-| `nltk_testing.py` | VADER sentiment experiments | Prototype |
-| `sentiment_scores.py` | Sentiment scoring | Empty |
-| `retrieve_historical_data.py` | Price history, RSI, RandomForest baseline | Prototype |
-| `retrieve_option_dat.py` | Put/call ratio, open interest, implied volatility | Working |
+# Add Reddit (needs API creds in .env):
+python main.py --tickers TSLA --start 2024-01-01 --reddit
+
+# Linear model instead of random forest:
+python main.py --tickers AAPL --start 2023-01-01 --model logistic
+```
+
+Run the offline tests with `python tests/test_pipeline.py`.
+
+## A realistic expectation
+
+Predicting daily direction from public sentiment is genuinely hard. A holdout
+accuracy in the low-to-mid 50s% is a normal result — always read it against the
+baseline the model prints, not in isolation. News RSS only serves *recent*
+headlines, so sentiment history builds up as you run the collector over time
+(e.g. a daily scheduled job); prices back-fill fully from day one.
+
+## Layout
+
+| Path | Purpose |
+|---|---|
+| `ncc/prices.py`, `ncc/indicators.py` | Price download + technical features + target |
+| `ncc/news_source.py` | Free RSS news collector (replaces the old Twitter scraper) |
+| `ncc/reddit_source.py` | Reddit posts per ticker (API key) |
+| `ncc/sentiment.py` | VADER scoring + daily aggregation |
+| `ncc/features.py` | Join prices + sentiment into the model table |
+| `ncc/model.py` | Direction classifier, time-aware evaluation |
+| `ncc/pipeline.py`, `main.py` | Orchestration + CLI |
+| `reddit_scraper.py`, `retrieve_option_dat.py` | Original prototypes (karma ranking, options data) kept for reference |
+| `legacy/` | Superseded 2023 experiments |
+
+## Security
+
+Credentials load from `.env` (git-ignored) via `ncc/config.py`. Never commit real
+keys. `python test_credentials.py` checks whether the keys in your `.env`
+authenticate.

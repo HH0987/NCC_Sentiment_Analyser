@@ -1,5 +1,5 @@
 import tweepy
-from config import twitter_credentials
+from ncc.config import twitter_credentials
 
 # Get your Twitter API credentials from https://developer.twitter.com/en/apps
 sec_dict = twitter_credentials()

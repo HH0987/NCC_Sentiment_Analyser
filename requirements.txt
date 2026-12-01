@@ -1,6 +1,7 @@
 praw
 tweepy
 nltk
+vaderSentiment
 yfinance
 pandas
 numpy

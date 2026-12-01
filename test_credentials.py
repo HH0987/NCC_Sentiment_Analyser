@@ -6,7 +6,7 @@ Reads from .env only (nothing is committed or printed). Run locally:
 
 Reports OK / FAIL per service without echoing any secret values.
 """
-from config import reddit_credentials, twitter_credentials
+from ncc.config import reddit_credentials, twitter_credentials
 
 
 def test_reddit():

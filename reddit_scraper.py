@@ -2,7 +2,7 @@ import praw
 import json
 import pprint
 import itertools
-from config import reddit_credentials
+from ncc.config import reddit_credentials
 
 
 def extractRedditorsKarma(subreddit_names, post_limit, reddit):

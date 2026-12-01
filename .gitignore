@@ -174,3 +174,6 @@ secrets.py
 praw.ini
 *.pem
 *.key
+
+# Local data cache (accumulated scraped text)
+data_cache/*.csv

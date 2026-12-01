@@ -1,6 +1,6 @@
 import praw
 import json
-from config import reddit_credentials
+from ncc.config import reddit_credentials
 import pprint
 from nltk.sentiment.vader import SentimentIntensityAnalyzer
 from praw.models import MoreComments
