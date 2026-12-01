@@ -2,7 +2,7 @@ import praw
 import json
 import pprint
 import itertools
-from secretsj import secretsj
+from config import reddit_credentials
 
 
 def extractRedditorsKarma(subreddit_names, post_limit, reddit):
@@ -60,14 +60,13 @@ def extractRedditorsKarma(subreddit_names, post_limit, reddit):
 
 
 if __name__ == '__main__':
-    reddit_s = secretsj()
-    sec_dict = reddit_s.reddit_secrets()
+    sec_dict = reddit_credentials()
 
     # Create a Reddit instance
     reddit = praw.Reddit(
         client_id=sec_dict["CLIENT_ID"],
         client_secret=sec_dict["CLIENT_SECRET"],
-        user_agent=sec_dict["USERNAME"],
+        user_agent=sec_dict["USER_AGENT"],
         username=sec_dict["USERNAME"],
         password=sec_dict["PASSWORD"]
     )

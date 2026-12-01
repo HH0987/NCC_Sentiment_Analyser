@@ -1,0 +1,8 @@
+praw
+tweepy
+nltk
+yfinance
+pandas
+numpy
+scikit-learn
+python-dotenv

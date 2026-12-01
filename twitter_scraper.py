@@ -1,13 +1,12 @@
 import tweepy
-from secrets import secrets
+from config import twitter_credentials
 
 # Get your Twitter API credentials from https://developer.twitter.com/en/apps
-twit_s = secrets()
-sec_dict = twit_s.twitter_secrets()
+sec_dict = twitter_credentials()
 CONSUMER_KEY = sec_dict['API_KEY']
 CONSUMER_SECRET = sec_dict['API_SECRET']
-ACCESS_TOKEN = sec_dict['ACESS_TOKEN']
-ACCESS_TOKEN_SECRET = sec_dict['ACESS_SECRET']
+ACCESS_TOKEN = sec_dict['ACCESS_TOKEN']
+ACCESS_TOKEN_SECRET = sec_dict['ACCESS_SECRET']
 
 # Create a Tweepy API object
 auth = tweepy.OAuthHandler(CONSUMER_KEY, CONSUMER_SECRET)

@@ -1,6 +1,6 @@
 import praw
 import json
-from secretsj import secretsj
+from config import reddit_credentials
 import pprint
 from nltk.sentiment.vader import SentimentIntensityAnalyzer
 from praw.models import MoreComments
@@ -129,12 +129,11 @@ if __name__ == "__main__":
         company_tickers = json.loads(f.read())
 
     # Create a Reddit instance
-    reddit_s = secretsj()
-    sec_dict = reddit_s.reddit_secrets()
+    sec_dict = reddit_credentials()
     reddit = praw.Reddit(
         client_id=sec_dict["CLIENT_ID"],
         client_secret=sec_dict["CLIENT_SECRET"],
-        user_agent=sec_dict["USERNAME"],
+        user_agent=sec_dict["USER_AGENT"],
         username=sec_dict["USERNAME"],
         password=sec_dict["PASSWORD"]
     )

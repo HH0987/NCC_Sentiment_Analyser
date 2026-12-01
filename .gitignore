@@ -165,3 +165,12 @@ cython_debug/
 # Jasper Extras
 .idea
 secretsj.py
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+secretsj.py
+secrets.py
+praw.ini
+*.pem
+*.key
