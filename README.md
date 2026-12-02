@@ -43,7 +43,32 @@ python main.py --tickers TSLA --start 2024-01-01 --reddit
 
 # Linear model instead of random forest:
 python main.py --tickers AAPL --start 2023-01-01 --model logistic
+
+# Run the dislocation detector too:
+python main.py --tickers AAPL NVDA --start 2023-01-01 --dislocations
 ```
+
+## Dislocation detection
+
+`ncc/dislocation.py` finds days where the price move is large and poorly
+explained by sentiment and recent behaviour — candidate over-reactions.
+
+- **Unsupervised (noise/anomaly):** features are robust-scaled; **DBSCAN** flags
+  days it can't fit into any cluster (noise points), and a residual score flags
+  days whose return sits far from what a sentiment + momentum fit predicts.
+- **Supervised (reversion):** for flagged days, a **decision-tree / gradient-boosted**
+  classifier estimates whether the move mean-reverts over the next few days,
+  evaluated chronologically against the base reversion rate.
+
+Validated offline by injecting known shocks into synthetic series and checking
+recall (`tests/test_dislocation.py`).
+
+### What "good" looks like (and what it doesn't)
+
+Daily direction/reversion from public sentiment is near the limit of what's
+predictable. A few points above the base rate, holding up out-of-sample, is a
+real result. Any model here reporting ~98% accuracy is leaking the future into
+its features — treat that as a bug to find, not a win.
 
 Run the offline tests with `python tests/test_pipeline.py`.
 

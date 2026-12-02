@@ -18,6 +18,8 @@ def main():
     p.add_argument("--model", default="forest", choices=["forest", "logistic"])
     p.add_argument("--reddit", action="store_true", help="Also scrape Reddit (needs API creds in .env)")
     p.add_argument("--no-news", action="store_true", help="Skip news RSS")
+    p.add_argument("--dislocations", action="store_true",
+                   help="Run the dislocation detector (DBSCAN + reversion model) on the table")
     args = p.parse_args()
 
     table, report = run_pipeline(
@@ -39,6 +41,22 @@ def main():
             for name, imp in list(report.feature_importance.items())[:5]:
                 print(f"  {name:16s} {imp:.3f}")
     print("=" * 52)
+
+    if args.dislocations and table is not None and len(table) > 0:
+        from ncc.dislocation import analyse_dislocations
+
+        print("\nDislocation analysis (DBSCAN anomaly + reversion model):")
+        annotated, drep = analyse_dislocations(table)
+        if drep is None:
+            print("  Not enough flagged dislocations with known outcomes to evaluate yet.")
+        else:
+            print(drep.summary())
+        recent = annotated[annotated["dislocation"] == 1].tail(10)
+        if len(recent):
+            print("\nMost recent flagged dislocations:")
+            for _, r in recent.iterrows():
+                d = str(r["date"])[:10]
+                print(f"  {d}  {r['ticker']:6s} return={r['return_1d']:+.3f}  resid_z={r['resid_z']:+.2f}")
 
 
 if __name__ == "__main__":
