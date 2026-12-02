@@ -99,3 +99,12 @@ headlines, so sentiment history builds up as you run the collector over time
 Credentials load from `.env` (git-ignored) via `ncc/config.py`. Never commit real
 keys. `python test_credentials.py` checks whether the keys in your `.env`
 authenticate.
+
+## Trade cost model
+
+`ncc/costs.py` prices a trade's gross gap net of everything that eats it:
+spread (Abdi–Ranaldo estimate from daily H/L/C), square-root market impact,
+short borrow fees, SOFR-based financing, and Micro Russell 2000 (M2K) hedge
+costs + margin. It flags trades above 10% of ADV as unexecutable and gives the
+break-even gap (`breakeven_gap_bps`). Refresh margin, SOFR (100 − futures price)
+and per-name borrow rates from live sources before trusting outputs.
