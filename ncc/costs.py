@@ -30,16 +30,18 @@ M2K_MULTIPLIER = 5.0
 def abdi_ranaldo_spread(high: pd.Series, low: pd.Series, close: pd.Series, window: int = 21) -> pd.Series:
     """Rolling bid-ask spread estimate from daily close/high/low (Abdi & Ranaldo 2017).
 
-    Returns the *relative* spread (e.g. 0.004 = 40 bps). Two-day estimates that
-    come out negative are floored at zero before averaging, per the paper.
-    Daily-data estimators tend to overstate true effective spreads, so this is
-    deliberately conservative.
+    Returns the *relative* spread (e.g. 0.004 = 40 bps). Noisy when the true
+    spread is small next to daily volatility: on real large caps it reads about
+    17 bps where quoted spreads are a few bps. Treat it as an upper bound for
+    liquid names; it is more reliable for wide-spread small caps.
     """
     c = np.log(close)
     eta = (np.log(high) + np.log(low)) / 2.0
     s2 = 4.0 * (c - eta) * (c - eta.shift(-1))
-    s2 = s2.clip(lower=0.0)
-    return np.sqrt(s2.rolling(window, min_periods=max(5, window // 2)).mean())
+    # Average first, THEN floor at zero. Flooring each two-day value before
+    # averaging inflated large-cap estimates to ~80 bps on real S&P 500 data;
+    # this order gives ~17 bps. Still an overestimate below ~20 bps true spread.
+    return np.sqrt(s2.rolling(window, min_periods=max(5, window // 2)).mean().clip(lower=0.0))
 
 
 def sofr_rate_from_price(futures_price: float) -> float:
