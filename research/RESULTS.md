@@ -162,3 +162,30 @@ M4 volatility-managed market           +1.5   +1.4   -1.3 -0.45 +0.18   0.19  3/
 
 0 of 18 cleared the gate, so the 2023-2026 confirm period was not run and remains unseen. Validate (2011-14) and vault (2015-17) also unopened.
 Across both screens (36 strategy-periods) nothing with a published price-only basis earned a reliable return after costs and a one-day delay in liquid US stocks.
+
+# 113-strategy battery (3 Dec 2026, PREREG4.md)
+
+Screen 1 (2005-10, local): 5 of 113 had net alpha t >= 1.5. Screen 2 (2018-22, GitHub Actions): 2 of 113. About 8 expected by luck in each.
+No strategy cleared both, so nothing was promoted and the 2023-26 confirm period was not run. Full tables: out/b100_screen1.csv, out/b100_screen2.csv.
+
+Both screens positive alpha: 21 of 113; both negative: 56; correlation of t across screens: 0.91
+Largest combined t: 3.35. With 113 tries, about 3.3 is needed to rule out luck.
+
+| Strategy | 2005-10 alpha %/yr (t) | 2018-22 alpha %/yr (t) | Combined t |
+|---|---|---|---|
+| D09 low price | +17.0 (4.31) | +2.8 (0.43) | 3.35 |
+| G12 market: step aside on volatility spike | +5.2 (1.15) | +9.9 (2.00) | 2.23 |
+| F06 market: day before a holiday | +2.5 (1.47) | +1.7 (1.30) | 1.96 |
+| G14 market: up over 1 month | +6.4 (1.38) | +6.6 (1.38) | 1.96 |
+| G16 market: low stock dispersion | +7.6 (1.72) | +3.2 (0.84) | 1.81 |
+| G09 market: breadth improving | +2.2 (0.45) | +8.6 (2.05) | 1.77 |
+| H04 momentum, off in bear markets | +6.8 (1.47) | +7.8 (0.87) | 1.65 |
+| G10 market: more new highs than lows | +7.2 (1.50) | +4.4 (0.83) | 1.65 |
+| A06 momentum, constant risk | +4.0 (0.69) | +6.2 (1.09) | 1.26 |
+| D01 illiquid over liquid (Amihud) | +3.0 (0.85) | +4.3 (0.87) | 1.22 |
+| C11 low volatility of volatility | +2.2 (0.47) | +5.6 (1.10) | 1.12 |
+| F04 market: skip Mondays | +3.6 (0.71) | +3.5 (0.79) | 1.06 |
+
+D09 low price: {'alpha': 0.17, 't': 4.311, 'alpha2': 0.028, 't2': 0.431}  E04: {'t': 2.8, 't2': -1.7}
+
+Low price (t = 4.31 in screen 1) is a survivorship artefact: cheap stocks that survived 2008 rebounded, the ones that died are missing. It did not repeat.
