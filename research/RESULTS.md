@@ -47,3 +47,21 @@ Returns are hedged, per 5-day trade, before ~100 bps round-trip cost.
 | X1 (exploratory) Weekly snap-back, buy worst 10% on stressed days | +53 bps per trade, t = 2.11, positive every year, +41 a day late | Below cost |
 
 Nothing met its pass mark, so nothing was promoted to the validate set. Validate (2011-14) and vault (2015-17) remain unopened.
+
+# Cost check by liquidity band, explore set 2005-2010 (3 Dec 2026, exploratory)
+
+Weekly snap-back: buy the worst tenth by prior 5-day move on stressed days (VIX >= 25), enter next open, hold 5 days, hedged within band. bps per trade.
+
+| Daily $ volume | Spread estimate | Gross | t | One day late | Calm days |
+|---|---|---|---|---|---|
+| $0.5-2M | 109 | +71 | 2.82 | +52 | +16 |
+| $2-5M | 67 | +28 | 1.05 | +20 | -6 |
+| $5-20M | 23 | +35 | 1.28 | +28 | +4 |
+| $20-100M | below estimator resolution | +83 | 2.89 | +62 | -9 |
+| $100M+ | 8 | +116 | 3.39 | +88 | -6 |
+
+Liquid names ($20M+ a day) combined: +94 bps, t = 3.13. By year: 2007 +142, 2008 +151, 2009 +61, 2010 +44. Excluding 2008: +66, t = 2.60.
+Individual trades: 52% win rate, median +32 bps, worst 1% of trades -24%.
+
+Caveats: survivors-only data. If 1.2% of these trades were really companies that died (-80%) and are missing, the edge is zero; 2008 makes that plausible.
+Exploratory, not a result. Validate and vault unopened.
