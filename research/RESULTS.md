@@ -5,8 +5,8 @@ Run: `python research/real_data_tests.py <sp500_csv> <djia_csv> <vix_csv>`. Pass
 
 | Test | Result | Verdict |
 |---|---|---|
-| T1 Snap-back return rises with VIX, S&P 2013-18 | slope t = -0.85 | FAIL |
-| T1 Snap-back return rises with VIX, DJIA 2006-17 | slope t = 2.20, placebo p = 0.000; 8.7 bps/day when VIX >= 20, break-even cost 3 bps per $ traded | PASS (but about break-even after costs) |
+| T1 Snap-back return rises with VIX, S&P 2013-18 | slope t = -0.57 | FAIL |
+| T1 Snap-back return rises with VIX, DJIA 2006-17 | slope t = 1.84 after data fixes (was 2.20); 7.7 bps/day when VIX >= 20, almost all from 2008-09 | FAIL (narrowly; right direction, not robust) |
 | T2 Fading 3-sigma moves, next-open entry | No fade. Large moves kept going: DJIA drops fell a further 14 bps next day (t = -2.2) | FAIL |
 | T2 Fade stronger on stressed days | Not significant in either panel | FAIL |
 | T3 Direction model vs majority baseline (120 stocks, unseen days) | lift -0.57 pts | FAIL |
@@ -16,3 +16,18 @@ Run: `python research/real_data_tests.py <sp500_csv> <djia_csv> <vix_csv>`. Pass
 
 Not tested (no data reachable): cash-need fade, repo signals, small caps, delisted companies, borrow costs.
 Limits: large caps, survivors only, no news filter.
+
+## Review of the tests themselves (same day)
+
+Bugs found and fixed:
+- Price files are not adjusted for splits and spin-offs (DISCA 2-for-1, EBAY/PayPal, NiSource, Baxter). Mask tightened from 40% to 20% daily moves.
+- DJIA file has 149 open prices outside the day's high-low range. Masked.
+- Effect: the single T1 pass dropped below its pass mark. Other verdicts unchanged.
+
+Weaknesses not yet fixed:
+- T3 used one train/test split. Across three splits the lift was +0.73, +0.24 and -0.57 points: unstable, no reliable edge.
+- T2 and T5 have no placebo run. T5 flags use whole-sample fitting (look-ahead) and tiny per-stock test sets.
+- T2 reports 18 cells per dataset; a few |t| > 2 are expected by chance. "Moves continue" holds only for Dow calm days.
+- T6 pass mark assumes true large-cap spreads of a few bps; not checked against quote data.
+- The earlier synthetic spread test allowed 0.4x-2.5x error and only tested wide spreads, which is why the estimator bug got through.
+- Survivors only in both datasets.

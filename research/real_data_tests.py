@@ -38,8 +38,13 @@ def load_panel(path):
     # drop tickers with thin history, and mask split-like artefacts
     keep = wide["close"].notna().mean() > 0.95
     wide = {k: v.loc[:, keep] for k, v in wide.items()}
+    # Data bugs found on review: these mirrors are NOT adjusted for splits and
+    # spin-offs (e.g. DISCA 2-for-1, EBAY/PayPal), and the DJIA file has ~150 open
+    # prints outside the day's high-low range. Mask both.
+    o, h, l = wide["open"], wide["high"], wide["low"]
+    wide["open"] = o.mask((o > h * 1.0001) | (o < l * 0.9999) | (h < l))
     ret = wide["close"].pct_change()
-    bad = (ret.abs() > 0.40)
+    bad = (ret.abs() > 0.20)
     return wide, ret.mask(bad), int(bad.sum().sum())
 
 
