@@ -189,3 +189,18 @@ Largest combined t: 3.35. With 113 tries, about 3.3 is needed to rule out luck.
 D09 low price: {'alpha': 0.17, 't': 4.311, 'alpha2': 0.028, 't2': 0.431}  E04: {'t': 2.8, 't2': -1.7}
 
 Low price (t = 4.31 in screen 1) is a survivorship artefact: cheap stocks that survived 2008 rebounded, the ones that died are missing. It did not repeat.
+
+# Risk-on market rule on unseen data (3 Dec 2026, PREREG5.md)
+
+Five calm-or-rising signals averaged into one position, traded a day late. Validate (2011-14) and vault (2015-17) opened once for this.
+
+| Period | Rule %/yr | Buy-hold %/yr | Alpha %/yr | t | Sharpe rule vs hold | Worst drawdown rule vs hold | Avg invested |
+|---|---|---|---|---|---|---|---|
+| 2011-14 | +5.4 | +13.4 | -1.3 | -0.47 | 0.49 vs 0.72 | -17% vs -26% | 69% |
+| 2015-17 | +3.6 | +8.9 | -0.2 | -0.08 | 0.49 vs 0.60 | -13% vs -25% | 57% |
+| Same positions on SPY, 2011-14 / 2015-17 | +7.9 / +5.8 | +15.4 / +11.4 | +0.3 / +1.1 | 0.12 / 0.63 | | -12% vs -19% / -7% vs -13% | |
+
+FAIL. Alpha is not positive in every period (required), so the outcome is already decided.
+The 2023-26 run was therefore not made: it could not change the verdict, and leaving it unseen keeps one clean period for the filing-based ideas.
+What the rule does: it holds about 60% of the market and gets about 60% of the return and of the drawdown. That is lower risk, not edge.
+Price-and-volume strategies are closed for this project. Validate and vault are now spent for market-timing ideas.
