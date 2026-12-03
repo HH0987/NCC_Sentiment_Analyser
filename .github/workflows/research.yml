@@ -21,7 +21,9 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "battery" ]; then
+          if [ "$job" = "battery100" ]; then
+            python research/battery100_fresh.py 2>&1 | tee research/out/battery100_fresh.txt
+          elif [ "$job" = "battery" ]; then
             python research/battery_fresh.py 2>&1 | tee research/out/battery_fresh.txt
           else
             python research/funding_tests.py --fetch --out research/out 2>&1 | tee research/out/run_log.txt

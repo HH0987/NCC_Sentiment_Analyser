@@ -1,1 +1,1 @@
-battery requested 2026-12-03T13:35Z: PREREG3 amendment 1
+battery100 requested 2026-12-03T15:11Z: PREREG4 screen 2 + confirm

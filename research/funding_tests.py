@@ -93,7 +93,7 @@ def fetch_prices(tickers):
                 continue
             for t in chunk:
                 try:
-                    x = d[ysym[t]][["Open", "Close", "Volume"]].dropna(how="all")
+                    x = d[ysym[t]][["Open", "High", "Low", "Close", "Volume"]].dropna(how="all")
                     if x["Close"].notna().sum() >= 60:
                         got[t] = x
                     else:
@@ -109,8 +109,11 @@ def fetch_prices(tickers):
     O = pd.DataFrame({t: x["Open"] for t, x in got.items()})
     C = pd.DataFrame({t: x["Close"] for t, x in got.items()})
     V = pd.DataFrame({t: x["Volume"] for t, x in got.items()})
-    for f in (O, C, V):
+    Hi = pd.DataFrame({t: x["High"] for t, x in got.items()})
+    Lo = pd.DataFrame({t: x["Low"] for t, x in got.items()})
+    for f in (O, C, V, Hi, Lo):
         f.index = pd.to_datetime(f.index).tz_localize(None)
+    fetch_prices.high_low = (Hi, Lo)
     return O, C, V, sorted(todo)
 
 
