@@ -1,0 +1,28 @@
+name: research-run
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['research/run_request.txt']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pandas numpy requests yfinance
+      - name: Run pre-registered tests
+        run: python research/funding_tests.py --fetch --out research/out 2>&1 | tee research/out_log.txt
+      - name: Save results to the repo
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/out research/public_data research/attempts.csv research/out_log.txt || true
+          git commit -m "Research run results (automated)" || echo "nothing to commit"
+          git push
