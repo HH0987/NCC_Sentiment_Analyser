@@ -15,3 +15,7 @@ when_utc,stage,hypothesis,spec,events,mean_bps,t,passed
 2026-12-03T12:57:42,explore,X4,liquid losers decile VIX>=22 hold5,596,48.9,2.30,exploratory
 2026-12-03T12:58:22,explore,X5,liquid losers decile beta-matched hedge VIX>=20 hold5,714,24.1,1.61,exploratory
 2026-12-03T12:58:22,explore,X5,liquid losers decile beta-matched hedge VIX>=25 hold5,390,65.5,2.67,exploratory
+2026-12-03T13:17:45,fresh2018,L1,"liquid losers decile, VIX>=25, beta-matched, hold5, 2018+",372,45.8,1.68,False
+2026-12-03T13:17:45,fresh2018,F1a,"same trade, funding flag on, VIX<25",194,0.9,0.07,False
+2026-12-03T13:17:45,fresh2018,F1b,"same trade, VIX>=25, funding on",18,228.7,1.11,False
+2026-12-03T13:17:45,fresh2018,F2,"same trade, quarter-end window",175,26.3,1.21,info
