@@ -28,3 +28,14 @@ M1 hold the market overnight only. M2 turn of the month (last day + first three)
 - Stage B pass: net alpha t >= 2.0 and net return positive in at least 3 of 4 years.
 - 18 strategies are screened, so about one false gate-pass is expected by chance in Stage A; Stage B is the real test.
 - Known bias: survivors-only data flatters anything that buys losers or weak companies (S4, S5) and penalises anything that shorts them.
+
+## Stage A result (3 Dec 2026)
+0 of 18 cleared the gate on 2005-2010. Validate was not opened. Table in RESULTS.md.
+
+## Amendment 1 (3 Dec 2026, written before the run below)
+2005-2010 is a hard window for this list: the 2009 junk rally broke momentum and low-risk strategies, and survivors-only data punishes shorting weak companies.
+The same 18 strategies, unchanged, are therefore screened on a second, independent sample with less survivorship bias (Yahoo data, past and present S&P 500 members):
+- Screen: 2018-2022. Gate: net alpha t >= 2.0 and net return positive in at least 3 of 5 years.
+- Confirm: 2023-2026, run automatically and only for strategies that clear the screen. Pass: net alpha t >= 2.0 and positive in at least 3 of 4 years.
+This is a second screen of 18, so one more false gate-pass is expected by chance; the confirm period is the test.
+The 2018+ data was used once before, for the snap-back and funding tests only.

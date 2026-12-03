@@ -20,7 +20,12 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p research/out
-          python research/funding_tests.py --fetch --out research/out 2>&1 | tee research/out/run_log.txt
+          job=$(cut -d' ' -f1 research/run_request.txt)
+          if [ "$job" = "battery" ]; then
+            python research/battery_fresh.py 2>&1 | tee research/out/battery_fresh.txt
+          else
+            python research/funding_tests.py --fetch --out research/out 2>&1 | tee research/out/run_log.txt
+          fi
       - name: Save results to the repo
         if: always()
         run: |

@@ -101,3 +101,33 @@ Verdict: real in the 2007-08 crisis, largely market rebound after that. Not a st
 Reading: the snap-back has the right sign in every year with enough stressed days, on data it had never seen, but it did not clear the bar set in advance, and the missing 117 tickers bias it upward. Per PREREG2 it is closed as a stand-alone strategy.
 The funding-stress trigger, as defined, carries no information for this trade.
 The first run failed before fetching data (FRED unreachable from the runner); Amendment 1 changed sources only.
+
+# Battery of 18 published strategies, explore 2005-2010 (3 Dec 2026, PREREG3.md)
+
+Liquid stocks ($20M+ a day). % a year; alpha is net of costs with market exposure removed. Gate: t >= 2.0 and 4 of 6 years positive.
+
+```
+STAGE explore 2005-01-01..2010-12-31  universe 716/day
+
+strategy                              gross    net  alpha     t  beta Sh.net  yrs+  maxDD turn/d  gate  net % by year
+S1 momentum 12-1                       -5.3   -6.9   -4.5 -0.48 -0.26  -0.29  3/6     -71   0.05  fail  05:+8 06:-13 07:+35 08:-16 09:-60 10:+4
+S2 momentum 12-7                       +1.2   -0.8   -0.5 -0.08 -0.03  -0.05  3/6     -51   0.06  fail  05:+7 06:-10 07:+14 08:-5 09:-27 10:+17
+S3 momentum, constant risk             +5.3   +3.9   +4.0  0.69 -0.01   0.29  3/6     -31   0.04  fail  05:+12 06:-10 07:+36 08:-4 09:-15 10:+4
+S4 reversal 1 month                    -0.0   -4.0   -5.9 -0.82 +0.21  -0.19  3/6     -53   0.14  fail  05:+1 06:-2 07:-36 08:-3 09:+12 10:+5
+S5 reversal 1 week                    +14.9   -0.4   -1.5 -0.27 +0.12  -0.02  3/6     -32   0.59  fail  05:-4 06:-8 07:-7 08:+10 09:+6 10:+2
+S6 low volatility                     -15.1  -16.0   -8.3 -1.59 -0.85  -0.59  1/6     -70   0.02  fail  05:-17 06:-8 07:-17 08:+15 09:-49 10:-21
+S7 betting against beta                -6.4   -7.4   -8.9 -1.26 +0.17  -0.37  1/6     -64   0.03  fail  05:-1 06:+24 07:-14 08:-45 09:-7 10:-1
+S8 low specific volatility             -6.6   -9.1   -3.2 -0.70 -0.65  -0.43  1/6     -60   0.08  fail  05:+0 06:-9 07:-6 08:+12 09:-38 10:-14
+S9 avoid lottery stocks (MAX)          -9.8  -12.9   -6.3 -1.34 -0.72  -0.55  1/6     -62   0.11  fail  05:-10 06:-7 07:-11 08:+2 09:-39 10:-13
+S10 near 52-week high                  -9.5  -11.7   -5.7 -0.82 -0.65  -0.48  2/6     -76   0.07  fail  05:+5 06:-6 07:+33 08:-4 09:-78 10:-20
+S11 high-volume premium                -1.1  -13.4  -14.2 -3.91 +0.09  -1.36  1/6     -57   0.47  fail  05:-9 06:-22 07:-16 08:+7 09:-22 10:-19
+S12 drift after news-like days         +7.7   -0.6   -0.9 -0.16 +0.04  -0.04  5/6     -34   0.31  fail  05:+1 06:+0 07:+5 08:-31 09:+19 10:+3
+S13 overnight winners overnight       +34.0  -60.0  -60.0 -18.74 -0.01  -8.00  0/6     -97   3.73  fail  05:-34 06:-66 07:-69 08:-51 09:-61 10:-79
+S14 fade opening gap (optimistic)     +37.7  +24.6  +25.2  2.80 -0.07   1.44  3/6     -21   0.52  fail  05:+0 06:-14 07:+70 08:+89 09:-5 10:+6
+M1 market overnight only               +6.7   +2.0   -0.6 -0.15 +0.28   0.15  5/6     -34   2.00  fail  05:+6 06:+7 07:+11 08:-25 09:+5 10:+7
+M2 turn of the month                   +3.7   +3.4   +1.8  0.48 +0.17   0.30  5/6     -25   0.10  fail  05:+3 06:+4 07:+0 08:-16 09:+11 10:+18
+M3 200-day trend filter                +4.3   +4.2   +1.8  0.37 +0.26   0.30  4/6     -32   0.04  fail  05:+8 06:+5 07:-10 08:-6 09:+25 10:+3
+M4 volatility-managed market           +6.4   +6.3   +4.6  1.65 +0.19   0.69  4/6     -17   0.03  fail  05:+0 06:+13 07:+5 08:-9 09:+8 10:+22
+```
+
+0 of 18 cleared the gate. Nearest: S14 gap fade (t = 2.80 but all of it in 2007-08, and it assumes trading at the opening print) and M4 volatility-managed market (t = 1.65). Validate not opened.

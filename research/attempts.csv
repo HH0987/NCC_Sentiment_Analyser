@@ -19,3 +19,39 @@ when_utc,stage,hypothesis,spec,events,mean_bps,t,passed
 2026-12-03T13:17:45,fresh2018,F1a,"same trade, funding flag on, VIX<25",194,0.9,0.07,False
 2026-12-03T13:17:45,fresh2018,F1b,"same trade, VIX>=25, funding on",18,228.7,1.11,False
 2026-12-03T13:17:45,fresh2018,F2,"same trade, quarter-end window",175,26.3,1.21,info
+2026-12-03T13:34:38,battery-explore,S1,S1 momentum 12-1 (net alpha %/yr in mean_bps col),,-4.5,-0.48,False
+2026-12-03T13:34:38,battery-explore,S2,S2 momentum 12-7 (net alpha %/yr in mean_bps col),,-0.5,-0.08,False
+2026-12-03T13:34:38,battery-explore,S3,"S3 momentum, constant risk (net alpha %/yr in mean_bps col)",,4.0,0.69,False
+2026-12-03T13:34:38,battery-explore,S4,S4 reversal 1 month (net alpha %/yr in mean_bps col),,-5.9,-0.82,False
+2026-12-03T13:34:38,battery-explore,S5,S5 reversal 1 week (net alpha %/yr in mean_bps col),,-1.5,-0.27,False
+2026-12-03T13:34:38,battery-explore,S6,S6 low volatility (net alpha %/yr in mean_bps col),,-8.3,-1.59,False
+2026-12-03T13:34:38,battery-explore,S7,S7 betting against beta (net alpha %/yr in mean_bps col),,-8.9,-1.26,False
+2026-12-03T13:34:38,battery-explore,S8,S8 low specific volatility (net alpha %/yr in mean_bps col),,-3.2,-0.70,False
+2026-12-03T13:34:38,battery-explore,S9,S9 avoid lottery stocks (MAX) (net alpha %/yr in mean_bps col),,-6.3,-1.34,False
+2026-12-03T13:34:38,battery-explore,S10,S10 near 52-week high (net alpha %/yr in mean_bps col),,-5.7,-0.82,False
+2026-12-03T13:34:38,battery-explore,S11,S11 high-volume premium (net alpha %/yr in mean_bps col),,-14.2,-3.91,False
+2026-12-03T13:34:38,battery-explore,S12,S12 drift after news-like days (net alpha %/yr in mean_bps col),,-0.9,-0.16,False
+2026-12-03T13:34:38,battery-explore,S13,S13 overnight winners overnight (net alpha %/yr in mean_bps col),,-60.0,-18.74,False
+2026-12-03T13:34:38,battery-explore,S14,S14 fade opening gap (optimistic) (net alpha %/yr in mean_bps col),,25.2,2.80,False
+2026-12-03T13:34:38,battery-explore,M1,M1 market overnight only (net alpha %/yr in mean_bps col),,-0.6,-0.15,False
+2026-12-03T13:34:38,battery-explore,M2,M2 turn of the month (net alpha %/yr in mean_bps col),,1.8,0.48,False
+2026-12-03T13:34:38,battery-explore,M3,M3 200-day trend filter (net alpha %/yr in mean_bps col),,1.8,0.37,False
+2026-12-03T13:34:38,battery-explore,M4,M4 volatility-managed market (net alpha %/yr in mean_bps col),,4.6,1.65,False
+2026-12-03T13:35:52,battery-explore,S1,S1 momentum 12-1 (net alpha %/yr in mean_bps col),,-4.5,-0.48,False
+2026-12-03T13:35:52,battery-explore,S2,S2 momentum 12-7 (net alpha %/yr in mean_bps col),,-0.5,-0.08,False
+2026-12-03T13:35:52,battery-explore,S3,"S3 momentum, constant risk (net alpha %/yr in mean_bps col)",,4.0,0.69,False
+2026-12-03T13:35:52,battery-explore,S4,S4 reversal 1 month (net alpha %/yr in mean_bps col),,-5.9,-0.82,False
+2026-12-03T13:35:52,battery-explore,S5,S5 reversal 1 week (net alpha %/yr in mean_bps col),,-1.5,-0.27,False
+2026-12-03T13:35:52,battery-explore,S6,S6 low volatility (net alpha %/yr in mean_bps col),,-8.3,-1.59,False
+2026-12-03T13:35:52,battery-explore,S7,S7 betting against beta (net alpha %/yr in mean_bps col),,-8.9,-1.26,False
+2026-12-03T13:35:52,battery-explore,S8,S8 low specific volatility (net alpha %/yr in mean_bps col),,-3.2,-0.70,False
+2026-12-03T13:35:52,battery-explore,S9,S9 avoid lottery stocks (MAX) (net alpha %/yr in mean_bps col),,-6.3,-1.34,False
+2026-12-03T13:35:52,battery-explore,S10,S10 near 52-week high (net alpha %/yr in mean_bps col),,-5.7,-0.82,False
+2026-12-03T13:35:52,battery-explore,S11,S11 high-volume premium (net alpha %/yr in mean_bps col),,-14.2,-3.91,False
+2026-12-03T13:35:52,battery-explore,S12,S12 drift after news-like days (net alpha %/yr in mean_bps col),,-0.9,-0.16,False
+2026-12-03T13:35:52,battery-explore,S13,S13 overnight winners overnight (net alpha %/yr in mean_bps col),,-60.0,-18.74,False
+2026-12-03T13:35:52,battery-explore,S14,S14 fade opening gap (optimistic) (net alpha %/yr in mean_bps col),,25.2,2.80,False
+2026-12-03T13:35:52,battery-explore,M1,M1 market overnight only (net alpha %/yr in mean_bps col),,-0.6,-0.15,False
+2026-12-03T13:35:52,battery-explore,M2,M2 turn of the month (net alpha %/yr in mean_bps col),,1.8,0.48,False
+2026-12-03T13:35:52,battery-explore,M3,M3 200-day trend filter (net alpha %/yr in mean_bps col),,1.8,0.37,False
+2026-12-03T13:35:52,battery-explore,M4,M4 volatility-managed market (net alpha %/yr in mean_bps col),,4.6,1.65,False

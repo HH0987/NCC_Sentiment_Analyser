@@ -12,7 +12,9 @@ import numpy as np
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SPLITS = {"explore": ("2005-01-01", "2010-12-31"), "validate": ("2011-01-01", "2014-12-31")}
+SPLITS = {"explore": ("2005-01-01", "2010-12-31"), "validate": ("2011-01-01", "2014-12-31"),
+          "fresh_screen": ("2018-01-01", "2022-12-31"), "fresh_confirm": ("2023-01-01", "2026-12-31")}
+MIN_YEARS = {"explore": 4, "validate": 3, "fresh_screen": 3, "fresh_confirm": 3}
 C_STOCK, C_INDEX, BORROW = 0.0010, 0.0001, 0.005 / 252
 
 
@@ -39,7 +41,7 @@ class Data:
         self.mkt = self.ret.where(self.uni).mean(axis=1)
         idx = self.C.index
         m = pd.Series(idx.month, index=idx)
-        self.month_end = (m != m.shift(-1)).to_numpy()
+        self.month_end = (m != m.shift(-1)).to_numpy().copy()
         self.month_end[-1] = False
 
     def monthly(self, sig):
@@ -147,7 +149,7 @@ def strategies(d):
 
 
 def report(name, g, n, turn, mkt, period, min_years):
-    g, n, turn, mk = (s.loc[period[0]:period[1]] for s in (g, n, turn, mkt))
+    g, n, turn, mk = (s.loc[period[0]:period[1]].fillna(0.0) for s in (g, n, turn, mkt))
     X = np.column_stack([np.ones(len(mk)), mk.fillna(0).to_numpy()])
     b = np.linalg.lstsq(X, n.to_numpy(), rcond=None)[0]
     alpha = n.to_numpy() - b[1] * mk.fillna(0).to_numpy()
@@ -171,7 +173,7 @@ def main(cache, stage, only=None, frames=None):
     for name, (g, n, t) in strategies(d).items():
         if only and name.split()[0] not in only:
             continue
-        res.append(report(name, g, n, t, d.mkt, period, 4 if stage == "explore" else 3))
+        res.append(report(name, g, n, t, d.mkt, period, MIN_YEARS[stage]))
     print(f"STAGE {stage} {period[0]}..{period[1]}  universe {int(d.uni.loc[period[0]:period[1]].sum(axis=1).median())}/day\n")
     print(f"{'strategy':36s} {'gross':>6s} {'net':>6s} {'alpha':>6s} {'t':>5s} {'beta':>5s} {'Sh.net':>6s} {'yrs+':>5s} {'maxDD':>6s} {'turn/d':>6s}  gate  net % by year")
     for r in res:
@@ -189,7 +191,7 @@ def main(cache, stage, only=None, frames=None):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("cache")
-    ap.add_argument("--stage", choices=list(SPLITS), default="explore")
+    ap.add_argument("--stage", choices=["explore", "validate"], default="explore")
     ap.add_argument("--only", default="")
     a = ap.parse_args()
     if a.stage == "validate" and not a.only:
