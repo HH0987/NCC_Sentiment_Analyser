@@ -10,3 +10,8 @@ when_utc,stage,hypothesis,spec,events,mean_bps,t,passed
 2026-12-03T12:46:00,explore,X2,"weekly reversal losers decile, band $5-20M, VIX>=25",390,35.4,1.28,exploratory
 2026-12-03T12:46:04,explore,X2,"weekly reversal losers decile, band $20-100M, VIX>=25",390,83.4,2.89,exploratory
 2026-12-03T12:46:08,explore,X2,"weekly reversal losers decile, band $100M+, VIX>=25",390,116.2,3.39,exploratory
+2026-12-03T12:56:55,explore,X3,liquid $20M+ losers decile VIX>=25 hold5: kill-tests,30091,95.3,3.13,exploratory
+2026-12-03T12:57:42,explore,X4,liquid losers decile VIX>=20 hold5,714,38.9,2.12,exploratory
+2026-12-03T12:57:42,explore,X4,liquid losers decile VIX>=22 hold5,596,48.9,2.30,exploratory
+2026-12-03T12:58:22,explore,X5,liquid losers decile beta-matched hedge VIX>=20 hold5,714,24.1,1.61,exploratory
+2026-12-03T12:58:22,explore,X5,liquid losers decile beta-matched hedge VIX>=25 hold5,390,65.5,2.67,exploratory

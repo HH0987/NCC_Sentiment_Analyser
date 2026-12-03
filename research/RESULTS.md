@@ -65,3 +65,24 @@ Individual trades: 52% win rate, median +32 bps, worst 1% of trades -24%.
 
 Caveats: survivors-only data. If 1.2% of these trades were really companies that died (-80%) and are missing, the edge is zero; 2008 makes that plausible.
 Exploratory, not a result. Validate and vault unopened.
+
+# Kill-tests on the liquid snap-back, explore set 2005-2010 (3 Dec 2026, exploratory)
+
+Rule: stocks trading $20M+ a day; buy the worst tenth by prior 5-day hedged move when VIX >= 25; next open in, close out after 5 days; hedged vs the universe. Code: `liquid_snapback.py`, `liquid_gradient.py`.
+
+| Test | Result | Reading |
+|---|---|---|
+| Base (reproduced) | +95 bps, t = 3.13, 390 days; one day late +68 | as before |
+| K1 Random names, same days | 0 bps, 95% range -8 to +7 | selection matters, not just the days |
+| K2 Stress calendar shifted in time | null +18 bps, 95% range -6 to +52; real beats all 2,000 shifts | stress timing matters |
+| K3 Planted +50 bps | recovered +56 | harness measures correctly |
+| K4 Market-rebound check | losers carry 0.40 extra beta; +223 bps when the market rose over the hold, -70 when it fell | partly a geared bet on the rebound |
+| K5 Survivorship | zero edge if 1.2% of trades were missing companies that lost 80% | unresolved |
+| K6 One number per week | +86 bps, t = 3.57, 69% of 105 weeks positive | not a clustering artefact |
+| VIX gradient | <20: ~0; 20-25: -29 (t = -2.4); 25-30: +62; 30-40: +78; 40+: +152 | switches on only above 25 |
+| Beta-matched hedge, VIX >= 25 | +65 bps, t = 2.67; by year 2007 +115, 2008 +144, 2009 +24, 2010 -5 | after a proper hedge the edge is 2007-08 only |
+
+Power of the unseen sets (VIX calendar only, no returns read): validate has 101 stressed days, 96 of them in 2011, and can detect about 120 bps at t = 2. Vault has 27 days.
+The beta-matched edge outside 2007-08 is 0-25 bps. Validate cannot confirm or kill an effect that size, so it was NOT run. Validate and vault remain unopened.
+
+Verdict: real in the 2007-08 crisis, largely market rebound after that. Not a strategy yet.
