@@ -86,3 +86,18 @@ Power of the unseen sets (VIX calendar only, no returns read): validate has 101 
 The beta-matched edge outside 2007-08 is 0-25 bps. Validate cannot confirm or kill an effect that size, so it was NOT run. Validate and vault remain unopened.
 
 Verdict: real in the 2007-08 crisis, largely market rebound after that. Not a strategy yet.
+
+# Fresh-data tests, 2018 to Dec 2026 (3 Dec 2026, pre-registered in PREREG2.md, run once on GitHub Actions)
+
+591 of 708 past and present S&P 500 members downloaded; 117 unavailable (survivorship hole, flatters buying losers). Full table: `out/funding_results.md`.
+
+| Hypothesis | Result | Verdict |
+|---|---|---|
+| L1 Liquid snap-back on VIX >= 25 days, properly hedged | +46 bps, t = 1.68 (needed 2.0); one day late +33; 2020 +72, 2021 +15, 2022 +12, 2025 +64, 2026 +159 | FAIL (on significance) |
+| F1a Funding stress as a trigger when VIX < 25 | +1 bps, t = 0.07 | FAIL |
+| F1b Funding stress adds to VIX stress | only 18 such days (needed 20) | FAIL (untestable) |
+| F2 Quarter-end window (info) | +26 vs +12 bps on other days, t = 1.21 | nothing |
+
+Reading: the snap-back has the right sign in every year with enough stressed days, on data it had never seen, but it did not clear the bar set in advance, and the missing 117 tickers bias it upward. Per PREREG2 it is closed as a stand-alone strategy.
+The funding-stress trigger, as defined, carries no information for this trade.
+The first run failed before fetching data (FRED unreachable from the runner); Amendment 1 changed sources only.
