@@ -31,3 +31,19 @@ Weaknesses not yet fixed:
 - T6 pass mark assumes true large-cap spreads of a few bps; not checked against quote data.
 - The earlier synthetic spread test allowed 0.4x-2.5x error and only tested wide spreads, which is why the estimator bug got through.
 - Survivors only in both datasets.
+
+# Small-cap forced-move tests, explore set 2005-2010 (3 Dec 2026)
+
+Rules fixed in PREREG.md before running. Data: 5,741 US stocks (survivors only), ~1,400 in the small-cap universe per day.
+Returns are hedged, per 5-day trade, before ~100 bps round-trip cost.
+
+| Hypothesis | Result | Verdict |
+|---|---|---|
+| H2a Buy intraday 3-sigma drops on stressed days | -29 bps, t = -0.60; median +118 but a fat left tail | FAIL |
+| H2b Stress makes drop-buying better | stressed -29 vs calm -60 bps | FAIL |
+| H2c Intraday drops beat gap drops | -29 vs -56 bps | PASS (both negative) |
+| H3 Short intraday 3-sigma jumps | +35 bps, t = 2.31, positive in 80% of years; +11 entering a day late | FAIL (real but far below cost) |
+| H1 Daily snap-back portfolio rises with VIX | +21 bps/day stressed vs +6 calm, slope t = 2.66 | PASS (info only; ~3x daily turnover makes it untradable) |
+| X1 (exploratory) Weekly snap-back, buy worst 10% on stressed days | +53 bps per trade, t = 2.11, positive every year, +41 a day late | Below cost |
+
+Nothing met its pass mark, so nothing was promoted to the validate set. Validate (2011-14) and vault (2015-17) remain unopened.

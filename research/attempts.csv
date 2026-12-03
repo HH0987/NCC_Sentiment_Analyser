@@ -1,0 +1,7 @@
+when_utc,stage,hypothesis,spec,events,mean_bps,t,passed
+2026-12-03T09:29:57,explore,H2a,drop z3 intraday VIX>=25 hold5,2336,-28.9,-0.60,False
+2026-12-03T09:29:57,explore,H2b,calm comparison,2656,-60.1,-2.60,False
+2026-12-03T09:29:57,explore,H2c,gap comparison,1333,-56.4,-1.53,True
+2026-12-03T09:29:58,explore,H3,jump z3 intraday all days hold5,8415,35.2,2.31,False
+2026-12-03T09:30:01,explore,H1,daily reversal vs VIX,1224,10.6,2.66,True
+2026-12-03T09:31:12,explore,X1,"weekly reversal decile, VIX>=25, buy losers hold5",390,53.4,2.11,exploratory
