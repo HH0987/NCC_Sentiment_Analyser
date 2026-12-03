@@ -131,3 +131,34 @@ M4 volatility-managed market           +6.4   +6.3   +4.6  1.65 +0.19   0.69  4/
 ```
 
 0 of 18 cleared the gate. Nearest: S14 gap fade (t = 2.80 but all of it in 2007-08, and it assumes trading at the opening print) and M4 volatility-managed market (t = 1.65). Validate not opened.
+
+# Battery, second screen on fresh data 2018-2022 (3 Dec 2026, PREREG3 amendment 1, run on GitHub Actions)
+
+591 of 708 past and present S&P 500 members. Gate: net alpha t >= 2.0 and 3 of 5 years positive.
+
+```
+STAGE fresh_screen 2018-01-01..2022-12-31  universe 538/day
+
+strategy                              gross    net  alpha     t  beta Sh.net  yrs+  maxDD turn/d  gate  net % by year
+S1 momentum 12-1                       +3.8   +2.2   +6.5  0.67 -0.29   0.09  4/5     -44   0.04  fail  18:+11 19:+0 20:+2 21:-13 22:+12
+S2 momentum 12-7                       +0.2   -1.8   +0.7  0.09 -0.17  -0.09  1/5     -48   0.06  fail  18:-0 19:-2 20:-2 21:-15 22:+11
+S3 momentum, constant risk             +5.3   +4.2   +6.2  1.09 -0.13   0.32  4/5     -21   0.03  fail  18:+9 19:+4 20:+6 21:-5 22:+7
+S4 reversal 1 month                    +3.0   -1.3   -5.3 -0.70 +0.27  -0.07  2/5     -34   0.15  fail  18:-2 19:+9 20:-14 21:-1 22:+2
+S5 reversal 1 week                    +10.2   -6.0   -9.6 -1.16 +0.24  -0.33  1/5     -50   0.63  fail  18:-8 19:-13 20:+3 21:-10 22:-2
+S6 low volatility                     -11.3  -12.1   -1.5 -0.18 -0.71  -0.45  2/5     -70   0.01  fail  18:+2 19:-9 20:-45 21:-20 22:+11
+S7 betting against beta                +8.1   +7.1   +0.5  0.04 +0.44   0.21  2/5     -53   0.03  fail  18:-1 19:+32 20:-22 21:+31 22:-5
+S8 low specific volatility             -7.0  -10.0   -4.6 -0.80 -0.36  -0.60  1/5     -55   0.10  fail  18:-1 19:-9 20:-35 21:-11 22:+6
+S9 avoid lottery stocks (MAX)          -8.9  -12.3   -4.6 -0.71 -0.52  -0.61  1/5     -60   0.11  fail  18:-3 19:-15 20:-40 21:-16 22:+13
+S10 near 52-week high                  -4.3   -6.6   +2.7  0.29 -0.62  -0.25  2/5     -60   0.07  fail  18:+1 19:-14 20:-11 21:-17 22:+7
+S11 high-volume premium                +1.8  -11.3  -12.0 -3.50 +0.05  -1.36  0/5     -46   0.50  fail  18:-8 19:-8 20:-20 21:-9 22:-11
+S12 drift after news-like days        -14.3  -23.3  -21.8 -3.15 -0.10  -1.55  0/5     -72   0.34  fail  18:-9 19:-19 20:-25 21:-42 22:-22
+S13 overnight winners overnight        +6.8  -94.0  -95.2 -18.05 +0.08  -6.87  0/5     -99   4.00  fail  18:-97 19:-104 20:-67 21:-98 22:-103
+S14 fade opening gap (optimistic)      +2.3   -8.6   -8.4 -1.70 -0.01  -0.80  1/5     -43   0.43  fail  18:-23 19:-17 20:-2 21:-11 22:+10
+M1 market overnight only              +13.3   +8.2   +1.1  0.26 +0.48   0.53  4/5     -32   2.00  fail  18:+7 19:+8 20:+18 21:+21 22:-14
+M2 turn of the month                   +4.1   +3.9   +1.7  0.44 +0.15   0.43  3/5     -14   0.10  fail  18:-0 19:+5 20:+10 21:+5 22:-1
+M3 200-day trend filter                +8.2   +8.1   +2.8  0.57 +0.35   0.58  3/5     -22   0.03  fail  18:-3 19:+20 20:+16 21:+30 22:-21
+M4 volatility-managed market           +1.5   +1.4   -1.3 -0.45 +0.18   0.19  3/5     -14   0.04  fail  18:-6 19:+7 20:+3 21:+8 22:-4
+```
+
+0 of 18 cleared the gate, so the 2023-2026 confirm period was not run and remains unseen. Validate (2011-14) and vault (2015-17) also unopened.
+Across both screens (36 strategy-periods) nothing with a published price-only basis earned a reliable return after costs and a one-day delay in liquid US stocks.
