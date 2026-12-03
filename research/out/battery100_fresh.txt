@@ -1,0 +1,498 @@
+$ALXN: possibly delisted; no timezone found
+$ADS: possibly delisted; no timezone found
+$ABMD: possibly delisted; no timezone found
+$ANDV: possibly delisted; no timezone found
+$AABA: possibly delisted; no timezone found
+$AGN: possibly delisted; no timezone found
+$ABC: possibly delisted; no timezone found
+$ANTM: possibly delisted; no timezone found
+$AET: possibly delisted; no timezone found
+
+9 Failed downloads:
+['ALXN', 'ADS', 'ABMD', 'ANDV', 'AABA', 'AGN', 'ABC', 'ANTM', 'AET']: possibly delisted; no timezone found
+$CA: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$BHGE: possibly delisted; no timezone found
+$BK: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$ARNC: possibly delisted; no timezone found
+$ATVI: possibly delisted; no timezone found
+$BLL: possibly delisted; no timezone found
+$CDAY: possibly delisted; no timezone found
+$BCR: possibly delisted; no timezone found
+$CBS: possibly delisted; no timezone found
+
+9 Failed downloads:
+['CA', 'BK']: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+['BHGE', 'ARNC', 'ATVI', 'BLL', 'CDAY', 'BCR', 'CBS']: possibly delisted; no timezone found
+$CHK: possibly delisted; no timezone found
+$CTRA: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$CTLT: possibly delisted; no timezone found
+$CERN: possibly delisted; no timezone found
+$CTXS: possibly delisted; no timezone found
+$COG: possibly delisted; no timezone found
+$COL: possibly delisted; no timezone found
+$CELG: possibly delisted; no timezone found
+$CXO: possibly delisted; no timezone found
+$CTL: possibly delisted; no timezone found
+$CMA: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+
+11 Failed downloads:
+['CHK', 'CTLT', 'CERN', 'CTXS', 'COG', 'COL', 'CELG', 'CXO', 'CTL']: possibly delisted; no timezone found
+['CTRA', 'CMA']: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$DISH: possibly delisted; no timezone found
+$DRE: possibly delisted; no timezone found
+$DAY: possibly delisted; no timezone found
+$DFS: possibly delisted; no timezone found
+$ETFC: possibly delisted; no timezone found
+$ESRX: possibly delisted; no timezone found
+$DISCA: possibly delisted; no timezone found
+$EVHC: possibly delisted; no timezone found
+$DISCK: possibly delisted; no timezone found
+$DWDP: possibly delisted; no timezone found
+
+10 Failed downloads:
+['DISH', 'DRE', 'DAY', 'DFS', 'ETFC', 'ESRX', 'DISCA', 'EVHC', 'DISCK', 'DWDP']: possibly delisted; no timezone found
+$FL: possibly delisted; no timezone found
+$FLIR: possibly delisted; no timezone found
+$FLT: possibly delisted; no timezone found
+$FRC: possibly delisted; no timezone found
+$GPS: possibly delisted; no timezone found
+$FBHS: possibly delisted; no timezone found
+$FI: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$GGP: possibly delisted; no timezone found
+
+8 Failed downloads:
+['FL', 'FLIR', 'FLT', 'FRC', 'GPS', 'FBHS', 'GGP']: possibly delisted; no timezone found
+['FI']: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$IPG: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$HRS: possibly delisted; no timezone found
+$HFC: possibly delisted; no timezone found
+$HES: possibly delisted; no timezone found
+$HOLX: possibly delisted; no timezone found
+$HBI: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$JEC: possibly delisted; no timezone found
+$HCP: possibly delisted; no timezone found
+
+8 Failed downloads:
+['IPG', 'HBI']: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+['HRS', 'HFC', 'HES', 'HOLX', 'JEC', 'HCP']: possibly delisted; no timezone found
+$LLL: possibly delisted; no timezone found
+$LVLT: possibly delisted; no timezone found
+$K: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$JNPR: possibly delisted; no timezone found
+$KSU: possibly delisted; no timezone found
+$KORS: possibly delisted; no timezone found
+$JWN: possibly delisted; no timezone found
+
+7 Failed downloads:
+['LLL', 'LVLT', 'JNPR', 'KSU', 'KORS', 'JWN']: possibly delisted; no timezone found
+['K']: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$MMC: possibly delisted; no timezone found
+$NLSN: possibly delisted; no timezone found
+$MXIM: possibly delisted; no timezone found
+$NBL: possibly delisted; no timezone found
+$NLOK: possibly delisted; no timezone found
+$MON: possibly delisted; no timezone found
+$MRO: possibly delisted; no timezone found
+$MJN: possibly delisted; no timezone found
+$MYL: possibly delisted; no timezone found
+$MNK: possibly delisted; no timezone found
+
+10 Failed downloads:
+['MMC', 'NLSN', 'MXIM', 'NBL', 'NLOK', 'MON', 'MRO', 'MJN', 'MYL', 'MNK']: possibly delisted; no timezone found
+$PDCO: possibly delisted; no timezone found
+$RAI: possibly delisted; no timezone found
+$RE: possibly delisted; no timezone found
+$PBCT: possibly delisted; no timezone found
+$PEAK: possibly delisted; no timezone found
+$PXD: possibly delisted; no timezone found
+$PKI: possibly delisted; no timezone found
+$PX: possibly delisted; no timezone found
+
+8 Failed downloads:
+['PDCO', 'RAI', 'RE', 'PBCT', 'PEAK', 'PXD', 'PKI', 'PX']: possibly delisted; no timezone found
+$SIVB: possibly delisted; no timezone found
+$SEE: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$SNI: possibly delisted; no timezone found
+$RTN: possibly delisted; no timezone found
+$RHT: possibly delisted; no timezone found
+$SYMC: possibly delisted; no timezone found
+$SCG: possibly delisted; no timezone found
+$SRCL: possibly delisted; no timezone found
+
+8 Failed downloads:
+['SIVB', 'SNI', 'RTN', 'RHT', 'SYMC', 'SCG', 'SRCL']: possibly delisted; no timezone found
+['SEE']: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$VIAB: possibly delisted; no timezone found
+$VIAC: possibly delisted; no timezone found
+$TWTR: possibly delisted; no timezone found
+$TMK: possibly delisted; no timezone found
+$TWX: possibly delisted; no timezone found
+$UTX: possibly delisted; no timezone found
+$TIF: possibly delisted; no timezone found
+$VAR: possibly delisted; no timezone found
+$TSS: possibly delisted; no timezone found
+
+9 Failed downloads:
+['VIAB', 'VIAC', 'TWTR', 'TMK', 'TWX', 'UTX', 'TIF', 'VAR', 'TSS']: possibly delisted; no timezone found
+$WCG: possibly delisted; no timezone found
+$WLTW: possibly delisted; no timezone found
+$WBA: possibly delisted; no timezone found
+$XLNX: possibly delisted; no timezone found
+$WRK: possibly delisted; no timezone found
+$WFM: possibly delisted; no timezone found
+$WYND: possibly delisted; no timezone found
+$XEC: possibly delisted; no timezone found
+$XL: possibly delisted; no timezone found
+
+9 Failed downloads:
+['WCG', 'WLTW', 'WBA', 'XLNX', 'WRK', 'WFM', 'WYND', 'XEC', 'XL']: possibly delisted; no timezone found
+$DRE: possibly delisted; no timezone found
+$CA: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$ALXN: possibly delisted; no timezone found
+$DISH: possibly delisted; no timezone found
+$ADS: possibly delisted; no timezone found
+$CTRA: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$CHK: possibly delisted; no timezone found
+$FL: possibly delisted; no timezone found
+$BHGE: possibly delisted; no timezone found
+$ANDV: possibly delisted; no timezone found
+$BK: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$IPG: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$ARNC: possibly delisted; no timezone found
+$ABMD: possibly delisted; no timezone found
+$CTLT: possibly delisted; no timezone found
+$FLIR: possibly delisted; no timezone found
+$HRS: possibly delisted; no timezone found
+$AABA: possibly delisted; no timezone found
+$FLT: possibly delisted; no timezone found
+$HFC: possibly delisted; no timezone found
+$DAY: possibly delisted; no timezone found
+$CERN: possibly delisted; no timezone found
+$AGN: possibly delisted; no timezone found
+$CTXS: possibly delisted; no timezone found
+$COG: possibly delisted; no timezone found
+$FRC: possibly delisted; no timezone found
+$GPS: possibly delisted; no timezone found
+$BLL: possibly delisted; no timezone found
+$ATVI: possibly delisted; no timezone found
+$DFS: possibly delisted; no timezone found
+$CDAY: possibly delisted; no timezone found
+$BCR: possibly delisted; no timezone found
+$ABC: possibly delisted; no timezone found
+$COL: possibly delisted; no timezone found
+$ETFC: possibly delisted; no timezone found
+$HES: possibly delisted; no timezone found
+$CELG: possibly delisted; no timezone found
+$ANTM: possibly delisted; no timezone found
+$CXO: possibly delisted; no timezone found
+$HOLX: possibly delisted; no timezone found
+$DISCA: possibly delisted; no timezone found
+$EVHC: possibly delisted; no timezone found
+$AET: possibly delisted; no timezone found
+$CTL: possibly delisted; no timezone found
+$FBHS: possibly delisted; no timezone found
+$DISCK: possibly delisted; no timezone found
+$HBI: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$FI: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$JEC: possibly delisted; no timezone found
+$GGP: possibly delisted; no timezone found
+$HCP: possibly delisted; no timezone found
+$CMA: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$DWDP: possibly delisted; no timezone found
+$CBS: possibly delisted; no timezone found
+$ESRX: possibly delisted; no timezone found
+
+55 Failed downloads:
+['DRE', 'ALXN', 'DISH', 'ADS', 'CHK', 'FL', 'BHGE', 'ANDV', 'ARNC', 'ABMD', 'CTLT', 'FLIR', 'HRS', 'AABA', 'FLT', 'HFC', 'DAY', 'CERN', 'AGN', 'CTXS', 'COG', 'FRC', 'GPS', 'BLL', 'ATVI', 'DFS', 'CDAY', 'BCR', 'ABC', 'COL', 'ETFC', 'HES', 'CELG', 'ANTM', 'CXO', 'HOLX', 'DISCA', 'EVHC', 'AET', 'CTL', 'FBHS', 'DISCK', 'JEC', 'GGP', 'HCP', 'DWDP', 'CBS', 'ESRX']: possibly delisted; no timezone found
+['CA', 'CTRA', 'BK', 'IPG', 'HBI', 'FI', 'CMA']: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$SEE: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$PDCO: possibly delisted; no timezone found
+$SIVB: possibly delisted; no timezone found
+$NLSN: possibly delisted; no timezone found
+$MMC: possibly delisted; no timezone found
+$LLL: possibly delisted; no timezone found
+$RAI: possibly delisted; no timezone found
+$SNI: possibly delisted; no timezone found
+$VIAC: possibly delisted; no timezone found
+$RE: possibly delisted; no timezone found
+$MXIM: possibly delisted; no timezone found
+$NLOK: possibly delisted; no timezone found
+$NBL: possibly delisted; no timezone found
+$PBCT: possibly delisted; no timezone found
+$LVLT: possibly delisted; no timezone found
+$TWTR: possibly delisted; no timezone found
+$WCG: possibly delisted; no timezone found
+$PEAK: possibly delisted; no timezone found
+$K: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$RTN: possibly delisted; no timezone found
+$MON: possibly delisted; no timezone found
+$XLNX: possibly delisted; no timezone found
+$WLTW: possibly delisted; no timezone found
+$WBA: possibly delisted; no timezone found
+$RHT: possibly delisted; no timezone found
+$SYMC: possibly delisted; no timezone found
+$PXD: possibly delisted; no timezone found
+$UTX: possibly delisted; no timezone found
+$PKI: possibly delisted; no timezone found
+$MRO: possibly delisted; no timezone found
+$TWX: possibly delisted; no timezone found
+$VIAB: possibly delisted; no timezone found
+$TMK: possibly delisted; no timezone found
+$WFM: possibly delisted; no timezone found
+$JNPR: possibly delisted; no timezone found
+$SCG: possibly delisted; no timezone found
+$TIF: possibly delisted; no timezone found
+$WRK: possibly delisted; no timezone found
+$SRCL: possibly delisted; no timezone found
+$KSU: possibly delisted; no timezone found
+$WYND: possibly delisted; no timezone found
+$VAR: possibly delisted; no timezone found
+$PX: possibly delisted; no timezone found
+$MNK: possibly delisted; no timezone found
+$MJN: possibly delisted; no timezone found
+$KORS: possibly delisted; no timezone found
+$TSS: possibly delisted; no timezone found
+$MYL: possibly delisted; no timezone found
+$XEC: possibly delisted; no timezone found
+$XL: possibly delisted; no timezone found
+$JWN: possibly delisted; no timezone found
+
+51 Failed downloads:
+['SEE', 'K']: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+['PDCO', 'SIVB', 'NLSN', 'MMC', 'LLL', 'RAI', 'SNI', 'VIAC', 'RE', 'MXIM', 'NLOK', 'NBL', 'PBCT', 'LVLT', 'TWTR', 'WCG', 'PEAK', 'RTN', 'MON', 'XLNX', 'WLTW', 'WBA', 'RHT', 'SYMC', 'PXD', 'UTX', 'PKI', 'MRO', 'TWX', 'VIAB', 'TMK', 'WFM', 'JNPR', 'SCG', 'TIF', 'WRK', 'SRCL', 'KSU', 'WYND', 'VAR', 'PX', 'MNK', 'MJN', 'KORS', 'TSS', 'MYL', 'XEC', 'XL', 'JWN']: possibly delisted; no timezone found
+$CA: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$DRE: possibly delisted; no timezone found
+$DISH: possibly delisted; no timezone found
+$ALXN: possibly delisted; no timezone found
+$ADS: possibly delisted; no timezone found
+$FL: possibly delisted; no timezone found
+$CHK: possibly delisted; no timezone found
+$CTRA: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$ANDV: possibly delisted; no timezone found
+$BHGE: possibly delisted; no timezone found
+$IPG: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$BK: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$ABMD: possibly delisted; no timezone found
+$ARNC: possibly delisted; no timezone found
+$FLIR: possibly delisted; no timezone found
+$AABA: possibly delisted; no timezone found
+$CTLT: possibly delisted; no timezone found
+$HFC: possibly delisted; no timezone found
+$HRS: possibly delisted; no timezone found
+$FLT: possibly delisted; no timezone found
+$CERN: possibly delisted; no timezone found
+$DAY: possibly delisted; no timezone found
+$AGN: possibly delisted; no timezone found
+$CTXS: possibly delisted; no timezone found
+$GPS: possibly delisted; no timezone found
+$FRC: possibly delisted; no timezone found
+$DFS: possibly delisted; no timezone found
+$BLL: possibly delisted; no timezone found
+$COG: possibly delisted; no timezone found
+$ATVI: possibly delisted; no timezone found
+$COL: possibly delisted; no timezone found
+$CDAY: possibly delisted; no timezone found
+$BCR: possibly delisted; no timezone found
+$ABC: possibly delisted; no timezone found
+$CELG: possibly delisted; no timezone found
+$ANTM: possibly delisted; no timezone found
+$ETFC: possibly delisted; no timezone found
+$HES: possibly delisted; no timezone found
+$DISCA: possibly delisted; no timezone found
+$CXO: possibly delisted; no timezone found
+$HOLX: possibly delisted; no timezone found
+$AET: possibly delisted; no timezone found
+$EVHC: possibly delisted; no timezone found
+$CTL: possibly delisted; no timezone found
+$FBHS: possibly delisted; no timezone found
+$HBI: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$DISCK: possibly delisted; no timezone found
+$FI: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$GGP: possibly delisted; no timezone found
+$JEC: possibly delisted; no timezone found
+$HCP: possibly delisted; no timezone found
+$CBS: possibly delisted; no timezone found
+$CMA: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$DWDP: possibly delisted; no timezone found
+$ESRX: possibly delisted; no timezone found
+
+55 Failed downloads:
+['CA', 'CTRA', 'IPG', 'BK', 'HBI', 'FI', 'CMA']: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+['DRE', 'DISH', 'ALXN', 'ADS', 'FL', 'CHK', 'ANDV', 'BHGE', 'ABMD', 'ARNC', 'FLIR', 'AABA', 'CTLT', 'HFC', 'HRS', 'FLT', 'CERN', 'DAY', 'AGN', 'CTXS', 'GPS', 'FRC', 'DFS', 'BLL', 'COG', 'ATVI', 'COL', 'CDAY', 'BCR', 'ABC', 'CELG', 'ANTM', 'ETFC', 'HES', 'DISCA', 'CXO', 'HOLX', 'AET', 'EVHC', 'CTL', 'FBHS', 'DISCK', 'GGP', 'JEC', 'HCP', 'CBS', 'DWDP', 'ESRX']: possibly delisted; no timezone found
+$SEE: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$NLSN: possibly delisted; no timezone found
+$PDCO: possibly delisted; no timezone found
+$SIVB: possibly delisted; no timezone found
+$MMC: possibly delisted; no timezone found
+$LLL: possibly delisted; no timezone found
+$RE: possibly delisted; no timezone found
+$VIAC: possibly delisted; no timezone found
+$RAI: possibly delisted; no timezone found
+$NLOK: possibly delisted; no timezone found
+$NBL: possibly delisted; no timezone found
+$SNI: possibly delisted; no timezone found
+$MXIM: possibly delisted; no timezone found
+$TWTR: possibly delisted; no timezone found
+$WCG: possibly delisted; no timezone found
+$PBCT: possibly delisted; no timezone found
+$LVLT: possibly delisted; no timezone found
+$RTN: possibly delisted; no timezone found
+$WLTW: possibly delisted; no timezone found
+$K: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+$PEAK: possibly delisted; no timezone found
+$XLNX: possibly delisted; no timezone found
+$WBA: possibly delisted; no timezone found
+$MON: possibly delisted; no timezone found
+$PXD: possibly delisted; no timezone found
+$SYMC: possibly delisted; no timezone found
+$RHT: possibly delisted; no timezone found
+$UTX: possibly delisted; no timezone found
+$MRO: possibly delisted; no timezone found
+$PKI: possibly delisted; no timezone found
+$TWX: possibly delisted; no timezone found
+$VIAB: possibly delisted; no timezone found
+$TMK: possibly delisted; no timezone found
+$JNPR: possibly delisted; no timezone found
+$SCG: possibly delisted; no timezone found
+$TIF: possibly delisted; no timezone found
+$WFM: possibly delisted; no timezone found
+$WRK: possibly delisted; no timezone found
+$SRCL: possibly delisted; no timezone found
+$WYND: possibly delisted; no timezone found
+$KSU: possibly delisted; no timezone found
+$VAR: possibly delisted; no timezone found
+$PX: possibly delisted; no timezone found
+$MNK: possibly delisted; no timezone found
+$MJN: possibly delisted; no timezone found
+$TSS: possibly delisted; no timezone found
+$MYL: possibly delisted; no timezone found
+$XEC: possibly delisted; no timezone found
+$XL: possibly delisted; no timezone found
+$KORS: possibly delisted; no timezone found
+$JWN: possibly delisted; no timezone found
+
+51 Failed downloads:
+['SEE', 'K']: possibly delisted; no price data found  (1d 2016-06-01 -> 2026-12-03)
+['NLSN', 'PDCO', 'SIVB', 'MMC', 'LLL', 'RE', 'VIAC', 'RAI', 'NLOK', 'NBL', 'SNI', 'MXIM', 'TWTR', 'WCG', 'PBCT', 'LVLT', 'RTN', 'WLTW', 'PEAK', 'XLNX', 'WBA', 'MON', 'PXD', 'SYMC', 'RHT', 'UTX', 'MRO', 'PKI', 'TWX', 'VIAB', 'TMK', 'JNPR', 'SCG', 'TIF', 'WFM', 'WRK', 'SRCL', 'WYND', 'KSU', 'VAR', 'PX', 'MNK', 'MJN', 'TSS', 'MYL', 'XEC', 'XL', 'KORS', 'JWN']: possibly delisted; no timezone found
+prices: 591 tickers downloaded, 117 unavailable
+
+SCREEN 2  2018-2022  strategies 113  tickers 591 (unavailable 117)
+
+strategy                                              gross    net  alpha      t  beta  yrs+ maxDD  turn
+G09 market: breadth improving                         +13.1  +12.9   +8.6   2.05 +0.28  5/5    -11  0.08
+G12 market: step aside on volatility spike            +19.1  +18.9   +9.9   2.00 +0.60  4/5    -20  0.06
+G14 market: up over 1 month                           +12.3  +12.1   +6.6   1.38 +0.37  4/5    -20  0.07
+F06 market: day before a holiday                       +2.1   +2.0   +1.7   1.30 +0.02  4/5     -6  0.07
+C11 low volatility of volatility                       +5.7   +4.4   +5.6   1.10 -0.08  3/5    -26  0.03
+A06 momentum, constant risk                            +5.3   +4.2   +6.2   1.09 -0.13  4/5    -21  0.03
+D11 momentum on falling volume                         +8.3   +5.3   +8.8   1.01 -0.23  4/5    -35  0.10
+A07 residual momentum                                  +5.2   +3.7   +8.3   0.96 -0.30  3/5    -38  0.04
+F07 market: turn of the quarter                        +2.9   +2.8   +2.1   0.90 +0.05  4/5    -10  0.03
+A05 momentum 9-1                                       +6.5   +4.6   +8.5   0.90 -0.26  4/5    -38  0.05
+H04 momentum, off in bear markets                      +7.4   +6.1   +7.8   0.87 -0.12  4/5    -39  0.04
+D01 illiquid over liquid (Amihud)                      +8.9   +8.3   +4.3   0.87 +0.27  5/5    -27  0.01
+H05 momentum, long only vs market                      +4.1   +3.1   +4.1   0.85 -0.06  3/5    -18  0.02
+G16 market: low stock dispersion                       +5.9   +5.8   +3.2   0.84 +0.17  3/5    -14  0.03
+G10 market: more new highs than lows                  +11.5  +11.4   +4.4   0.83 +0.47  3/5    -26  0.02
+A14 50-day over 200-day average                        +5.1   +3.6   +7.8   0.81 -0.28  3/5    -35  0.04
+F04 market: skip Mondays                              +15.6  +14.6   +3.5   0.79 +0.75  5/5    -24  0.37
+A13 distance above 200-day average                     +3.6   +1.7   +7.6   0.79 -0.40  4/5    -38  0.06
+A01 momentum 12-1                                      +3.8   +2.2   +6.5   0.67 -0.29  4/5    -44  0.04
+A11 each stock's own trend                             +2.4   +0.7   +3.8   0.67 -0.20  3/5    -29  0.04
+A08 smooth momentum (frog in pan)                      +3.9   +1.8   +3.5   0.63 -0.11  3/5    -19  0.06
+H11 momentum without lottery stocks                    +4.3   +1.9   +5.0   0.62 -0.21  3/5    -35  0.08
+H09 momentum + buying pressure                         +2.6   +0.5   +4.9   0.60 -0.30  3/5    -37  0.07
+G01 market: above 200-day average                      +8.2   +8.1   +2.8   0.57 +0.35  3/5    -22  0.03
+F09 market: first day of the month                     +2.1   +1.8   +1.2   0.54 +0.04  4/5     -9  0.10
+C13 low risk, long only vs market                      -2.4   -3.0   +1.8   0.48 -0.33  2/5    -36  0.01
+A15 momentum per unit of risk                          +1.3   -0.3   +4.4   0.48 -0.31  3/5    -47  0.05
+A03 momentum 6-1                                       +3.5   +1.3   +4.3   0.47 -0.20  2/5    -40  0.07
+H01 momentum + low volatility                          -3.4   -4.7   +4.2   0.46 -0.60  2/5    -62  0.03
+F03 market: turn of the month                          +4.1   +3.9   +1.7   0.44 +0.15  3/5    -14  0.10
+D09 low price                                          +7.8   +7.1   +2.8   0.43 +0.28  4/5    -31  0.01
+H08 trend composite                                    -0.8   -2.6   +4.2   0.43 -0.45  2/5    -50  0.05
+G15 market: down over 1 week (dip buying)             +11.8  +11.3   +2.0   0.42 +0.62  4/5    -32  0.19
+G08 market: most stocks above 200-day                  +6.9   +6.8   +2.0   0.40 +0.32  3/5    -21  0.03
+C08 avoid high skew                                    +2.3   +1.1   +1.5   0.38 -0.03  2/5    -16  0.03
+D02 low dollar volume                                  +3.6   +2.8   +1.6   0.37 +0.08  4/5    -22  0.01
+H06 52-week high, long only vs market                  -1.1   -2.7   +1.4   0.34 -0.27  2/5    -25  0.05
+C04 low beta, dollar neutral                           -8.9   -9.7   +2.9   0.33 -0.85  2/5    -68  0.02
+A09 near 52-week high                                  -4.3   -6.6   +2.7   0.29 -0.62  2/5    -60  0.07
+F10 market: overnight only                            +13.3   +8.2   +1.1   0.26 +0.48  4/5    -32  2.00
+D07 buying pressure (on-balance volume)                +1.2   -1.6   +1.3   0.25 -0.19  2/5    -19  0.09
+A04 momentum 3-1                                       +0.8   -2.4   +0.8   0.10 -0.21  1/5    -40  0.11
+G03 market: up over 12 months                          +7.4   +7.4   +0.4   0.09 +0.47  3/5    -23  0.02
+A02 momentum 12-7                                      +0.2   -1.8   +0.7   0.09 -0.17  1/5    -48  0.06
+D10 momentum on rising volume                          -1.2   -4.1   +0.8   0.07 -0.32  2/5    -55  0.09
+C02 low volatility 3 months                            -9.0  -10.5   +0.5   0.06 -0.74  2/5    -69  0.04
+C03 betting against beta                               +8.1   +7.1   +0.5   0.04 +0.44  2/5    -53  0.03
+C14 betting against beta, constant risk                +2.2   +1.8   -0.0  -0.01 +0.12  2/5    -20  0.01
+C12 low high-low range                                 -9.4  -10.6   -0.1  -0.01 -0.70  2/5    -67  0.03
+E12 short after a 10% one-day rise                     +5.3   -2.6   -0.1  -0.01 -0.17  2/5    -34  0.31
+H02 winners that dipped last month                     +3.6   -0.2   -0.1  -0.02 -0.00  3/5    -37  0.13
+H10 low risk + momentum + steady volume                -6.3   -7.7   -0.4  -0.05 -0.49  2/5    -59  0.04
+A12 momentum among calm stocks                         -0.2   -2.1   -0.4  -0.07 -0.11  2/5    -32  0.06
+C06 low specific volatility 1 year                     -6.2   -7.0   -0.6  -0.09 -0.43  2/5    -59  0.01
+B05 reversal 2 years (24-13 months)                    +1.4   -0.0   -0.7  -0.09 +0.05  2/5    -41  0.04
+B08 short high overnight-return stocks                 +4.5   +0.3   -0.6  -0.10 +0.06  3/5    -33  0.15
+D08 price rises on volume                              +1.7   -0.9   -0.6  -0.15 -0.02  3/5    -17  0.08
+G13 market: step aside in 10% drawdown                 +5.5   +5.4   -0.8  -0.16 +0.42  3/5    -29  0.04
+G02 market: 50-day above 200-day                       +8.2   +8.2   -0.9  -0.18 +0.61  4/5    -40  0.01
+H03 low risk composite                                 -8.2  -10.6   -1.3  -0.18 -0.62  2/5    -67  0.07
+C01 low volatility 1 year                             -11.3  -12.1   -1.5  -0.18 -0.71  2/5    -70  0.01
+A10 momentum acceleration                              +0.1   -2.3   -1.5  -0.21 -0.05  2/5    -38  0.08
+E11 buy after a 10% one-day fall                       +9.6   +2.6   -1.4  -0.21 +0.27  5/5    -27  0.27
+F05 market: November to April only                     +8.7   +8.7   -1.2  -0.25 +0.66  3/5    -40  0.01
+G05 market: buy after 3 down days                      +0.7   +0.5   -1.0  -0.36 +0.10  3/5    -16  0.09
+B09 long high intraday-return stocks                   -1.4   -5.6   -2.7  -0.38 -0.20  2/5    -41  0.15
+G07 market: week after a 2% fall                       +7.4   +7.3   -2.1  -0.40 +0.63  5/5    -36  0.06
+G04 market: scale by calm (volatility-managed)         +1.5   +1.4   -1.3  -0.45 +0.18  3/5    -14  0.04
+E06 short new 52-week lows                             -1.9   -5.2   -2.5  -0.46 -0.18  2/5    -40  0.12
+B13 reversal of 1-month residual                       +3.1   -1.2   -3.8  -0.57 +0.17  3/5    -27  0.15
+D04 rising volume                                      +2.2   -1.1   -2.4  -0.61 +0.09  2/5    -19  0.11
+C10 low co-skewness                                    -0.8   -2.2   -3.4  -0.62 +0.08  2/5    -22  0.04
+B12 buy low RSI, short high RSI                        +9.5   +0.4   -5.0  -0.64 +0.36  2/5    -37  0.34
+H13 momentum 6-1 + reversal 1 week                     +7.5   -5.2   -5.5  -0.64 +0.02  2/5    -41  0.48
+B06 reversal 1 week on heavy volume                    +2.8   -1.7   -5.0  -0.67 +0.22  3/5    -49  0.18
+B01 reversal 1 month                                   +3.0   -1.3   -5.3  -0.70 +0.27  2/5    -34  0.15
+D12 wide daily range vs volatility                     -2.0   -6.1   -3.0  -0.70 -0.21  1/5    -34  0.14
+C07 avoid lottery stocks (MAX)                         -8.9  -12.3   -4.6  -0.71 -0.52  1/5    -60  0.11
+F13 January winners: last year's losers in January     -0.9   -1.4   -1.3  -0.78 -0.00  2/5    -11  0.02
+B10 reversal 1 month among volatile                    +2.1   -2.2   -6.6  -0.78 +0.30  3/5    -38  0.15
+C05 low specific volatility 1 month                    -7.0  -10.0   -4.6  -0.80 -0.36  1/5    -55  0.10
+E05 buy new 52-week highs                              -5.1   -7.8   -3.9  -0.83 -0.26  1/5    -39  0.09
+G06 market: buy when 2-day RSI under 10                +2.6   +2.4   -4.8  -0.84 +0.48  4/5    -39  0.09
+H07 week losers, long only vs market                   +7.1   -1.1   -3.7  -0.84 +0.18  1/5    -30  0.31
+E07 buy new 52-week lows (rebound)                     +4.8   -3.0   -5.3  -0.87 +0.15  2/5    -28  0.30
+E17 short sharp bounce in a downtrend                  +2.2   -6.5   -6.0  -0.94 -0.04  1/5    -37  0.33
+D05 falling volume                                     -2.2   -5.5   -4.2  -1.03 -0.09  1/5    -31  0.11
+C09 high downside beta                                 +4.4   +3.3   -8.6  -1.09 +0.80  3/5    -49  0.02
+B03 reversal 1 week, market-adjusted                  +10.1   -6.2   -9.5  -1.15 +0.22  1/5    -50  0.63
+B02 reversal 1 week                                   +10.2   -6.0   -9.6  -1.16 +0.24  1/5    -50  0.63
+E15 cross above 200-day average                        -1.8   -5.0   -3.9  -1.24 -0.07  1/5    -25  0.11
+G11 market: stocks moving together                     +6.2   +6.1   -6.1  -1.41 +0.81  3/5    -35  0.02
+E08 volume spike without a price move                  -2.0   -6.7   -7.8  -1.48 +0.07  1/5    -43  0.17
+F12 market: second half of the month                   -0.2   -0.4   -7.8  -1.50 +0.49  1/5    -33  0.10
+E10 short after 5 up days                              +9.0   -5.7   -7.1  -1.62 +0.10  1/5    -31  0.57
+E04 fade opening gap same day (optimistic)             +2.3   -8.6   -8.4  -1.70 -0.01  1/5    -43  0.43
+E02 fade big moves on normal volume                    +7.2   -8.4  -11.1  -1.72 +0.18  2/5    -44  0.61
+F01 same calendar month last years                     -5.0   -9.3   -9.7  -1.81 +0.02  1/5    -46  0.15
+E09 buy after 5 down days                              +6.1   -9.3  -10.5  -1.89 +0.08  0/5    -42  0.60
+B11 reversal 3 days                                   +14.1  -12.5  -15.8  -1.92 +0.22  1/5    -64  1.04
+D06 steady trading volume                              -7.6   -9.2   -8.0  -2.04 -0.07  1/5    -44  0.04
+H12 reversal 1 week, calm stocks only                  +7.8   -8.8  -11.4  -2.21 +0.18  1/5    -42  0.64
+F08 market: options-expiry week                        -6.2   -6.5   -9.9  -2.27 +0.23  1/5    -37  0.10
+E16 buy sharp pullback in an uptrend                   +3.2  -13.7  -14.7  -2.55 +0.06  0/5    -56  0.65
+F11 market: daytime only                               +1.5   -3.6  -11.4  -2.68 +0.52  1/5    -30  2.00
+B07 reversal 1 week on light volume                    +1.5  -14.2  -14.8  -2.96 +0.04  0/5    -55  0.61
+E01 follow big moves on heavy volume                  -15.1  -24.8  -23.0  -3.19 -0.12  0/5    -74  0.37
+D03 high-volume premium                                +1.8  -11.3  -12.0  -3.50 +0.05  0/5    -46  0.50
+E03 follow opening gaps for a week                     -2.1  -30.7  -30.8  -5.21 +0.01  0/5    -80  1.12
+B04 reversal 1 day, in at next open                    +6.7  -94.1  -97.3 -10.55 +0.21  0/5    -99  4.00
+F02 same weekday in past weeks                         +0.9  -79.2  -76.7 -10.81 -0.17  0/5    -98  3.16
+E13 close near the low, buy next open                  +5.4  -95.2  -97.8 -16.15 +0.17  0/5    -99  3.99
+E14 overnight winners held overnight (optimistic)      +6.8  -94.0  -95.2 -18.05 +0.08  0/5    -99  4.00
+
+screen 2: net alpha t >= 1.5 for 2 of 113
+PROMOTED (t >= 1.5 in both screens): none
+
