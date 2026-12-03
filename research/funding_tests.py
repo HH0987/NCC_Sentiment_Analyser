@@ -4,7 +4,7 @@ Runs on GitHub Actions (open internet):
     python research/funding_tests.py --fetch --out research/out
 
 L1  the liquid snap-back rule, frozen from the 2005-10 exploration, on unseen 2018+ data
-F1  does funding stress (SOFR minus the Fed's interest-on-reserves rate) switch the same trade on?
+F1  does funding stress (SOFR minus the bottom of the Fed's target range) switch the same trade on?
 F2  quarter-end window (information only)
 """
 import argparse
@@ -19,7 +19,6 @@ import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 START, TEST_FROM = "2016-06-01", "2018-01-01"
-FRED = ["SOFR", "IORB", "IOER", "VIXCLS", "RRPONTSYD", "DFF", "SOFR99"]
 
 
 def nw_t(x, lags=5):
@@ -35,31 +34,44 @@ def nw_t(x, lags=5):
 
 
 # ---------------------------------------------------------------- fetch
-def fetch_fred(out):
+def _get_json(url):
     import requests
+    for attempt in range(4):
+        try:
+            r = requests.get(url, timeout=30, headers={"Accept": "application/json"})
+            r.raise_for_status()
+            return r.json()
+        except Exception as e:  # noqa: BLE001
+            print(f"attempt {attempt + 1} failed for {url}: {e}")
+            time.sleep(5 * (attempt + 1))
+    raise SystemExit(f"Could not fetch {url}")
+
+
+def fetch_rates(out):
+    """SOFR and the fed funds target range from the New York Fed (the primary publisher); VIX from Yahoo."""
+    import yfinance as yf
     os.makedirs(out, exist_ok=True)
-    frames = {}
-    for sid in FRED:
-        url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd=2016-01-01"
-        for attempt in range(4):
-            try:
-                r = requests.get(url, timeout=60, headers={"User-Agent": "Mozilla/5.0 (research script)"})
-                r.raise_for_status()
-                df = pd.read_csv(io.StringIO(r.text))
-                df.columns = ["date", sid]
-                df["date"] = pd.to_datetime(df["date"])
-                s = pd.to_numeric(df.set_index("date")[sid], errors="coerce").dropna()
-                if len(s) < 50:
-                    raise ValueError(f"{sid}: only {len(s)} rows")
-                frames[sid] = s
-                s.to_csv(os.path.join(out, f"fred_{sid}.csv"))
-                break
-            except Exception as e:  # noqa: BLE001
-                print(f"FRED {sid} attempt {attempt + 1}: {e}")
-                time.sleep(5 * (attempt + 1))
-        else:
-            raise SystemExit(f"Could not fetch {sid} from FRED")
-    return pd.DataFrame(frames)
+    end = datetime.date.today().isoformat()
+    base = "https://markets.newyorkfed.org/api/rates"
+    sofr = _get_json(f"{base}/secured/sofr/search.json?startDate=2018-04-02&endDate={end}")["refRates"]
+    effr = _get_json(f"{base}/unsecured/effr/search.json?startDate=2016-01-01&endDate={end}")["refRates"]
+    s = pd.DataFrame(sofr)
+    e = pd.DataFrame(effr)
+    print("SOFR fields:", list(s.columns), len(s), "| EFFR fields:", list(e.columns), len(e))
+    s["date"] = pd.to_datetime(s["effectiveDate"])
+    e["date"] = pd.to_datetime(e["effectiveDate"])
+    df = pd.DataFrame({"SOFR": pd.to_numeric(s.set_index("date")["percentRate"], errors="coerce"),
+                       "EFFR": pd.to_numeric(e.set_index("date")["percentRate"], errors="coerce"),
+                       "TARGET_LOW": pd.to_numeric(e.set_index("date")["targetRateFrom"], errors="coerce"),
+                       "TARGET_HIGH": pd.to_numeric(e.set_index("date")["targetRateTo"], errors="coerce")}).sort_index()
+    v = yf.download("^VIX", start="2016-01-01", auto_adjust=False, progress=False)["Close"]
+    v = v.iloc[:, 0] if isinstance(v, pd.DataFrame) else v
+    v.index = pd.to_datetime(v.index).tz_localize(None)
+    df = df.join(v.rename("VIXCLS"), how="outer").sort_index()
+    if df["SOFR"].notna().sum() < 1500 or df["TARGET_LOW"].notna().sum() < 1500 or df["VIXCLS"].notna().sum() < 1500:
+        raise SystemExit(f"Rates data incomplete: {df.notna().sum().to_dict()}")
+    df[["SOFR", "EFFR", "TARGET_LOW", "TARGET_HIGH"]].dropna(how="all").to_csv(os.path.join(out, "nyfed_rates.csv"))
+    return df
 
 
 def fetch_prices(tickers):
@@ -126,7 +138,10 @@ def build(O, C, V):
 
 
 def funding_flags(fred, index):
-    floor = fred["IORB"].combine_first(fred["IOER"]) if "IOER" in fred else fred["IORB"]
+    if "TARGET_LOW" in fred:
+        floor = fred["TARGET_LOW"].ffill(limit=5)
+    else:
+        floor = fred["IORB"].combine_first(fred["IOER"])
     spread = ((fred["SOFR"] - floor) * 100).dropna()               # basis points
     known = spread.shift(1)                                         # SOFR for day t-1 is published on day t
     q90 = known.rolling(250, min_periods=120).quantile(0.90).shift(1)
@@ -244,7 +259,7 @@ if __name__ == "__main__":
     if not a.fetch:
         raise SystemExit("Run with --fetch on a machine with open internet (GitHub Actions).")
     tickers = [t.strip() for t in open(os.path.join(HERE, "spx_members_2017_on.txt")) if t.strip()]
-    fred = fetch_fred(os.path.join(HERE, "public_data"))
+    fred = fetch_rates(os.path.join(HERE, "public_data"))
     O, C, V, missing = fetch_prices(tickers)
     if C.shape[1] < 300:
         raise SystemExit(f"Only {C.shape[1]} tickers downloaded; not running the test on a partial universe.")

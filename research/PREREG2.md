@@ -28,3 +28,10 @@ Cost budget: 15 bps round trip.
 - No threshold is changed after the run. Anything tried afterwards on this data is exploration and is logged as such.
 - A fail is recorded as a fail. If L1 fails here, the snap-back idea is closed.
 - Known biases stated with the result: partial survivorship (unavailable tickers), Yahoo adjusted prices, no borrow or financing costs (long-only stock leg, index hedge).
+
+## Amendment 1 (3 Dec 2026, before any data was obtained)
+The first automated run could not reach FRED from the GitHub runner (four timeouts) and stopped before downloading anything. No prices, rates or results were seen.
+Changes, sources only:
+- SOFR and the fed funds target range now come from the New York Fed's public API; VIX from Yahoo (^VIX close, the same CBOE figure).
+- The interest-on-reserves rate is not in that API. The funding spread is therefore SOFR minus the bottom of the target range. This differs from SOFR minus IOER/IORB by a fixed 5-15 bp offset that the Fed changed a handful of times; the trailing-percentile flag is otherwise unaffected.
+All thresholds, pass marks and the trade are unchanged.
