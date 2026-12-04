@@ -180,3 +180,7 @@ data_cache/*.csv
 research/cache_fund.pkl
 research/cache_broad_sec.pkl
 research/cache_broad_px.pkl
+research/lab_store_large.pkl
+research/lab_runs/
+research/lab_live.py
+research/lab_log.csv
