@@ -296,7 +296,7 @@ def fetch_macro(index):
 
 
 # ------------------------------------------------------------------ strategies
-def build(d, P, px_m, macro):
+def build(d, P, px_m, macro, sectors=None):
     C, ret, mkt = d.C, d.ret, d.mkt
     idx = C.index
     me = d.month_end
@@ -304,8 +304,18 @@ def build(d, P, px_m, macro):
     uni_m = d.uni[me]
     S = {}
 
+    grp = None
+    if sectors is not None:
+        grp = sectors.reindex(C.columns).fillna("Other")
+
+    def within(x):                          # rank inside each sector; sectors with under 5 names that month are skipped
+        r = x.T.groupby(grp).rank(pct=True).T
+        n = x.notna().T.groupby(grp).transform("sum").T
+        return r.where(n >= 5)
+
     def Mm(sig, q=0.2):
-        w_m = d.ls(sig.reindex(index=mends, columns=C.columns).where(uni_m), q)
+        x = sig.reindex(index=mends, columns=C.columns).where(uni_m)
+        w_m = d.ls(within(x) if grp is not None else x, q)
         return d.run_w(w_m.reindex(idx, method="ffill", limit=25).fillna(0.0))
 
     def cond(res, c):                       # c: daily 0/1 or +-1 known at the close; applied with the same 2-day lag
@@ -314,7 +324,8 @@ def build(d, P, px_m, macro):
         return g * k, n * k, t * k.abs()
 
     def rk(x):
-        return x.reindex(index=mends, columns=C.columns).where(uni_m).rank(axis=1, pct=True)
+        x = x.reindex(index=mends, columns=C.columns).where(uni_m)
+        return within(x) if grp is not None else x.rank(axis=1, pct=True)
 
     def pos(x):
         return x.where(x > 0)
@@ -536,14 +547,17 @@ def show(df):
         print(f"{r.name:62s} {r.gross*100:+6.1f} {r.net*100:+6.1f} {r.alpha*100:+6.1f} {r.t:6.2f} {r.beta:+5.2f} {r.pos:>2d}/{r.nyr:<2d} {r.dd*100:5.0f}")
 
 
-def pipeline(O, C, V, px, panels, macro):
+def pipeline(O, C, V, px, panels, macro, sectors=None):
     d = Data(O, C, V)
     mem = membership(d.C.index, d.C.columns)
     d.uni = d.uni & mem
     d.mkt = d.ret.where(d.uni).mean(axis=1)
     mends = d.C.index[d.month_end]
     P = stack(panels, mends, d.C.columns)
-    S = build(d, P, px.reindex(index=mends), macro)
+    S = build(d, P, px.reindex(index=mends), macro, sectors)
+    if sectors is not None:
+        known = sectors.reindex(d.C.columns).notna()
+        print(f"sector-adjusted run: {int(known.sum())} of {len(known)} tickers have a sector; the rest are ranked together as 'Other'")
     cover = P["at"].where(d.uni[d.month_end]).notna().sum(axis=1) / d.uni[d.month_end].sum(axis=1).clip(lower=1)
     print(f"universe/day median {int(d.uni.loc['2012':].sum(axis=1).median())}; index members with prices by year: "
           + ", ".join(f"{y}:{int(v)}" for y, v in d.uni.sum(axis=1).groupby(d.uni.index.year).median().items() if y >= 2012))
@@ -557,11 +571,14 @@ if __name__ == "__main__":
     ap.add_argument("--facts-zip", help="companyfacts.zip downloaded by hand from the SEC bulk-data page")
     ap.add_argument("--tickers-json", help="company_tickers.json saved by hand from sec.gov")
     ap.add_argument("--use-cache", action="store_true", help="reuse prices and filings saved by the previous run")
+    ap.add_argument("--sector-neutral", action="store_true", help="rank every signal inside its sector (PREREG7)")
     args = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
+    TAG = "battery_fund_sn" if args.sector_neutral else "battery_fund"
+    PRE = "fund_sn" if args.sector_neutral else "fund"
     contact = os.environ.get("SEC_CONTACT", "").strip()
     if args.use_cache:
-        sys.stdout = Tee(os.path.join(OUT, "battery_fund.txt"))
+        sys.stdout = Tee(os.path.join(OUT, TAG + ".txt"))
     elif args.facts_zip:
         if not args.tickers_json:
             raise SystemExit("--tickers-json is needed with --facts-zip")
@@ -575,7 +592,7 @@ if __name__ == "__main__":
             _json.load(open(args.tickers_json, encoding="utf-8"))
         except Exception as e:  # noqa: BLE001
             raise SystemExit(f"--tickers-json is not valid JSON ({e}). Open the link in a browser and save the page as plain text.")
-        sys.stdout = Tee(os.path.join(OUT, "battery_fund.txt"))
+        sys.stdout = Tee(os.path.join(OUT, TAG + ".txt"))
     elif "@" not in contact:
         raise SystemExit("SEC_CONTACT is not set. Add a repo secret SEC_CONTACT with a contact email; the SEC requires one in every request.")
     import pickle
@@ -605,10 +622,11 @@ if __name__ == "__main__":
         print(traceback.format_exc())
         raise
     try:
-        d, S = pipeline(O, C, V, px, panels, macro)
+        sectors = pd.read_csv(os.path.join(HERE, "spx_sectors.csv")).set_index("ticker")["sector"] if args.sector_neutral else None
+        d, S = pipeline(O, C, V, px, panels, macro, sectors)
         s1, s2 = run(S, d, "screen1"), run(S, d, "screen2")
-        s1.round(5).to_csv(os.path.join(OUT, "fund_screen1.csv"), index=False)
-        s2.round(5).to_csv(os.path.join(OUT, "fund_screen2.csv"), index=False)
+        s1.round(5).to_csv(os.path.join(OUT, f"{PRE}_screen1.csv"), index=False)
+        s2.round(5).to_csv(os.path.join(OUT, f"{PRE}_screen2.csv"), index=False)
         print(f"\nSCREEN 1  2012-2016  strategies {len(s1)}; tickers with prices {C.shape[1]} (unavailable {len(missing)})\n")
         show(s1)
         print("\nSCREEN 2  2017-2022\n")
@@ -620,7 +638,7 @@ if __name__ == "__main__":
         if both:
             cf = run(S, d, "confirm", only=set(both))
             cf["passed"] = (cf.t >= 2.0) & (cf.pos >= 3)
-            cf.round(5).to_csv(os.path.join(OUT, "fund_confirm.csv"), index=False)
+            cf.round(5).to_csv(os.path.join(OUT, f"{PRE}_confirm.csv"), index=False)
             print("CONFIRM  2023-2026 (promoted only)\n")
             show(cf)
             for r in cf.itertuples():
