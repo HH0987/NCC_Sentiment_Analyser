@@ -265,3 +265,12 @@ Both screens positive: 20 of 119; both negative: 44; correlation of t across scr
 T17 sector-adjusted: +1.1 (0.60), +2.5 (1.40)
 
 Profit backed by cash (the one raw-version promotion) roughly halves once sector is removed, so part of its raw result was a sector tilt.
+
+# Two single hypotheses on 2023-2026 (4 Dec 2026, PREREG8.md)
+
+| Hypothesis (sector-adjusted) | Alpha %/yr | t | Years positive | Verdict |
+|---|---|---|---|---|
+| Free cash flow yield, only while bond yields rise | +0.9 | 0.18 | 2 of 4 (2023 -6, 2024 +6, 2025 -3, 2026 +3) | FAIL |
+| Foreign earners traded with the dollar's direction | -3.2 | -0.78 | 1 of 4 (2023 +6, 2024 -2, 2025 -9, 2026 -2) | FAIL |
+
+Both closed. Fundamentals on large US companies have produced no strategy that survives unseen data.
