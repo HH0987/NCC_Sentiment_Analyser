@@ -215,7 +215,8 @@ def stack(panels, month_ends, cols):
             P[name] = pd.DataFrame({t: p[key][f] for t, p in panels.items() if key in p}, index=month_ends).reindex(columns=cols)
     for key in ("ni", "ni_q"):
         for f in ("end", "filed"):
-            P[f"{key}_{f}"] = pd.DataFrame({t: p[key][f] for t, p in panels.items() if key in p}, index=month_ends).reindex(columns=cols)
+            x = pd.DataFrame({t: p[key][f] for t, p in panels.items() if key in p}, index=month_ends).reindex(columns=cols)
+            P[f"{key}_{f}"] = x.apply(lambda c: pd.to_datetime(c, errors="coerce"))     # columns with no data become empty dates
     return P
 
 
@@ -477,7 +478,7 @@ def build(d, P, px_m, macro):
     S["E04 sales growth accelerating"] = Mm(qg - (rev / pos(rev_l) - 1))
     S["E05 quarterly operating margin up"] = Mm(g("opi_q") / pos(g("rev_q")) - g("opi_q_l") / pos(g("rev_q_l")))
     S["E06 quarterly gross margin up"] = Mm(g("gp_q") / pos(g("rev_q")) - g("gp_q_l") / pos(g("rev_q_l")))
-    delay = (P["ni_filed"] - P["ni_end"]).apply(lambda s: s.dt.days)
+    delay = (P["ni_filed"] - P["ni_end"]) / pd.Timedelta(days=1)
     S["E07 files annual report quickly"] = Mm(-delay.where((delay > 10) & (delay < 200)))
     S["E08 quarterly operating profit growth"] = Mm((g("opi_q") - g("opi_q_l")) / A)
     L = np.log1p(ret.fillna(0)).cumsum()
@@ -555,10 +556,13 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--facts-zip", help="companyfacts.zip downloaded by hand from the SEC bulk-data page")
     ap.add_argument("--tickers-json", help="company_tickers.json saved by hand from sec.gov")
+    ap.add_argument("--use-cache", action="store_true", help="reuse prices and filings saved by the previous run")
     args = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
     contact = os.environ.get("SEC_CONTACT", "").strip()
-    if args.facts_zip:
+    if args.use_cache:
+        sys.stdout = Tee(os.path.join(OUT, "battery_fund.txt"))
+    elif args.facts_zip:
         if not args.tickers_json:
             raise SystemExit("--tickers-json is needed with --facts-zip")
         for label, f in (("--facts-zip", args.facts_zip), ("--tickers-json", args.tickers_json)):
@@ -574,34 +578,53 @@ if __name__ == "__main__":
         sys.stdout = Tee(os.path.join(OUT, "battery_fund.txt"))
     elif "@" not in contact:
         raise SystemExit("SEC_CONTACT is not set. Add a repo secret SEC_CONTACT with a contact email; the SEC requires one in every request.")
-    tickers = [t.strip() for t in open(os.path.join(HERE, "spx_members_2010_on.txt")) if t.strip()]
-    O, C, V, px, missing = fetch_yahoo(tickers)
-    if C.shape[1] < 400:
-        raise SystemExit(f"Only {C.shape[1]} tickers downloaded")
-    macro = fetch_macro(C.index)
-    d0 = Data(O, C, V)
-    mends = d0.C.index[d0.month_end]
-    if args.facts_zip:
-        panels = load_sec_local(list(d0.C.columns), args.facts_zip, args.tickers_json, pd.DatetimeIndex(mends))
-    else:
-        panels = fetch_sec(list(d0.C.columns), contact, pd.DatetimeIndex(mends))
-    d, S = pipeline(O, C, V, px, panels, macro)
-    s1, s2 = run(S, d, "screen1"), run(S, d, "screen2")
-    s1.round(5).to_csv(os.path.join(OUT, "fund_screen1.csv"), index=False)
-    s2.round(5).to_csv(os.path.join(OUT, "fund_screen2.csv"), index=False)
-    print(f"\nSCREEN 1  2012-2016  strategies {len(s1)}; tickers with prices {C.shape[1]} (unavailable {len(missing)})\n")
-    show(s1)
-    print("\nSCREEN 2  2017-2022\n")
-    show(s2)
-    a, b = s1.set_index("id"), s2.set_index("id")
-    both = [i for i in a.index if a.loc[i, "t"] >= 1.5 and b.loc[i, "t"] >= 1.5 and a.loc[i, "alpha"] > 0 and b.loc[i, "alpha"] > 0]
-    print(f"\nt >= 1.5: screen 1 {int((s1.t >= 1.5).sum())}, screen 2 {int((s2.t >= 1.5).sum())} of {len(s1)} (about {0.067 * len(s1):.0f} each by luck)")
-    print(f"PROMOTED (both screens): {both or 'none'}\n")
-    if both:
-        cf = run(S, d, "confirm", only=set(both))
-        cf["passed"] = (cf.t >= 2.0) & (cf.pos >= 3)
-        cf.round(5).to_csv(os.path.join(OUT, "fund_confirm.csv"), index=False)
-        print("CONFIRM  2023-2026 (promoted only)\n")
-        show(cf)
-        for r in cf.itertuples():
-            print(f"{'PASS' if r.passed else 'FAIL'}  {r.name}: alpha {r.alpha*100:+.1f}%/yr, t={r.t:.2f}, {r.pos}/{r.nyr} years positive; {r.years}")
+    import pickle
+    import traceback
+    cache = os.path.join(HERE, "cache_fund.pkl")
+    try:
+        if args.use_cache and os.path.isfile(cache):
+            O, C, V, px, missing, macro, panels = pickle.load(open(cache, "rb"))
+            print(f"using saved prices and filings: {C.shape[1]} tickers, {len(panels)} companies with filings")
+        else:
+            tickers = [t.strip() for t in open(os.path.join(HERE, "spx_members_2010_on.txt")) if t.strip()]
+            O, C, V, px, missing = fetch_yahoo(tickers)
+            if C.shape[1] < 400:
+                raise SystemExit(f"Only {C.shape[1]} tickers downloaded")
+            macro = fetch_macro(C.index)
+            d0 = Data(O, C, V)
+            mends = d0.C.index[d0.month_end]
+            if args.facts_zip:
+                panels = load_sec_local(list(d0.C.columns), args.facts_zip, args.tickers_json, pd.DatetimeIndex(mends))
+            else:
+                panels = fetch_sec(list(d0.C.columns), contact, pd.DatetimeIndex(mends))
+            pickle.dump((O, C, V, px, missing, macro, panels), open(cache, "wb"))
+        main_tail = True
+    except SystemExit:
+        raise
+    except Exception:
+        print(traceback.format_exc())
+        raise
+    try:
+        d, S = pipeline(O, C, V, px, panels, macro)
+        s1, s2 = run(S, d, "screen1"), run(S, d, "screen2")
+        s1.round(5).to_csv(os.path.join(OUT, "fund_screen1.csv"), index=False)
+        s2.round(5).to_csv(os.path.join(OUT, "fund_screen2.csv"), index=False)
+        print(f"\nSCREEN 1  2012-2016  strategies {len(s1)}; tickers with prices {C.shape[1]} (unavailable {len(missing)})\n")
+        show(s1)
+        print("\nSCREEN 2  2017-2022\n")
+        show(s2)
+        a, b = s1.set_index("id"), s2.set_index("id")
+        both = [i for i in a.index if a.loc[i, "t"] >= 1.5 and b.loc[i, "t"] >= 1.5 and a.loc[i, "alpha"] > 0 and b.loc[i, "alpha"] > 0]
+        print(f"\nt >= 1.5: screen 1 {int((s1.t >= 1.5).sum())}, screen 2 {int((s2.t >= 1.5).sum())} of {len(s1)} (about {0.067 * len(s1):.0f} each by luck)")
+        print(f"PROMOTED (both screens): {both or 'none'}\n")
+        if both:
+            cf = run(S, d, "confirm", only=set(both))
+            cf["passed"] = (cf.t >= 2.0) & (cf.pos >= 3)
+            cf.round(5).to_csv(os.path.join(OUT, "fund_confirm.csv"), index=False)
+            print("CONFIRM  2023-2026 (promoted only)\n")
+            show(cf)
+            for r in cf.itertuples():
+                print(f"{'PASS' if r.passed else 'FAIL'}  {r.name}: alpha {r.alpha*100:+.1f}%/yr, t={r.t:.2f}, {r.pos}/{r.nyr} years positive; {r.years}")
+    except Exception:
+        print(traceback.format_exc())
+        raise
