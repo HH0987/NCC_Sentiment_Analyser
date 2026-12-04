@@ -1,1 +1,1 @@
-fund requested 2026-12-03T18:14Z: PREREG6
+fund requested 2026-12-04T11:40Z: PREREG6 (secret now set)
