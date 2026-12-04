@@ -104,7 +104,7 @@ def build_store():
                        "stress": vix > vix.rolling(252).median()}).astype(float)
     sw["rates_down"], sw["yields_down"], sw["dollar_down"], sw["calm"] = 1 - sw.rates_up, 1 - sw.yields_up, 1 - sw.dollar_up, 1 - sw.stress
     store = dict(fields=F, ret=ret.astype("float32"), uni=d.uni, uni_m=d.uni[me], mends=mends, idx=idx, mkt=mkt, sectors=sectors,
-                 switches=sw, built=datetime.datetime.utcnow().isoformat(timespec="seconds"))
+                 switches=sw, built=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S"))
     eng = Engine(store)
     fac = {"momentum": "mom", "value": "rank(ni/mcap) + rank(eq/mcap)", "quality": "gp/at", "size (small)": "-mcap", "low volatility": "-vol"}
     store["factors"] = pd.DataFrame({k: eng.portfolio(eng.signal(v), 0.2)[0] for k, v in fac.items()})
@@ -315,7 +315,7 @@ def run(args):
         w = csv.writer(f)
         if new:
             w.writerow(["time", "id", "stage", "signal", "options", "alpha_pct", "t", "gross_alpha_pct", "factor_adj_t", "years_pos", "note"])
-        w.writerow([datetime.datetime.utcnow().isoformat(timespec="seconds"), hid, stage, full, spec.split(" | ", 1)[1], f"{st['alpha']*100:.2f}",
+        w.writerow([datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S"), hid, stage, full, spec.split(" | ", 1)[1], f"{st['alpha']*100:.2f}",
                     f"{st['t']:.2f}", f"{sg['alpha']*100:.2f}", f"{nw_t(resid):.2f}", f"{int((st['years'] > 0).sum())}/{len(st['years'])}", args.note])
 
 
