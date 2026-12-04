@@ -24,3 +24,7 @@ Monthly rebalance, top fifth long, bottom fifth short, $1 a side, one-day skip, 
 - Share counts for multi-class companies can be wrong, which affects the value strategies.
 - Strategies whose inputs are too sparse return zero and are reported as "no data".
 - 2023-26 has not been seen by any earlier test.
+
+## Note (4 Dec 2026)
+The SEC returns 403 to GitHub's runners on both of its hosts (three-request probe, declared user agent). No filing data was obtained and no strategy was run.
+The run moves, unchanged, to a home machine: `python research/battery_fund.py` with SEC_CONTACT set. No blocked host is retried from GitHub.
