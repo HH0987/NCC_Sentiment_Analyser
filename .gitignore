@@ -178,3 +178,5 @@ praw.ini
 # Local data cache (accumulated scraped text)
 data_cache/*.csv
 research/cache_fund.pkl
+research/cache_broad_sec.pkl
+research/cache_broad_px.pkl
