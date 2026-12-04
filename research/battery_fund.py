@@ -561,6 +561,16 @@ if __name__ == "__main__":
     if args.facts_zip:
         if not args.tickers_json:
             raise SystemExit("--tickers-json is needed with --facts-zip")
+        for label, f in (("--facts-zip", args.facts_zip), ("--tickers-json", args.tickers_json)):
+            if not os.path.isfile(f):
+                folder = os.path.dirname(f) or "."
+                near = [n for n in os.listdir(folder) if n.lower().startswith("company")] if os.path.isdir(folder) else []
+                raise SystemExit(f"{label}: file not found: {f}\nFiles in that folder starting with 'company': {near or 'none'}")
+        import json as _json
+        try:
+            _json.load(open(args.tickers_json, encoding="utf-8"))
+        except Exception as e:  # noqa: BLE001
+            raise SystemExit(f"--tickers-json is not valid JSON ({e}). Open the link in a browser and save the page as plain text.")
         sys.stdout = Tee(os.path.join(OUT, "battery_fund.txt"))
     elif "@" not in contact:
         raise SystemExit("SEC_CONTACT is not set. Add a repo secret SEC_CONTACT with a contact email; the SEC requires one in every request.")
