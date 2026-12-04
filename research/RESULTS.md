@@ -274,3 +274,46 @@ Profit backed by cash (the one raw-version promotion) roughly halves once sector
 | Foreign earners traded with the dollar's direction | -3.2 | -0.78 | 1 of 4 (2023 +6, 2024 -2, 2025 -9, 2026 -2) | FAIL |
 
 Both closed. Fundamentals on large US companies have produced no strategy that survives unseen data.
+
+# Banks and smaller companies (4 Dec 2026, PREREG9.md; survivors-only data)
+
+Banks: 92 a day in 2012 rising to 246 in 2026 (survivors only). 25 strategies; t >= 1.5 in 0 and 1; promoted none.
+Smaller companies: 654 a day in 2012 rising to about 1,050. 119 strategies; t >= 1.5 in 2 and 5 (about 8 each by luck); promoted none.
+
+**Banks**: both screens positive 2 of 25; both negative 16; correlation of t across screens 0.24
+
+| Strategy | 2012-16 alpha %/yr (t) | 2017-22 alpha %/yr (t) | Combined t |
+|---|---|---|---|
+| B24 cheap and soundly funded | +4.1 (1.34) | +6.0 (1.66) | 2.12 |
+| B22 tangible book to price | +2.6 (0.81) | +6.2 (1.40) | 1.56 |
+| B20 avoid fragile funding, only in stressed markets | -1.7 (-1.02) | +3.5 (1.36) | 0.24 |
+| B17 deposits fund the balance sheet | -2.4 (-0.73) | +0.6 (0.17) | -0.39 |
+| B23 earnings yield | -4.3 (-1.31) | +3.3 (0.72) | -0.42 |
+| ... most negative | | | |
+| B06 high equity to assets | -7.0 (-2.74), gross -3.5 | -9.9 (-3.29), gross -7.0 | -4.27 |
+| B08 few held-to-maturity bonds | -3.4 (-1.53), gross -2.3 | -5.7 (-2.69), gross -3.9 | -2.98 |
+| B15 low cost-to-income | -4.8 (-1.57), gross -0.3 | -5.4 (-2.12), gross -2.1 | -2.61 |
+| B25 bank momentum 12-1 | -2.3 (-0.53), gross +2.8 | -13.1 (-3.01), gross -7.7 | -2.50 |
+| B02 low cost of deposits | -6.9 (-2.26), gross -3.1 | -4.8 (-1.25), gross -1.7 | -2.48 |
+
+Strategies at t <= -2 in both screens: 1
+
+**Smaller companies**: both screens positive 34 of 119; both negative 57; correlation of t across screens 0.66
+
+| Strategy | 2012-16 alpha %/yr (t) | 2017-22 alpha %/yr (t) | Combined t |
+|---|---|---|---|
+| Q01 gross profit / assets | +3.6 (0.82) | +12.5 (2.40) | 2.28 |
+| C07 quality + low volatility | +7.7 (1.33) | +12.4 (1.37) | 1.91 |
+| E07 files annual report quickly | +7.0 (1.96) | +5.5 (0.75) | 1.91 |
+| TM6 free cash flow yield, only while bond yields rise | +3.5 (1.05) | +9.1 (1.32) | 1.68 |
+| C11 profitable with low asset growth | +0.0 (0.01) | +11.6 (2.36) | 1.67 |
+| ... most negative | | | |
+| T08 cash covers debt due within a year | -10.2 (-3.37), gross -5.2 | -17.1 (-3.81), gross -11.8 | -5.07 |
+| T05 paying down net debt | -8.9 (-3.04), gross -3.2 | -15.1 (-3.23), gross -10.2 | -4.43 |
+| Q14 low liabilities / assets | -13.9 (-4.06), gross -9.0 | -14.6 (-2.21), gross -11.9 | -4.43 |
+| T40 debt falling vs assets | -9.2 (-3.23), gross -5.1 | -10.7 (-2.65), gross -6.1 | -4.16 |
+| T16 long supplier payment terms (high DPO) | -10.7 (-2.66), gross -4.7 | -18.5 (-2.98), gross -12.3 | -3.99 |
+
+Strategies at t <= -2 in both screens: 7
+
+Reading: nothing promoted in either set. The strongly negative, repeatable results (conservative balance sheets losing to stretched ones) are what survivors-only data produces: stretched companies that failed are missing, so the stretched ones left look like winners. They are not evidence for the reverse trade.
