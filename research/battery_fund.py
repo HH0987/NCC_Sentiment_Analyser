@@ -572,9 +572,12 @@ if __name__ == "__main__":
     ap.add_argument("--tickers-json", help="company_tickers.json saved by hand from sec.gov")
     ap.add_argument("--use-cache", action="store_true", help="reuse prices and filings saved by the previous run")
     ap.add_argument("--sector-neutral", action="store_true", help="rank every signal inside its sector (PREREG7)")
+    ap.add_argument("--confirm-only", default="", help="comma-separated strategy ids to run on 2023-26 only (PREREG8)")
     args = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
     TAG = "battery_fund_sn" if args.sector_neutral else "battery_fund"
+    if args.confirm_only:
+        TAG += "_pre8"
     PRE = "fund_sn" if args.sector_neutral else "fund"
     contact = os.environ.get("SEC_CONTACT", "").strip()
     if args.use_cache:
@@ -624,6 +627,16 @@ if __name__ == "__main__":
     try:
         sectors = pd.read_csv(os.path.join(HERE, "spx_sectors.csv")).set_index("ticker")["sector"] if args.sector_neutral else None
         d, S = pipeline(O, C, V, px, panels, macro, sectors)
+        if args.confirm_only:
+            ids = set(args.confirm_only.split(","))
+            cf = run(S, d, "confirm", only=ids)
+            cf["passed"] = (cf.t >= 2.0) & (cf.pos >= 3)
+            cf.round(5).to_csv(os.path.join(OUT, f"{PRE}_pre8_confirm.csv"), index=False)
+            print("\nPREREG8 CONFIRM  2023-2026\n")
+            show(cf)
+            for r in cf.itertuples():
+                print(f"{'PASS' if r.passed else 'FAIL'}  {r.name}: alpha {r.alpha*100:+.1f}%/yr, t={r.t:.2f}, {r.pos}/{r.nyr} years positive; {r.years}")
+            raise SystemExit(0)
         s1, s2 = run(S, d, "screen1"), run(S, d, "screen2")
         s1.round(5).to_csv(os.path.join(OUT, f"{PRE}_screen1.csv"), index=False)
         s2.round(5).to_csv(os.path.join(OUT, f"{PRE}_screen2.csv"), index=False)
