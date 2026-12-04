@@ -1,6 +1,7 @@
 """Fundamental strategies from SEC filings. Rules: research/PREREG6.md.
 
-Runs on GitHub Actions:  python research/battery_fund.py   (needs env SEC_CONTACT = a contact email for the SEC)
+Run:  python research/battery_fund.py --facts-zip companyfacts.zip --tickers-json company_tickers.json
+(both files downloaded by hand from sec.gov; no SEC requests are made by the script)
 
 Point-in-time: a number is used only from the day after the filing that first reported it.
 Universe: actual S&P 500 members on each date (spx_membership.csv.gz) that also pass the liquidity filter.
@@ -162,6 +163,49 @@ def fetch_sec(tickers, contact, month_ends):
             print(f"SEC {i}/{len(tickers)}", flush=True)
     print(f"SEC: {len(panels)} companies with data, {len(nomap)} tickers not in the SEC list, {len(nodata)} without usable facts")
     return panels
+
+
+def load_sec_local(tickers, zip_path, tickers_json, month_ends):
+    """Read company facts from the SEC's own bulk file (companyfacts.zip), downloaded by hand in a browser. No requests are made."""
+    import json
+    import zipfile
+    m = json.load(open(tickers_json, encoding="utf-8"))
+    cik = {v["ticker"].upper().replace("-", "."): int(v["cik_str"]) for v in m.values()}
+    cik.update({v["ticker"].upper(): int(v["cik_str"]) for v in m.values()})
+    panels, nomap, nodata = {}, [], []
+    with zipfile.ZipFile(zip_path) as z:
+        names = set(z.namelist())
+        for i, t in enumerate(tickers):
+            c = cik.get(t.upper()) or cik.get(t.upper().replace(".", "-"))
+            name = f"CIK{c:010d}.json" if c else None
+            if not c:
+                nomap.append(t)
+                continue
+            if name not in names:
+                nodata.append(t)
+                continue
+            df = parse_company(json.loads(z.read(name)))
+            if df is None:
+                nodata.append(t)
+                continue
+            panels[t] = asof_panel(df, month_ends)
+            if i % 100 == 0:
+                print(f"SEC bulk file {i}/{len(tickers)}", flush=True)
+    print(f"SEC: {len(panels)} companies with data, {len(nomap)} tickers not in the SEC list, {len(nodata)} without usable facts")
+    return panels
+
+
+class Tee:
+    def __init__(self, path):
+        self.f, self.o = open(path, "w", encoding="utf-8"), sys.stdout
+
+    def write(self, x):
+        self.f.write(x)
+        self.o.write(x)
+
+    def flush(self):
+        self.f.flush()
+        self.o.flush()
 
 
 def stack(panels, month_ends, cols):
@@ -507,10 +551,19 @@ def pipeline(O, C, V, px, panels, macro):
 
 
 if __name__ == "__main__":
-    contact = os.environ.get("SEC_CONTACT", "").strip()
-    if "@" not in contact:
-        raise SystemExit("SEC_CONTACT is not set. Add a repo secret SEC_CONTACT with a contact email; the SEC requires one in every request.")
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--facts-zip", help="companyfacts.zip downloaded by hand from the SEC bulk-data page")
+    ap.add_argument("--tickers-json", help="company_tickers.json saved by hand from sec.gov")
+    args = ap.parse_args()
     os.makedirs(OUT, exist_ok=True)
+    contact = os.environ.get("SEC_CONTACT", "").strip()
+    if args.facts_zip:
+        if not args.tickers_json:
+            raise SystemExit("--tickers-json is needed with --facts-zip")
+        sys.stdout = Tee(os.path.join(OUT, "battery_fund.txt"))
+    elif "@" not in contact:
+        raise SystemExit("SEC_CONTACT is not set. Add a repo secret SEC_CONTACT with a contact email; the SEC requires one in every request.")
     tickers = [t.strip() for t in open(os.path.join(HERE, "spx_members_2010_on.txt")) if t.strip()]
     O, C, V, px, missing = fetch_yahoo(tickers)
     if C.shape[1] < 400:
@@ -518,7 +571,10 @@ if __name__ == "__main__":
     macro = fetch_macro(C.index)
     d0 = Data(O, C, V)
     mends = d0.C.index[d0.month_end]
-    panels = fetch_sec(list(d0.C.columns), contact, pd.DatetimeIndex(mends))
+    if args.facts_zip:
+        panels = load_sec_local(list(d0.C.columns), args.facts_zip, args.tickers_json, pd.DatetimeIndex(mends))
+    else:
+        panels = fetch_sec(list(d0.C.columns), contact, pd.DatetimeIndex(mends))
     d, S = pipeline(O, C, V, px, panels, macro)
     s1, s2 = run(S, d, "screen1"), run(S, d, "screen2")
     s1.round(5).to_csv(os.path.join(OUT, "fund_screen1.csv"), index=False)

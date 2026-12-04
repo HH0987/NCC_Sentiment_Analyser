@@ -28,3 +28,7 @@ Monthly rebalance, top fifth long, bottom fifth short, $1 a side, one-day skip, 
 ## Note (4 Dec 2026)
 The SEC returns 403 to GitHub's runners on both of its hosts (three-request probe, declared user agent). No filing data was obtained and no strategy was run.
 The run moves, unchanged, to a home machine: `python research/battery_fund.py` with SEC_CONTACT set. No blocked host is retried from GitHub.
+
+## Note 2 (4 Dec 2026)
+The SEC also refused the declared requests from a home machine ("undeclared automated tool"), for a reason not identified. Still no filing data seen.
+Source change only: the same company-facts data is read from the SEC's published bulk file (companyfacts.zip), downloaded by hand in a browser. The script makes no SEC requests. Strategies, periods and gates unchanged.
