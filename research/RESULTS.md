@@ -204,3 +204,40 @@ FAIL. Alpha is not positive in every period (required), so the outcome is alread
 The 2023-26 run was therefore not made: it could not change the verdict, and leaving it unseen keeps one clean period for the filing-based ideas.
 What the rule does: it holds about 60% of the market and gets about 60% of the return and of the drawdown. That is lower risk, not edge.
 Price-and-volume strategies are closed for this project. Validate and vault are now spent for market-timing ideas.
+
+# 119 fundamental strategies (4 Dec 2026, PREREG6.md, run on a home machine from the SEC bulk file)
+
+Universe: actual S&P 500 members with prices, 311 a day in 2012 rising to 492 in 2026 (220 of 858 past members have no Yahoo prices: survivorship hole, largest in the early years). SEC data covers 95-100% of the universe.
+Screen 1 (2012-16): 11 of 119 at t >= 1.5. Screen 2 (2017-22): 10 of 119. About 8 each by luck.
+Promoted (both screens): T17 profit backed by cash, OCF / (net income + D&A): +4.9%/yr (t = 2.42) and +4.0%/yr (t = 1.84).
+Confirm 2023-26: +2.4%/yr, t = 0.75, 3 of 4 years positive (2023 +2, 2024 +7, 2025 -1, 2026 +2). FAIL: needed t >= 2.0.
+
+Both screens positive: 28 of 119; both negative: 39; no data: ['T28', 'T33']; correlation of t across screens 0.17
+
+| Strategy | 2012-16 alpha %/yr (t) | 2017-22 alpha %/yr (t) | Combined t |
+|---|---|---|---|
+| T17 profit backed by cash (OCF / (NI + D&A)) | +4.9 (2.42) | +4.0 (1.84) | 3.01 |
+| TM6 free cash flow yield, only while bond yields rise | +3.3 (1.64) | +4.7 (1.29) | 2.07 |
+| Q04 operating profit / equity | +0.9 (0.34) | +9.6 (2.59) | 2.07 |
+| C07 quality + low volatility | +9.7 (1.69) | +8.0 (1.24) | 2.07 |
+| T11 short cash conversion cycle | +6.3 (2.35) | +1.5 (0.44) | 1.98 |
+| G03 low capex growth | +7.4 (3.00) | -1.7 (-0.63) | 1.68 |
+| TM4 foreign earners with a falling dollar, against with a rising one | +0.2 (0.08) | +7.2 (2.26) | 1.65 |
+| C04 free cash flow yield + buybacks | +7.1 (1.90) | +1.6 (0.31) | 1.56 |
+| T34 pays real cash tax | +2.3 (0.83) | +4.1 (1.30) | 1.50 |
+| Q10 high asset turnover | -0.7 (-0.24) | +7.7 (2.05) | 1.28 |
+| G05 low net operating assets | +5.4 (1.28) | +2.1 (0.48) | 1.25 |
+| E04 sales growth accelerating | +5.0 (1.58) | +0.7 (0.16) | 1.23 |
+
+By family (count, mean t screen 1, mean t screen 2, share with positive combined t):
+     n    t1    t2   pos
+f                       
+C   16  0.12  0.24  0.56
+E   10 -0.77 -0.23  0.20
+G   13  0.75 -0.35  0.62
+Q   20 -1.05  0.66  0.60
+T   40 -0.42  0.14  0.35
+TM   8 -0.63  0.56  0.50
+V   12 -0.11 -0.41  0.25
+
+Full output: results_fund/.

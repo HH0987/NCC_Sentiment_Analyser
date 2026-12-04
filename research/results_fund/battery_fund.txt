@@ -1,0 +1,266 @@
+prices: 638 tickers downloaded, 220 unavailable
+SEC bulk file 0/612
+SEC bulk file 100/612
+SEC bulk file 200/612
+SEC bulk file 300/612
+SEC bulk file 400/612
+SEC bulk file 500/612
+SEC bulk file 600/612
+SEC: 606 companies with data, 2 tickers not in the SEC list, 4 without usable facts
+universe/day median 414; index members with prices by year: 2012:311, 2013:329, 2014:348, 2015:359, 2016:379, 2017:394, 2018:405, 2019:414, 2020:434, 2021:447, 2022:458, 2023:469, 2024:474, 2025:482, 2026:492
+share of universe with SEC balance-sheet data by year: 2012:95%, 2013:96%, 2014:96%, 2015:97%, 2016:97%, 2017:98%, 2018:98%, 2019:99%, 2020:99%, 2021:99%, 2022:100%, 2023:99%, 2024:100%, 2025:100%, 2026:100%
+
+SCREEN 1  2012-2016  strategies 119; tickers with prices 638 (unavailable 220)
+
+strategy                                                        gross    net  alpha      t  beta  yrs+ maxDD
+G03 low capex growth                                             +7.2   +6.3   +7.4   3.00 -0.07  4/5     -6
+T17 profit backed by cash (OCF / (NI + D&A))                     +5.5   +4.7   +4.9   2.42 -0.02  5/5     -6
+T11 short cash conversion cycle                                  +5.7   +4.9   +6.3   2.35 -0.09  5/5     -8
+G06 low sales growth                                             +6.1   +5.2   +6.2   1.92 -0.06  3/5    -10
+C04 free cash flow yield + buybacks                              +8.4   +7.4   +7.1   1.90 +0.02  4/5    -14
+C07 quality + low volatility                                     +0.9   -0.1   +9.7   1.69 -0.61  2/5    -31
+TM6 free cash flow yield, only while bond yields rise            +3.6   +3.3   +3.3   1.64 -0.00  3/5    -12
+G12 low equity growth                                            +4.4   +3.4   +3.9   1.63 -0.04  3/5    -13
+E04 sales growth accelerating                                    +5.0   +3.5   +5.0   1.58 -0.09  2/5    -15
+T38 net working capital light                                    +3.6   +2.8   +4.6   1.55 -0.12  3/5    -15
+C16 cash conversion improving + cheap                            +5.0   +3.7   +4.4   1.54 -0.04  4/5    -12
+V08 net payout yield                                             +3.8   +2.9   +4.5   1.41 -0.10  3/5    -12
+G02 low capex / assets                                           +5.6   +4.9   +4.3   1.37 +0.04  3/5    -10
+G05 low net operating assets                                     +9.1   +8.3   +5.4   1.28 +0.18  4/5    -19
+T19 free cash flow yield                                         +5.2   +4.4   +3.9   1.24 +0.03  3/5    -15
+G11 low growth in plant and inventory                            +4.6   +3.6   +2.9   1.19 +0.05  3/5     -7
+T21 working capital shrinking                                    +3.5   +2.2   +2.7   1.16 -0.03  4/5     -7
+V07 dividend yield                                               +1.2   +0.3   +3.8   1.04 -0.22  2/5    -19
+C08 net payout yield + momentum                                  +2.0   +0.5   +3.7   0.97 -0.20  2/5    -13
+G07 shrinking share count                                        +4.0   +3.0   +2.7   0.94 +0.02  4/5    -15
+G01 low asset growth                                             +3.4   +2.4   +2.4   0.92 -0.00  3/5    -14
+T34 pays real cash tax                                           +3.1   +2.2   +2.3   0.83 -0.00  2/5    -10
+C06 quality + momentum                                           +3.7   +2.1   +4.6   0.77 -0.16  3/5    -23
+Q19 low capital intensity                                        +6.2   +5.6   +2.8   0.70 +0.18  3/5    -17
+T37 interest paid in cash below expense                          +3.2   +2.4   +1.4   0.60 +0.07  4/5    -10
+V11 sales to enterprise value                                    +4.1   +3.3   +1.9   0.55 +0.08  3/5    -17
+Q06 high gross margin                                            +2.2   +1.5   +2.1   0.54 -0.03  3/5    -15
+T24 payables growing faster than costs                           +0.8   -0.6   +1.4   0.41 -0.12  2/5    -15
+E07 files annual report quickly                                  +2.3   +1.6   +0.7   0.37 +0.05  3/5     -9
+T16 long supplier payment terms (high DPO)                       +2.2   +1.3   +1.0   0.35 +0.02  2/5    -13
+Q04 operating profit / equity                                    -0.3   -1.0   +0.9   0.34 -0.12  3/5    -23
+C11 profitable with low asset growth                             -0.9   -2.0   +0.9   0.30 -0.18  2/5    -19
+C14 treasury strength among volatile stocks                      -0.3   -1.5   +1.1   0.26 -0.16  2/5    -21
+TM8 avoid funding stress, only in stressed markets               +1.2   +0.8   +0.4   0.26 +0.02  4/5     -4
+G04 low inventory growth                                         +1.7   +0.6   +0.8   0.25 -0.01  2/5    -16
+C10 treasury strength + momentum                                 +1.2   -0.4   +1.3   0.24 -0.11  3/5    -30
+T29 cost of debt not rising                                      +1.5   +0.2   +0.4   0.21 -0.01  3/5    -17
+G08 low net debt issuance                                        +1.2   +0.2   +0.4   0.16 -0.01  3/5    -16
+G09 low external financing                                       -0.4   -1.2   +0.4   0.16 -0.10  1/5    -13
+T15 paying suppliers slower (DPO rising)                         +0.1   -1.3   +0.5   0.16 -0.11  2/5    -14
+V04 operating cash flow to price                                 +3.0   +2.0   +0.6   0.16 +0.08  2/5    -31
+Q16 R&D vs market value                                          +5.4   +4.6   +0.4   0.10 +0.26  4/5    -26
+TM4 foreign earners with a falling dollar, against with a rising one   -0.3   -0.2   +0.2   0.08 -0.03  2/5    -14
+V03 sales to price                                               +2.8   +2.1   +0.3   0.07 +0.11  2/5    -23
+T18 free cash flow / assets                                      -1.1   -1.9   +0.1   0.04 -0.12  3/5    -19
+T02 building cash                                                +1.1   -0.1   +0.1   0.04 -0.01  4/5    -10
+Q01 gross profit / assets                                        -2.3   -3.0   +0.1   0.01 -0.19  2/5    -27
+T33 little restricted cash                                       +0.0   +0.0   +0.0   0.00 +0.00  0/5      0
+T28 low reliance on commercial paper                             +0.0   +0.0   +0.0   0.00 +0.00  0/5      0
+C12 low accruals + momentum                                      -1.1   -2.6   -0.1  -0.01 -0.16  2/5    -24
+T25 customers paying upfront (deferred revenue up)               +0.6   -0.5   -0.2  -0.03 -0.02  2/5    -23
+V09 buyback yield                                                +1.3   +0.4   -0.2  -0.05 +0.03  3/5    -22
+T27 unused credit line / assets                                  -0.5   -0.7   -0.1  -0.08 -0.04  0/5     -7
+V06 gross profit to enterprise value                             -0.2   -1.1   -0.5  -0.13 -0.04  3/5    -26
+C15 cheap + treasury strength + momentum                         +0.9   -0.7   -0.5  -0.16 -0.01  2/5    -20
+Q20 operating leverage                                           -0.0   -0.6   -0.5  -0.19 -0.01  2/5    -14
+T20 payouts covered by free cash flow                            +0.7   -0.1   -0.5  -0.24 +0.03  3/5    -13
+Q10 high asset turnover                                          -1.3   -2.0   -0.7  -0.24 -0.08  3/5    -14
+TM5 treasury strength, only in stressed markets                  +0.8   +0.4   -0.5  -0.27 +0.06  3/5     -9
+V02 book to price                                                +2.7   +1.9   -1.2  -0.29 +0.19  3/5    -30
+C01 value + momentum                                             -1.3   -2.9   -1.3  -0.35 -0.10  2/5    -18
+V05 EBITDA to enterprise value                                   -0.7   -1.7   -2.0  -0.49 +0.02  2/5    -31
+C03 gross profitability + book to price                          -1.8   -2.7   -1.7  -0.49 -0.07  3/5    -19
+T03 net cash vs market value                                     +1.5   +0.7   -1.7  -0.50 +0.15  4/5    -16
+E10 fade the reaction to the last filing                         +0.4   -1.4   -1.1  -0.53 -0.02  2/5    -11
+E08 quarterly operating profit growth                            -0.8   -2.3   -1.8  -0.53 -0.03  3/5    -24
+T26 bad-debt allowance not rising                                -0.4   -1.8   -1.6  -0.60 -0.01  2/5    -21
+Q12 low accruals                                                 -1.1   -1.9   -1.7  -0.61 -0.01  3/5    -17
+G10 low goodwill growth (few acquisitions)                       -0.2   -1.2   -1.4  -0.65 +0.01  3/5    -13
+T04 low net debt / EBITDA                                        +2.1   +1.4   -2.6  -0.67 +0.25  3/5    -19
+T05 paying down net debt                                         +0.4   -0.8   -1.3  -0.68 +0.03  2/5    -11
+E03 quarterly sales growth                                       -1.5   -2.7   -2.7  -0.68 -0.00  2/5    -29
+T14 inventory days falling                                       -0.6   -1.8   -2.0  -0.69 +0.01  1/5    -19
+T01 cash-rich (cash / assets)                                    +1.5   +0.7   -2.7  -0.76 +0.21  3/5    -15
+C09 treasury strength + cheap                                    -0.6   -1.7   -3.1  -0.79 +0.09  2/5    -29
+Q02 return on assets                                             -5.4   -6.1   -2.9  -0.83 -0.20  2/5    -29
+E05 quarterly operating margin up                                -2.0   -3.7   -2.6  -0.84 -0.07  2/5    -24
+T31 FX losers rebound                                            -2.5   -3.4   -3.1  -0.86 -0.02  1/5    -21
+TM3 little short-term debt, only while rates are rising          -0.6   -1.2   -1.7  -0.88 +0.03  2/5    -17
+T36 avoid funding-stress score                                   -0.0   -1.1   -2.2  -0.89 +0.07  2/5    -13
+V01 earnings yield                                               -1.7   -2.7   -3.5  -0.91 +0.05  1/5    -34
+Q03 return on equity                                             -4.3   -5.1   -2.7  -0.94 -0.15  2/5    -23
+E02 quarterly profit up vs a year ago                            -1.9   -3.5   -3.1  -1.06 -0.02  2/5    -22
+T12 cash conversion cycle shortening                             -2.4   -3.7   -3.3  -1.10 -0.03  2/5    -22
+T07 little debt due within a year                                -0.7   -1.8   -2.5  -1.12 +0.05  1/5    -16
+C05 quality composite                                            -3.9   -4.8   -4.7  -1.15 -0.01  1/5    -33
+E09 follow the reaction to the last filing                       -0.3   -2.2   -2.4  -1.16 +0.01  2/5    -16
+Q14 low liabilities / assets                                     -4.7   -5.3   -4.3  -1.18 -0.07  1/5    -26
+T35 treasury strength score                                      -0.6   -1.6   -3.7  -1.20 +0.13  2/5    -17
+V10 operating profit to enterprise value                         -3.4   -4.3   -5.0  -1.20 +0.04  2/5    -36
+T39 cash covers a year of costs                                  +0.1   -0.7   -3.5  -1.22 +0.18  1/5    -16
+C13 Piotroski score among cheap stocks                           -3.4   -4.7   -4.0  -1.24 -0.04  2/5    -26
+Q17 overheads falling vs sales                                   -2.7   -3.7   -4.1  -1.34 +0.03  2/5    -25
+T13 collecting faster (DSO falling)                              -2.0   -3.3   -4.2  -1.36 +0.05  2/5    -26
+T40 debt falling vs assets                                       -2.1   -3.3   -3.1  -1.38 -0.02  1/5    -21
+V12 tangible book to price                                       -1.3   -2.0   -4.5  -1.41 +0.16  2/5    -26
+Q15 return on invested capital                                   -2.9   -3.7   -4.6  -1.45 +0.06  1/5    -28
+TM2 low net debt, only while rates are rising                    -1.9   -2.4   -5.2  -1.50 +0.18  2/5    -20
+C02 cheap and profitable (magic formula)                         -3.1   -4.0   -4.9  -1.52 +0.06  2/5    -33
+TM1 cash-rich, only while rates are rising                       -2.1   -2.5   -4.8  -1.56 +0.14  1/5    -18
+T10 high quick ratio                                             -0.4   -1.2   -5.1  -1.58 +0.25  1/5    -18
+T22 receivables not outgrowing sales                             -2.5   -3.8   -5.0  -1.60 +0.08  2/5    -29
+T08 cash covers debt due within a year                           -0.0   -1.0   -5.2  -1.64 +0.26  2/5    -24
+E06 quarterly gross margin up                                    -6.4   -7.9   -7.4  -1.83 -0.03  0/5    -40
+T32 high share of profit earned abroad                           -2.7   -3.5   -5.8  -1.85 +0.14  2/5    -26
+Q11 asset turnover rising                                        -3.0   -4.1   -4.4  -1.86 +0.02  1/5    -21
+T09 high current ratio                                           -1.3   -2.1   -6.6  -1.87 +0.28  1/5    -21
+Q08 high operating margin                                        -5.8   -6.5   -5.2  -1.92 -0.08  0/5    -34
+T30 small FX gains and losses (well hedged)                      -7.9   -8.8   -8.6  -1.98 -0.01  1/5    -41
+T23 inventory not outgrowing sales                               -4.8   -6.0   -6.2  -2.02 +0.01  0/5    -28
+Q05 cash-based operating profit                                  -4.7   -5.7   -5.7  -2.03 -0.00  1/5    -34
+Q18 little goodwill                                              -3.8   -4.5   -5.5  -2.12 +0.07  1/5    -28
+Q13 Piotroski score                                              -5.1   -6.2   -4.8  -2.15 -0.09  1/5    -27
+T06 high interest cover                                          -5.7   -6.4   -7.6  -2.17 +0.08  1/5    -35
+G13 high sales growth                                            -6.2   -7.0   -8.0  -2.44 +0.06  0/5    -35
+Q07 gross margin rising                                          -7.0   -7.9   -7.5  -2.48 -0.03  0/5    -37
+TM7 high interest cover, only while rates are rising             -7.1   -7.5   -8.3  -2.78 +0.05  0/5    -34
+E01 annual profit up vs assets                                   -5.2   -6.2   -7.6  -3.03 +0.09  0/5    -33
+Q09 operating margin rising                                      -6.8   -7.8   -8.8  -3.32 +0.06  0/5    -40
+
+SCREEN 2  2017-2022
+
+strategy                                                        gross    net  alpha      t  beta  yrs+ maxDD
+Q04 operating profit / equity                                    +8.8   +8.0   +9.6   2.59 -0.12  6/6    -20
+TM4 foreign earners with a falling dollar, against with a rising one   +6.6   +6.6   +7.2   2.26 -0.05  4/6    -14
+Q10 high asset turnover                                          +6.8   +6.1   +7.7   2.05 -0.12  5/6    -13
+T17 profit backed by cash (OCF / (NI + D&A))                     +5.1   +4.3   +4.0   1.84 +0.02  6/6     -8
+Q03 return on equity                                             +5.8   +5.0   +6.7   1.78 -0.13  5/6    -20
+T25 customers paying upfront (deferred revenue up)               +8.6   +7.5   +7.3   1.68 +0.01  5/6    -18
+Q15 return on invested capital                                   +7.6   +6.8   +7.4   1.68 -0.05  5/6    -20
+Q17 overheads falling vs sales                                   +5.1   +4.0   +5.1   1.66 -0.08  3/6    -18
+T18 free cash flow / assets                                      +6.1   +5.4   +7.8   1.57 -0.18  4/6    -24
+G09 low external financing                                       +4.4   +3.7   +3.9   1.50 -0.02  5/6    -10
+Q12 low accruals                                                 +3.8   +3.0   +3.7   1.40 -0.06  4/6     -8
+T34 pays real cash tax                                           +4.7   +3.9   +4.1   1.30 -0.01  5/6    -13
+TM6 free cash flow yield, only while bond yields rise            +5.4   +4.9   +4.7   1.29 +0.02  4/6    -14
+Q02 return on assets                                             +4.3   +3.6   +6.8   1.27 -0.24  4/6    -32
+C07 quality + low volatility                                     +1.0   +0.0   +8.0   1.24 -0.59  3/6    -54
+T30 small FX gains and losses (well hedged)                      +5.1   +4.3   +4.2   1.21 +0.00  4/6    -13
+E07 files annual report quickly                                  +2.8   +2.0   +3.6   1.21 -0.11  5/6    -17
+C14 treasury strength among volatile stocks                      +6.7   +5.4   +6.7   1.20 -0.10  4/6    -25
+T36 avoid funding-stress score                                   +5.0   +4.0   +3.8   0.92 +0.01  4/6    -23
+T07 little debt due within a year                                +2.8   +1.7   +1.6   0.89 +0.00  4/6    -11
+Q06 high gross margin                                            +2.4   +1.6   +4.4   0.89 -0.21  3/6    -35
+T27 unused credit line / assets                                  +1.5   +1.3   +1.4   0.88 -0.01  2/6     -5
+T35 treasury strength score                                      +5.4   +4.4   +3.8   0.85 +0.05  4/6    -20
+Q01 gross profit / assets                                        +2.8   +2.1   +3.6   0.83 -0.12  3/6    -23
+T06 high interest cover                                          +4.0   +3.3   +3.9   0.83 -0.04  4/6    -23
+T03 net cash vs market value                                     +4.1   +3.4   +3.9   0.79 -0.04  4/6    -25
+TM5 treasury strength, only in stressed markets                  +3.6   +3.1   +2.8   0.78 +0.02  3/6    -18
+C05 quality composite                                            +4.7   +3.8   +3.9   0.78 -0.01  4/6    -21
+T02 building cash                                                +2.8   +1.5   +1.9   0.70 -0.02  3/6    -17
+TM3 little short-term debt, only while rates are rising          +1.7   +1.0   +0.9   0.69 +0.01  3/6     -8
+C06 quality + momentum                                           +4.1   +2.6   +5.4   0.66 -0.21  4/6    -41
+TM8 avoid funding stress, only in stressed markets               +2.6   +2.0   +2.0   0.63 -0.00  3/6    -22
+Q16 R&D vs market value                                          +6.0   +5.2   +2.5   0.62 +0.20  5/6    -18
+T01 cash-rich (cash / assets)                                    +5.6   +4.8   +3.1   0.59 +0.12  4/6    -27
+Q05 cash-based operating profit                                  +2.3   +1.4   +2.1   0.58 -0.06  3/6    -19
+C11 profitable with low asset growth                             +1.5   +0.4   +2.1   0.58 -0.12  2/6    -16
+Q08 high operating margin                                        +1.1   +0.4   +2.3   0.56 -0.14  4/6    -27
+C02 cheap and profitable (magic formula)                         +3.8   +2.9   +2.1   0.51 +0.06  2/6    -18
+C12 low accruals + momentum                                      +0.9   -0.6   +2.9   0.49 -0.26  3/6    -39
+G05 low net operating assets                                     +5.0   +4.2   +2.1   0.48 +0.16  4/6    -23
+C10 treasury strength + momentum                                 +1.3   -0.3   +3.3   0.45 -0.27  3/6    -45
+T11 short cash conversion cycle                                  +1.9   +1.0   +1.5   0.44 -0.04  3/6    -17
+C08 net payout yield + momentum                                  +1.7   +0.2   +1.8   0.39 -0.12  3/6    -29
+E10 fade the reaction to the last filing                         +3.6   +1.7   +1.0   0.38 +0.05  5/6    -10
+T29 cost of debt not rising                                      +1.6   +0.4   +0.9   0.37 -0.03  3/6    -14
+V08 net payout yield                                             +4.9   +4.1   +1.8   0.32 +0.17  4/6    -25
+T04 low net debt / EBITDA                                        +3.5   +2.7   +1.5   0.31 +0.09  4/6    -25
+C04 free cash flow yield + buybacks                              +5.9   +5.0   +1.6   0.31 +0.25  4/6    -29
+Q20 operating leverage                                           +0.9   +0.3   +0.8   0.27 -0.04  4/6    -14
+V07 dividend yield                                               +3.8   +2.9   +1.6   0.27 +0.10  3/6    -29
+T10 high quick ratio                                             +3.7   +2.9   +1.2   0.25 +0.13  4/6    -19
+E04 sales growth accelerating                                    +0.8   -0.8   +0.7   0.16 -0.11  3/6    -33
+T20 payouts covered by free cash flow                            +1.6   +0.7   +0.5   0.14 +0.02  3/6    -19
+T26 bad-debt allowance not rising                                +1.0   -0.3   +0.4   0.14 -0.05  3/6    -20
+T19 free cash flow yield                                         +4.1   +3.2   +0.6   0.12 +0.20  4/6    -29
+T38 net working capital light                                    +0.6   -0.3   +0.4   0.11 -0.05  2/6    -23
+T39 cash covers a year of costs                                  +2.5   +1.7   +0.1   0.03 +0.11  3/6    -22
+C15 cheap + treasury strength + momentum                         +0.6   -1.0   +0.0   0.01 -0.08  3/6    -28
+T05 paying down net debt                                         +0.8   -0.3   +0.0   0.00 -0.03  2/6    -19
+T28 low reliance on commercial paper                             +0.0   +0.0   +0.0   0.00 +0.00  0/6      0
+T33 little restricted cash                                       +0.0   +0.0   +0.0   0.00 +0.00  0/6      0
+G12 low equity growth                                            +2.1   +1.0   -0.0  -0.01 +0.08  3/6    -24
+V09 buyback yield                                                +3.9   +3.1   -0.1  -0.01 +0.23  4/6    -24
+G13 high sales growth                                            +1.0   +0.0   -0.1  -0.02 +0.01  4/6    -22
+G07 shrinking share count                                        +2.4   +1.5   -0.1  -0.03 +0.12  3/6    -24
+T32 high share of profit earned abroad                           +1.7   +1.0   -0.1  -0.05 +0.08  3/6    -18
+T24 payables growing faster than costs                           +1.1   -0.3   -0.2  -0.06 -0.01  3/6    -15
+TM1 cash-rich, only while rates are rising                       +2.4   +1.9   -0.3  -0.07 +0.16  2/6    -26
+T09 high current ratio                                           +2.8   +2.0   -0.5  -0.10 +0.18  4/6    -24
+Q07 gross margin rising                                          +0.4   -0.6   -0.3  -0.11 -0.02  3/6    -17
+Q13 Piotroski score                                              -1.3   -2.4   -0.4  -0.12 -0.15  3/6    -23
+E02 quarterly profit up vs a year ago                            -0.1   -1.8   -0.5  -0.13 -0.09  2/6    -30
+V11 sales to enterprise value                                    +2.6   +1.8   -0.9  -0.16 +0.20  3/6    -40
+E03 quarterly sales growth                                       -0.6   -2.0   -1.1  -0.19 -0.07  2/6    -43
+T21 working capital shrinking                                    +0.3   -1.0   -0.5  -0.19 -0.04  2/6    -15
+Q09 operating margin rising                                      -0.7   -1.7   -0.8  -0.20 -0.06  3/6    -24
+T08 cash covers debt due within a year                           +2.8   +1.8   -0.7  -0.20 +0.19  3/6    -21
+V04 operating cash flow to price                                 +2.4   +1.5   -1.4  -0.20 +0.22  2/6    -46
+E08 quarterly operating profit growth                            -0.6   -2.1   -1.0  -0.20 -0.08  1/6    -36
+E01 annual profit up vs assets                                   -0.9   -1.8   -1.0  -0.26 -0.06  3/6    -26
+C01 value + momentum                                             -1.0   -2.5   -1.3  -0.27 -0.09  3/6    -36
+C09 treasury strength + cheap                                    +2.0   +0.9   -1.5  -0.29 +0.18  3/6    -37
+V03 sales to price                                               +2.1   +1.3   -1.9  -0.29 +0.24  2/6    -41
+E05 quarterly operating margin up                                -1.1   -2.8   -1.5  -0.33 -0.10  1/6    -31
+TM7 high interest cover, only while rates are rising             +0.1   -0.4   -1.1  -0.34 +0.05  3/6    -14
+V10 operating profit to enterprise value                         +0.3   -0.6   -2.3  -0.36 +0.12  2/6    -41
+C16 cash conversion improving + cheap                            +1.1   -0.2   -1.8  -0.38 +0.12  2/6    -34
+G06 low sales growth                                             -1.1   -2.0   -1.9  -0.40 -0.01  2/6    -28
+G04 low inventory growth                                         -0.3   -1.4   -1.5  -0.41 +0.01  1/6    -25
+Q19 low capital intensity                                        -0.0   -0.7   -1.5  -0.43 +0.06  3/6    -22
+Q14 low liabilities / assets                                     -2.8   -3.5   -1.9  -0.44 -0.12  2/6    -26
+T14 inventory days falling                                       +0.1   -1.1   -1.4  -0.46 +0.02  2/6    -22
+G11 low growth in plant and inventory                            +0.1   -0.8   -1.6  -0.47 +0.06  1/6    -22
+T16 long supplier payment terms (high DPO)                       -2.2   -3.1   -1.7  -0.54 -0.10  1/6    -25
+V06 gross profit to enterprise value                             -1.3   -2.2   -3.7  -0.57 +0.11  2/6    -43
+G03 low capex growth                                             -1.0   -1.9   -1.7  -0.63 -0.01  3/6    -17
+V05 EBITDA to enterprise value                                   -1.5   -2.4   -4.6  -0.66 +0.16  2/6    -50
+V01 earnings yield                                               -0.3   -1.2   -3.9  -0.69 +0.20  2/6    -38
+Q11 asset turnover rising                                        -1.2   -2.4   -2.3  -0.72 -0.01  1/6    -27
+TM2 low net debt, only while rates are rising                    -0.4   -0.8   -2.6  -0.74 +0.13  2/6    -25
+T15 paying suppliers slower (DPO rising)                         -2.0   -3.4   -2.9  -0.86 -0.04  3/6    -26
+C13 Piotroski score among cheap stocks                           -4.3   -5.6   -3.9  -0.87 -0.13  1/6    -38
+T23 inventory not outgrowing sales                               -2.4   -3.7   -3.4  -0.96 -0.02  2/6    -35
+T31 FX losers rebound                                            -2.9   -3.8   -3.0  -0.97 -0.06  1/6    -30
+C03 gross profitability + book to price                          -2.1   -3.0   -4.7  -0.98 +0.13  2/6    -37
+T37 interest paid in cash below expense                          -0.8   -1.6   -2.7  -0.98 +0.08  4/6    -24
+Q18 little goodwill                                              -0.8   -1.4   -3.4  -1.01 +0.14  2/6    -31
+E06 quarterly gross margin up                                    -2.0   -3.7   -3.5  -1.01 -0.02  2/6    -34
+G02 low capex / assets                                           -1.2   -1.9   -2.9  -1.02 +0.08  2/6    -28
+G01 low asset growth                                             -2.8   -3.8   -4.0  -1.03 +0.02  1/6    -38
+G10 low goodwill growth (few acquisitions)                       -1.6   -2.7   -3.0  -1.08 +0.02  1/6    -24
+T22 receivables not outgrowing sales                             -1.9   -3.3   -4.4  -1.11 +0.08  2/6    -27
+T12 cash conversion cycle shortening                             -1.9   -3.2   -3.3  -1.14 +0.01  3/6    -26
+V12 tangible book to price                                       -0.9   -1.6   -5.1  -1.23 +0.26  2/6    -38
+T40 debt falling vs assets                                       -3.0   -4.2   -3.4  -1.25 -0.06  0/6    -29
+V02 book to price                                                -4.4   -5.2   -9.3  -1.36 +0.31  2/6    -54
+T13 collecting faster (DSO falling)                              -2.7   -4.0   -5.1  -1.36 +0.08  2/6    -30
+G08 low net debt issuance                                        -3.0   -3.9   -3.6  -1.44 -0.02  2/6    -36
+E09 follow the reaction to the last filing                       -3.7   -5.6   -4.9  -1.97 -0.05  1/6    -31
+
+t >= 1.5: screen 1 11, screen 2 10 of 119 (about 8 each by luck)
+PROMOTED (both screens): ['T17']
+
+CONFIRM  2023-2026 (promoted only)
+
+strategy                                                        gross    net  alpha      t  beta  yrs+ maxDD
+T17 profit backed by cash (OCF / (NI + D&A))                     +3.2   +2.4   +2.4   0.75 +0.00  3/4    -10
+FAIL  T17 profit backed by cash (OCF / (NI + D&A)): alpha +2.4%/yr, t=0.75, 3/4 years positive; 23:+2 24:+7 25:-1 26:+2

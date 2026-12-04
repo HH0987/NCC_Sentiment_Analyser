@@ -1,0 +1,2 @@
+id,name,gross,net,alpha,t,beta,sharpe_g,sharpe_n,pos,nyr,dd,turn,years,passed
+T17,T17 profit backed by cash (OCF / (NI + D&A)),0.03248,0.02438,0.02406,0.74584,0.00215,0.51268,0.38528,3,4,-0.09862,0.01228,23:+2 24:+7 25:-1 26:+2,False
