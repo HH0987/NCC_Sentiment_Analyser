@@ -9,6 +9,7 @@
     python research/lab.py "<signal>" --final           (open 2023-26 once for this exact strategy)
 
 A signal is a formula over monthly company data: higher value = buy, lower = sell short.
+A formula starting with a minus sign must be written neg(...), e.g. neg(ccc).
 Helpers: rank(x) across all companies, srank(x) within sector, z(x), neg/abs/log, where(cond, x), top(x, share).
 Iterate on EXPLORE (2012-2019). CHECK (2020-22) and FINAL (2023-26) are deliberately harder to open.
 """
@@ -30,6 +31,7 @@ STORE = os.path.join(HERE, "lab_store_large.pkl")
 LOG = os.path.join(HERE, "lab_log.csv")
 RUNS = os.path.join(HERE, "lab_runs")
 PERIODS = {"explore": ("2012-01-01", "2019-12-31"), "check": ("2020-01-01", "2022-12-31"), "final": ("2023-01-01", "2026-12-31")}
+PRIOR_TRIES = 240      # fundamentals strategies already tested on this same data before the lab existed (PREREG6-8)
 SWITCHES = ("rates_up", "rates_down", "yields_up", "yields_down", "dollar_up", "dollar_down", "stress", "calm")
 
 
@@ -216,7 +218,7 @@ def run(args):
     sg = stats(gross, e.mkt, P)
     ids = {r_["id"] for r_ in prev} | {hid}
     n_try = len(ids)
-    tb = bar(n_try)
+    tb = bar(n_try + PRIOR_TRIES)
     sl = slice(P[0], P[1])
     out = []
     A = out.append
@@ -298,10 +300,10 @@ def run(args):
         A(f"  today it would buy: {', '.join(last.index[-5:][::-1])};  sell: {', '.join(last.index[:5])}")
     A("")
     A("5. HONESTY METER")
-    A(f"  {n_try} different strategies tried in this lab. With that many, luck alone reaches t = {tb:.2f}. This one: t = {st['t']:.2f} -> "
+    A(f"  {n_try} strategies tried in this lab, plus {PRIOR_TRIES} tested on the same data before it. With that many, luck alone reaches t = {tb:.2f}. This one: t = {st['t']:.2f} -> "
       + ("ABOVE the luck bar" if st["t"] >= tb else "below the luck bar"))
     if stage == "explore":
-        A("  This is the practice period. Promising = above the bar here, steady ladder, edge left in section 3. Then --check.")
+        A("  Practice period. Worth a --check if: t >= 2 here, a steady ladder, most years positive, and edge left in section 3.")
     elif stage == "check":
         ex = stats(net, e.mkt, PERIODS["explore"])
         A(f"  explore was {ex['alpha']*100:+.1f}% (t = {ex['t']:.2f}); check is {st['alpha']*100:+.1f}% (t = {st['t']:.2f}). Same sign and t >= 1.5 here earns a --final.")
@@ -342,7 +344,7 @@ def main():
         return
     if a.log:
         rows = attempts()
-        print(f"{len({r['id'] for r in rows})} strategies, {len(rows)} runs. Luck bar now: t = {bar(len({r['id'] for r in rows})):.2f}\n")
+        print(f"{len({r['id'] for r in rows})} strategies, {len(rows)} runs (plus {PRIOR_TRIES} earlier tests). Luck bar now: t = {bar(len({r['id'] for r in rows}) + PRIOR_TRIES):.2f}\n")
         for r in rows:
             print(f"{r['id']} {r['stage']:8s} edge {float(r['alpha_pct']):+5.1f}%  t {float(r['t']):+5.2f}  after known factors t {float(r['factor_adj_t']):+5.2f}  {r['signal'][:60]}  {('- ' + r['note']) if r['note'] else ''}")
         return
