@@ -241,3 +241,27 @@ TM   8 -0.63  0.56  0.50
 V   12 -0.11 -0.41  0.25
 
 Full output: results_fund/.
+
+# Sector-adjusted fundamentals, 119 strategies (4 Dec 2026, PREREG7.md, rules committed before any fundamentals result was seen)
+
+493 of 612 tickers have a sector; the rest ranked together as Other. Screen 1: 8 of 119 at t >= 1.5. Screen 2: 5 of 119. About 8 each by luck.
+Promoted: none. The 2023-26 confirm period was not run for this set.
+
+Both screens positive: 20 of 119; both negative: 44; correlation of t across screens 0.19; correlation of combined t, raw vs sector-adjusted 0.83
+
+| Strategy | 2012-16 alpha %/yr (t) | 2017-22 alpha %/yr (t) | Combined t | Combined t, raw version |
+|---|---|---|---|---|
+| TM6 free cash flow yield, only while bond yields rise | +3.1 (2.07) | +4.0 (1.24) | 2.34 | 2.07 |
+| TM4 foreign earners with a falling dollar, against with a rising one | +1.2 (0.42) | +7.3 (2.64) | 2.17 | 1.65 |
+| G12 low equity growth | +5.7 (2.77) | +0.8 (0.28) | 2.15 | 1.14 |
+| C04 free cash flow yield + buybacks | +5.6 (2.22) | +1.3 (0.30) | 1.78 | 1.56 |
+| G03 low capex growth | +4.9 (2.38) | -0.2 (-0.09) | 1.62 | 1.68 |
+| G07 shrinking share count | +3.5 (1.72) | +1.5 (0.53) | 1.59 | 0.65 |
+| Q12 low accruals | -0.4 (-0.20) | +4.6 (2.30) | 1.48 | 0.56 |
+| T17 profit backed by cash (OCF / (NI + D&A)) | +1.1 (0.60) | +2.5 (1.40) | 1.42 | 3.01 |
+| T34 pays real cash tax | +1.1 (0.52) | +3.3 (1.42) | 1.37 | 1.50 |
+| Q20 operating leverage | +1.7 (0.81) | +2.7 (1.12) | 1.36 | 0.05 |
+
+T17 sector-adjusted: +1.1 (0.60), +2.5 (1.40)
+
+Profit backed by cash (the one raw-version promotion) roughly halves once sector is removed, so part of its raw result was a sector tilt.
