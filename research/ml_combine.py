@@ -60,7 +60,7 @@ def main():
     from sklearn.linear_model import Ridge
     s = pickle.load(open(sys.argv[1], "rb"))
     eng = Engine(s)
-    X, (Y, known) = features(s, eng), None
+    X = features(s, eng)
     Y, known = target(s, eng)
     names, mends, U = list(X), s["mends"], s["uni_m"]
     cube = np.stack([X[k].to_numpy() for k in names], axis=2)          # month x company x feature

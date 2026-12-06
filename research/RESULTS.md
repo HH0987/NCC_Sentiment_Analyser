@@ -348,3 +348,17 @@ Verdict: FAIL on the screen; the 2018-2026 confirm period was not opened and sta
 The reversal after the date is no bigger than the placebo, and it only worked in 2009-2011. The money was in the run-up between announcement and the effective date, which cannot be traded from this file because it holds effective dates only.
 Next step if pursued: collect announcement dates (S&P press releases) and test buying at the announcement close and selling at the buying close.
 Files: research/out/index_flow_screen.md.
+
+## ML combination of the fundamentals (PREREG12, 6 Dec 2026)
+
+108 features built mechanically from the lab store, sector-ranked; refit each December on past data only; long top fifth, short bottom fifth within sector.
+
+| Model | Explore 2015-2019 alpha | t | Years positive |
+|---|---|---|---|
+| Ridge (benchmark) | +1.5% | 0.67 | 3 of 5 |
+| Boosted trees | +2.9% | 1.40 | 4 of 5 |
+
+Verdict: FAIL (pass mark t 2.0). Check 2020-2022 and final 2023-2026 were not opened for this model.
+Trees beat the linear model, so there is some interaction between fields, but not enough to clear the bar. They lean most on trading volume, current liabilities, and changes in net debt and working capital.
+This is the baseline any richer model (text, people, settlement) has to beat: +2.9% a year, t 1.40.
+Files: research/out/ml_combine.md.
