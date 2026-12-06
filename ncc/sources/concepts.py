@@ -1,0 +1,62 @@
+"""The metric dictionary: every measurable item, its kind, and the raw filing tags that feed it (best first).
+Adding an item here and re-running `ingest reference` then `ingest normalize` is all it takes to make it available."""
+I, A, Q = "instant", "flow_annual", "flow_quarter"
+STALE = {I: 280, A: 550, Q: 200}
+REV = ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet", "RevenueFromContractWithCustomerIncludingAssessedTax"]
+SH = ["WeightedAverageNumberOfDilutedSharesOutstanding", "WeightedAverageNumberOfSharesOutstandingBasic"]
+FUNDAMENTALS = {
+    "at": (I, "USD", ["Assets"]), "lt": (I, "USD", ["Liabilities"]),
+    "eq": (I, "USD", ["StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"]),
+    "ca": (I, "USD", ["AssetsCurrent"]), "cl": (I, "USD", ["LiabilitiesCurrent"]),
+    "cash_only": (I, "USD", ["CashAndCashEquivalentsAtCarryingValue", "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"]),
+    "sti": (I, "USD", ["ShortTermInvestments", "MarketableSecuritiesCurrent", "AvailableForSaleSecuritiesCurrent"]),
+    "cashsti": (I, "USD", ["CashCashEquivalentsAndShortTermInvestments"]),
+    "rec": (I, "USD", ["AccountsReceivableNetCurrent", "ReceivablesNetCurrent"]), "inv": (I, "USD", ["InventoryNet"]),
+    "ap": (I, "USD", ["AccountsPayableCurrent", "AccountsPayableTradeCurrent"]),
+    "ltd": (I, "USD", ["LongTermDebtNoncurrent", "LongTermDebtAndCapitalLeaseObligations", "LongTermDebt"]),
+    "std": (I, "USD", ["LongTermDebtCurrent", "DebtCurrent", "LongTermDebtAndCapitalLeaseObligationsCurrent", "ShortTermBorrowings"]),
+    "cp": (I, "USD", ["CommercialPaper"]), "gw": (I, "USD", ["Goodwill"]),
+    "intan": (I, "USD", ["IntangibleAssetsNetExcludingGoodwill"]), "ppe": (I, "USD", ["PropertyPlantAndEquipmentNet"]),
+    "defrev": (I, "USD", ["ContractWithCustomerLiabilityCurrent", "DeferredRevenueCurrent"]),
+    "revolver": (I, "USD", ["LineOfCreditFacilityRemainingBorrowingCapacity"]),
+    "allow": (I, "USD", ["AllowanceForDoubtfulAccountsReceivableCurrent"]),
+    "rcash": (I, "USD", ["RestrictedCashAndCashEquivalentsAtCarryingValue", "RestrictedCashCurrent", "RestrictedCash"]),
+    "shc": (I, "shares", ["CommonStockSharesOutstanding", "EntityCommonStockSharesOutstanding"]),
+    "rev": (A, "USD", REV), "cogs": (A, "USD", ["CostOfRevenue", "CostOfGoodsAndServicesSold", "CostOfGoodsSold"]),
+    "gp_rep": (A, "USD", ["GrossProfit"]), "opi": (A, "USD", ["OperatingIncomeLoss"]), "ni": (A, "USD", ["NetIncomeLoss"]),
+    "ocf": (A, "USD", ["NetCashProvidedByUsedInOperatingActivities", "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"]),
+    "capex_raw": (A, "USD", ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"]),
+    "intexp_raw": (A, "USD", ["InterestExpense", "InterestExpenseDebt", "InterestAndDebtExpense"]),
+    "tax": (A, "USD", ["IncomeTaxExpenseBenefit"]),
+    "pretax": (A, "USD", ["IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+                          "IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments"]),
+    "pretax_f": (A, "USD", ["IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign"]),
+    "div_raw": (A, "USD", ["PaymentsOfDividends", "PaymentsOfDividendsCommonStock"]),
+    "buyb_raw": (A, "USD", ["PaymentsForRepurchaseOfCommonStock"]), "isseq_raw": (A, "USD", ["ProceedsFromIssuanceOfCommonStock"]),
+    "issd": (A, "USD", ["ProceedsFromIssuanceOfLongTermDebt", "ProceedsFromIssuanceOfDebt"]),
+    "repd": (A, "USD", ["RepaymentsOfLongTermDebt", "RepaymentsOfDebt"]),
+    "rd": (A, "USD", ["ResearchAndDevelopmentExpense"]), "sga": (A, "USD", ["SellingGeneralAndAdministrativeExpense"]),
+    "da_raw": (A, "USD", ["DepreciationDepletionAndAmortization", "DepreciationAndAmortization", "DepreciationAmortizationAndAccretionNet"]),
+    "fxgl": (A, "USD", ["ForeignCurrencyTransactionGainLossBeforeTax"]),
+    "intpaid": (A, "USD", ["InterestPaidNet", "InterestPaid"]), "taxpaid": (A, "USD", ["IncomeTaxesPaidNet", "IncomeTaxesPaid"]),
+    "shd": (A, "shares", SH), "rev_q": (Q, "USD", REV), "ni_q": (Q, "USD", ["NetIncomeLoss"]), "opi_q": (Q, "USD", ["OperatingIncomeLoss"]),
+    "gp_q": (Q, "USD", ["GrossProfit"]), "shd_q": (Q, "shares", SH),
+    # banks
+    "dep": (I, "USD", ["Deposits"]),
+    "dep_nib": (I, "USD", ["NoninterestBearingDepositLiabilities", "NoninterestBearingDepositLiabilitiesDomestic"]),
+    "dep_time": (I, "USD", ["TimeDeposits", "TimeDepositsAtOrAboveFDICInsuranceLimit", "TimeDeposits100000OrMore"]),
+    "fhlb": (I, "USD", ["AdvancesFromFederalHomeLoanBanks", "FederalHomeLoanBankAdvancesLongTerm"]),
+    "oborrow": (I, "USD", ["OtherBorrowings", "OtherShortTermBorrowings"]),
+    "loans": (I, "USD", ["LoansAndLeasesReceivableNetReportedAmount", "LoansAndLeasesReceivableNetOfDeferredIncome",
+                         "FinancingReceivableExcludingAccruedInterestAfterAllowanceForCreditLoss", "NotesReceivableNet"]),
+    "aoci": (I, "USD", ["AccumulatedOtherComprehensiveIncomeLossNetOfTax"]),
+    "htm": (I, "USD", ["HeldToMaturitySecurities", "DebtSecuritiesHeldToMaturityAmortizedCostAfterAllowanceForCreditLoss"]),
+    "int_dep": (A, "USD", ["InterestExpenseDeposits"]), "nii": (A, "USD", ["InterestIncomeExpenseNet"]),
+    "prov": (A, "USD", ["ProvisionForLoanAndLeaseLosses", "ProvisionForLoanLeaseAndOtherLosses", "ProvisionForCreditLosses"]),
+    "nonint_exp": (A, "USD", ["NoninterestExpense"]), "nonint_inc": (A, "USD", ["NoninterestIncome"]),
+}
+SERIES = {"effr": "Effective fed funds rate", "vix": "VIX index", "dxy": "US dollar index", "tnx": "10-year Treasury yield"}
+DOMAINS = {"large_fundamentals": ("S&P 500 members, prices and SEC fundamentals", 240), "large_prices": ("Liquid US stocks, price and volume only", 250),
+           "calendar": ("Market-level calendar and timing rules", 30), "settlement": ("Fails-to-deliver and settlement stress", 0),
+           "filing_text": ("Scores derived from filing text", 0), "banks": ("Listed US banks (survivors only)", 25),
+           "small_fundamentals": ("Smaller US companies (survivors only)", 119)}

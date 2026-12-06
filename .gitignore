@@ -184,3 +184,6 @@ research/lab_store_large.pkl
 research/lab_runs/
 research/lab_live.py
 research/lab_log.csv
+research/ncc.duckdb
+research/ncc.duckdb.wal
+research/frame_*.pkl
