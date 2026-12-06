@@ -317,3 +317,17 @@ Strategies at t <= -2 in both screens: 1
 Strategies at t <= -2 in both screens: 7
 
 Reading: nothing promoted in either set. The strongly negative, repeatable results (conservative balance sheets losing to stretched ones) are what survivors-only data produces: stretched companies that failed are missing, so the stretched ones left look like winners. They are not evidence for the reverse trade.
+
+## Month-end rebalancing flow (PREREG10, 6 Dec 2026)
+
+Rule: in the last three trading days of the month, hold SPY minus AGG opposite to the month's stock-minus-bond gap, sized by the gap (5% = full). Costs 8 bps round trip.
+
+| Test | Screen 2005-2017 | Confirm 2018-2026 |
+|---|---|---|
+| H1 stocks minus bonds | +26 bps a month, t 2.40, 11 of 13 years: PASS | +9 bps, t 0.84, 7 of 10 years: FAIL |
+| H3 dollar | +17 bps, t 3.17, 10 of 11 years: PASS | -3 bps, t -0.68: FAIL |
+| H2 snap-back (first 3 days) | +30 bps, t 2.64 (info) | -9 bps, t -0.70: FAIL |
+| Mid-month placebo (H1) | -1 bps, t -0.09 | -18 bps, t -1.26 |
+
+Verdict: not confirmed. The effect was real in 2005-2017 (clean placebo, larger gaps gave larger returns) and has faded since. H1 kept its sign but at a third of the size; scaling by gap size no longer holds; the dollar leg and the snap-back are gone. Consistent with a published, crowded effect. The confirm period is now spent for H1, H2 and H3.
+Files: research/out/month_end_screen.md, research/out/month_end_confirm.md.
