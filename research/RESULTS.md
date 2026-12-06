@@ -375,3 +375,28 @@ Files: research/out/ml_combine.md.
 | Profit backed by cash, not adjusted | +2.9% | 1.30 | 4 of 5 | 1.7x |
 
 On equal terms the ML model beats the single rule (+2.9% against +0.9%). The single rule only matches it when allowed sector bets, so most of its return was a sector tilt. The benchmark to beat is the ML trees: +2.9%, t 1.40, unconfirmed.
+
+## Twelve-theme model (PREREG13, 6 Dec 2026)
+
+Twelve reasoned themes replace the 108 mechanical features. Same target, fitting, portfolio and costs. Explore 2015-2019.
+
+| Signal | Alpha a year | t | Years positive |
+|---|---|---|---|
+| Boosted trees on themes (primary) | -2.5% | -1.30 | 2 of 5 |
+| Ridge on themes | -1.6% | -0.70 | 2 of 5 |
+| Equal-weight average of themes | +1.9% | 0.79 | 4 of 5 |
+| Theme alone: small and less traded | +3.4% | 1.64 | 5 of 5 |
+| Theme alone: low risk | +2.0% | 0.48 | 3 of 5 |
+| Theme alone: momentum | +1.1% | 0.21 | 3 of 5 |
+| Theme alone: cash quality | +0.9% | 0.51 | 3 of 5 |
+| Theme alone: reporting quality | +0.2% | 0.11 | 3 of 5 |
+| Theme alone: profitability | -0.5% | -0.19 | 3 of 5 |
+| Theme alone: returning capital | -1.4% | -0.53 | 1 of 5 |
+| Theme alone: low investment | -1.6% | -0.82 | 1 of 5 |
+| Theme alone: short-term reversal | -1.7% | -0.56 | 1 of 5 |
+| Theme alone: balance-sheet strength | -1.9% | -0.84 | 3 of 5 |
+| Theme alone: working capital improving | -2.4% | -1.43 | 2 of 5 |
+| Theme alone: value | -4.2% | -1.04 | 1 of 5 |
+
+Verdict: FAIL. The theme model is worse than the 108-feature model; later periods not opened.
+Seven of twelve textbook themes lost money within sectors in 2015-2019. The only one with life is "small and less traded" (+3.4%, t 1.64, every year positive), and trading volume was also the 108-feature model's top feature. So the +2.9% benchmark is probably mostly a size and liquidity effect, not accounting insight. Caution: 220 of 858 past members have no prices, and the missing ones are disproportionately small, so that theme may be flattered.
