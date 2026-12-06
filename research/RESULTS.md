@@ -331,3 +331,20 @@ Rule: in the last three trading days of the month, hold SPY minus AGG opposite t
 
 Verdict: not confirmed. The effect was real in 2005-2017 (clean placebo, larger gaps gave larger returns) and has faded since. H1 kept its sign but at a third of the size; scaling by gap size no longer holds; the dollar leg and the snap-back are gone. Consistent with a published, crowded effect. The confirm period is now spent for H1, H2 and H3.
 Files: research/out/month_end_screen.md, research/out/month_end_confirm.md.
+
+## Index-addition flow (PREREG11, 6 Dec 2026)
+
+Rule: short a stock the day it joins the S&P 500, long SPY, hold 10 trading days. About 24 bps costs a trade.
+
+| Test (screen, 2009-2017, 166 additions with prices) | Mean bps | t | Years positive |
+|---|---|---|---|
+| H1 short addition vs SPY, D to D+10, net | +29 | 0.53 | 5 of 9: FAIL |
+| Placebo: same trade from D+60 | +31 | 0.68 | 4 of 9 |
+| Entered at the buying close (D-1), net | +53 | 0.82 | 5 of 9 |
+| Run-up, D-6 to D-1, gross (information) | +91 | 2.02 | 5 of 9 |
+| Deletions rebound, net (biased: 81 of 182 have prices) | +207 | 1.18 | 6 of 9 |
+
+Verdict: FAIL on the screen; the 2018-2026 confirm period was not opened and stays unseen for this idea.
+The reversal after the date is no bigger than the placebo, and it only worked in 2009-2011. The money was in the run-up between announcement and the effective date, which cannot be traded from this file because it holds effective dates only.
+Next step if pursued: collect announcement dates (S&P press releases) and test buying at the announcement close and selling at the buying close.
+Files: research/out/index_flow_screen.md.
