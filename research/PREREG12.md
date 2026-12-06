@@ -29,3 +29,8 @@ Rank predictions within sector; long the top fifth, short the bottom fifth, mont
 - Final 2023-2026 (opened once, only on a check pass): positive with t >= 1.5.
 - Counted as 2 tries (two models). The idea is published; large companies are where it is reported weakest.
 - Which features the trees lean on is reported for the explore period only, for understanding.
+
+## Amendment 1 (6 Dec 2026, before running): like-for-like single rule
+Run "profit backed by cash", ocf / pos(ni + da), through the same harness as the models: sector-ranked, top fifth minus bottom fifth, same costs, scored on 2015-2019 only.
+Purpose: a fair comparison with the ML baseline (+2.9%, t 1.40). Information only; it opens no locked period and promotes nothing. Counted as 1 try.
+Also reported: the same rule without the sector adjustment, as it was first tested.
