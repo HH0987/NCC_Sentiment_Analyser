@@ -23,7 +23,9 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "monthend" ]; then
+          if [ "$job" = "indexadd" ]; then
+            python research/index_flow.py fetch 2>&1 | tee research/out/index_flow_confirm_log.txt
+          elif [ "$job" = "monthend" ]; then
             python research/month_end_flow.py fetch 2>&1 | tee research/out/month_end_confirm_log.txt
           elif [ "$job" = "secprobe" ]; then
             python research/sec_probe.py 2>&1 | tee research/out/sec_probe.txt
