@@ -400,3 +400,18 @@ Twelve reasoned themes replace the 108 mechanical features. Same target, fitting
 
 Verdict: FAIL. The theme model is worse than the 108-feature model; later periods not opened.
 Seven of twelve textbook themes lost money within sectors in 2015-2019. The only one with life is "small and less traded" (+3.4%, t 1.64, every year positive), and trading volume was also the 108-feature model's top feature. So the +2.9% benchmark is probably mostly a size and liquidity effect, not accounting insight. Caution: 220 of 858 past members have no prices, and the missing ones are disproportionately small, so that theme may be flattered.
+
+## Trend following across asset classes (PREREG14, 6 Dec 2026)
+
+Ten ETFs, 12-month trend, long and short, each position sized to equal risk. Screen Feb 2003 to Dec 2017, returns over cash after costs.
+
+| Version | Return over cash | Sharpe | t | Alpha vs passive | t | Worst fall | Years positive |
+|---|---|---|---|---|---|---|---|
+| Trend, long and short (primary) | +2.9% | 0.51 | 2.12 | +1.0% | 0.83 | -12% | 13 of 15 |
+| Passive basket, always long (control) | +5.6% | 1.01 | 4.12 | | | -9% | 12 of 15 |
+| Trend, long or cash | +4.3% | 0.95 | 3.82 | +0.6% | 0.95 | -8% | 14 of 15 |
+| 1 / 3 / 6 month lookbacks | +0.7% / +2.1% / +2.6% | | 0.51 / 1.50 / 1.92 | | | | |
+
+Verdict: FAIL on the control. Trend made money (t 2.12, 13 of 15 years) but did not beat simply holding the same assets at the same risk (alpha +1.0%, t 0.83). Confirm 2018-2026 not opened.
+What it did do: +6.5% in 2008 when the passive basket lost 2.7%. It behaves as crisis protection, not as a source of extra return, in a period when almost everything rose.
+Files: research/out/trend_screen.md.
