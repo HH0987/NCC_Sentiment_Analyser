@@ -362,3 +362,16 @@ Verdict: FAIL (pass mark t 2.0). Check 2020-2022 and final 2023-2026 were not op
 Trees beat the linear model, so there is some interaction between fields, but not enough to clear the bar. They lean most on trading volume, current liabilities, and changes in net debt and working capital.
 This is the baseline any richer model (text, people, settlement) has to beat: +2.9% a year, t 1.40.
 Files: research/out/ml_combine.md.
+
+### Like-for-like: single cash rule in the ML harness (PREREG12 amendment 1)
+
+2015-2019, same costs, top fifth minus bottom fifth.
+
+| Strategy | Alpha a year | t | Years positive | Turnover a year |
+|---|---|---|---|---|
+| ML trees, 108 features, sector-adjusted | +2.9% | 1.40 | 4 of 5 | 6.8x |
+| Linear model, 108 features, sector-adjusted | +1.5% | 0.67 | 3 of 5 | 7.0x |
+| Profit backed by cash, sector-adjusted | +0.9% | 0.50 | 2 of 5 | 2.1x |
+| Profit backed by cash, not adjusted | +2.9% | 1.30 | 4 of 5 | 1.7x |
+
+On equal terms the ML model beats the single rule (+2.9% against +0.9%). The single rule only matches it when allowed sector bets, so most of its return was a sector tilt. The benchmark to beat is the ML trees: +2.9%, t 1.40, unconfirmed.
