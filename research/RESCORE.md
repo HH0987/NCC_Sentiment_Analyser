@@ -51,16 +51,9 @@ We charged 10 bps each way on every trade. These fast-trading strategies made mo
 
 | Battery | Strategy | Return before costs, period 1 | Period 2 | Trades a year (times capital) | Break-even cost, worse period |
 |---|---|---|---|---|---|
-| Price strategies | G08 market: most stocks above 200-day | +5.5% | +6.9% | 14x | 40.3 bps |
 | Price strategies | A08 smooth momentum (frog in pan) | +3.1% | +3.9% | 17x | 18.7 bps |
-| Price strategies | G15 market: down over 1 week (dip buying) | +7.2% | +11.8% | 44x | 16.6 bps |
-| Price strategies | F03 market: turn of the month | +3.7% | +4.1% | 24x | 15.2 bps |
-| Price strategies | F04 market: skip Mondays | +11.4% | +15.6% | 94x | 12.1 bps |
-| Price strategies | G06 market: buy when 2-day RSI under 10 | +7.5% | +2.6% | 20x | 11.5 bps |
 | Price strategies | B12 buy low RSI, short high RSI | +8.3% | +9.5% | 83x | 10.0 bps |
 | Price strategies | E11 buy after a 10% one-day fall | +7.1% | +9.6% | 77x | 9.1 bps |
-| Price strategies | H07 week losers, long only vs market | +8.7% | +7.1% | 75x | 9.0 bps |
-| Price strategies | F09 market: first day of the month | +2.6% | +2.1% | 24x | 8.7 bps |
 | Price strategies | D11 momentum on falling volume | +1.9% | +8.3% | 23x | 8.5 bps |
 | Price strategies | B02 reversal 1 week | +14.9% | +10.2% | 148x | 6.5 bps |
 | Price strategies | B03 reversal 1 week, market-adjusted | +14.2% | +10.1% | 148x | 6.4 bps |
@@ -70,12 +63,13 @@ We charged 10 bps each way on every trade. These fast-trading strategies made mo
 | Price strategies | E10 short after 5 up days | +7.4% | +9.0% | 144x | 5.2 bps |
 | Price strategies | H12 reversal 1 week, calm stocks only | +8.0% | +7.8% | 150x | 4.8 bps |
 | Price strategies | E02 fade big moves on normal volume | +9.8% | +7.2% | 108x | 4.7 bps |
-| Price strategies | G05 market: buy after 3 down days | +3.9% | +0.7% | 26x | 3.2 bps |
 | Fundamentals | E10 fade the reaction to the last filing | +0.4% | +3.6% | 14x | 3.1 bps |
 | Price strategies | E17 short sharp bounce in a downtrend | +4.4% | +2.2% | 78x | 2.6 bps |
 | Price strategies | D04 rising volume | +0.7% | +2.2% | 25x | 2.6 bps |
 | Price strategies | E04 fade opening gap same day (optimistic) | +37.7% | +2.3% | 131x | 2.1 bps |
 | Price strategies | B13 reversal of 1-month residual | +0.6% | +3.1% | 31x | 2.0 bps |
 
-Reading: one-week reversal strategies (H12, E10) earned about 7-9% a year before costs in both 2005-10 and 2018-22 and break even near 5 bps a trade. If real trading costs in the most liquid shares are 2-3 bps, not 10, these were wrongly rejected. The cost assumption, not the signal, decided the verdict. Not yet tested: before-cost t-statistics, and measured costs.
+Market-timing rows are left out: their before-cost return is mostly the market's own return, and they were judged on return beyond the market, not on costs.
+
+Reading: the reversal family (B02, B03, B11, H13, E10, H12) earned roughly 7-15% a year before costs in both 2005-10 and 2018-22 and breaks even at 5 to 6.5 bps a trade. If real trading costs in the most liquid shares are 2-3 bps, not 10, these were wrongly rejected. The cost assumption, not the signal, decided the verdict. Not yet tested: before-cost t-statistics, and measured costs.
 
