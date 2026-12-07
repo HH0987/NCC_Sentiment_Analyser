@@ -616,3 +616,20 @@ Scan of all 20,636 company files in companyfacts.zip (downloaded 4 Dec 2026) for
 - Largest relative to payables (amount at least $100m): Krispy Kreme 89%, Advance Auto Parts 85%, Dycom 78%, Tapestry 74%, O'Reilly 72%, Monro 69%, JD.com 67%, AutoZone 64%, VF 56%, HP 51%, Genuine Parts 50%.
 - Largest by amount: JD.com $17.9bn, Alibaba $15.4bn, HP $10.9bn, Walmart $7.5bn, Procter & Gamble $6.5bn, AutoZone $5.5bn, O'Reilly $5.2bn.
 Reading: enough to work with. About 250 companies with three to four years of figures, and wide variation in how heavily they rely on it. Car-parts and clothing retailers stand out. Not checked: whether each figure is the amount outstanding or a programme limit, and a few values above 100% of payables suggest some sit outside trade payables.
+
+## Every filing figure against next month's return (PREREG26, run 7 Dec 2026)
+
+405 annual-report figures reported by at least 150 S&P 500 members; 800 features (size against assets, and yearly change); 289 with enough months in both periods. Search 2012-2019, hold-out 2020 to Nov 2026. Correlations before costs.
+
+| Measure | Value |
+|---|---|
+| Features beyond t +/-2 in the search period | 31 of 289 (13 expected by luck) |
+| Significant after allowing for the number tested | 3 |
+| Those 3 in the hold-out | none significant; two changed sign |
+| Beyond +/-2 in both periods, same sign | 1 (0.7 expected by luck) |
+| Search t predicts hold-out t? (rank correlation) | -0.07 |
+| Typical correlation size (median absolute) | 0.007 search, 0.005 hold-out |
+
+Reading: there was more than luck in 2012-2019, almost all of it one theme: more borrowing went with higher returns (interest expense +0.024, liabilities +0.024, long-term debt +0.020, equity -0.019). After 2020 the signs mostly held but the sizes halved and none is significant. Returns here are not adjusted for market sensitivity, and indebted companies move more with the market, so in a rising market this is probably just that. No single filing figure has a stable correlation with next month's return in large companies.
+Amendment 1 removed a mechanical artefact (a ratio that is always exactly 1 scored t above 15 through tied ranks).
+Limits: annual reports only, S&P 500 members only, one-month horizon. Full table: research/out/filing_scan_all.csv.

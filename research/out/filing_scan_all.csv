@@ -97,7 +97,6 @@ CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents (change),CashCashE
 CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect (level),CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,level,11,-0.01105,,148.72727,82,0.00034,0.04161,410.9878
 CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect (change),CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect,change,11,-0.00163,,148.0,82,0.00516,0.87864,410.47561
 CommonStockValue (level),CommonStockValue,level,96,-0.00057,-0.13947,289.27083,82,-0.00117,-0.15346,362.91463
-CommonStockValue (change),CommonStockValue,change,96,-0.00939,-1.84981,288.58333,82,-0.00116,-0.14241,362.43902
 ComprehensiveIncomeNetOfTax (level),ComprehensiveIncomeNetOfTax,level,96,-0.00725,-0.54214,302.09375,82,-0.01372,-1.29953,423.76829
 ComprehensiveIncomeNetOfTax (change),ComprehensiveIncomeNetOfTax,change,96,-0.01679,-1.85036,301.34375,82,0.00401,0.48897,423.58537
 ComprehensiveIncomeNetOfTaxAttributableToNoncontrollingInterest (level),ComprehensiveIncomeNetOfTaxAttributableToNoncontrollingInterest,level,82,-0.01213,-1.22551,153.34146,82,-0.00205,-0.27886,187.89024
@@ -327,9 +326,6 @@ GoodwillAcquiredDuringPeriod (change),GoodwillAcquiredDuringPeriod,change,84,-0.
 GoodwillForeignCurrencyTranslationGainLoss (level),GoodwillForeignCurrencyTranslationGainLoss,level,29,-0.01246,,129.65517,82,-0.00477,-0.63322,187.17073
 GoodwillForeignCurrencyTranslationGainLoss (change),GoodwillForeignCurrencyTranslationGainLoss,change,23,-0.00935,,128.34783,82,-0.00031,-0.04591,183.89024
 GoodwillImpairedAccumulatedImpairmentLoss (level),GoodwillImpairedAccumulatedImpairmentLoss,level,0,,,,4,0.03655,,101.25
-GoodwillImpairedAccumulatedImpairmentLoss (change),GoodwillImpairedAccumulatedImpairmentLoss,change,0,,,,0,,,
-GoodwillImpairmentLoss (level),GoodwillImpairmentLoss,level,53,0.00394,0.29542,119.49057,82,-0.00762,-1.23615,174.4878
-GoodwillImpairmentLoss (change),GoodwillImpairmentLoss,change,37,0.00131,,109.51351,82,-0.00753,-0.58633,151.5122
 GoodwillPurchaseAccountingAdjustments (level),GoodwillPurchaseAccountingAdjustments,level,0,,,,0,,,
 GoodwillPurchaseAccountingAdjustments (change),GoodwillPurchaseAccountingAdjustments,change,0,,,,0,,,
 GoodwillTranslationAdjustments (level),GoodwillTranslationAdjustments,level,4,0.09183,,100.0,0,,,
@@ -340,8 +336,6 @@ GrossProfit (level),GrossProfit,level,96,-0.00659,-0.31537,130.38542,82,-0.01299
 GrossProfit (change),GrossProfit,change,96,-0.01641,-1.10915,129.96875,82,-0.00845,-0.7293,164.63415
 ImpairmentOfIntangibleAssetsExcludingGoodwill (level),ImpairmentOfIntangibleAssetsExcludingGoodwill,level,0,,,,0,,,
 ImpairmentOfIntangibleAssetsExcludingGoodwill (change),ImpairmentOfIntangibleAssetsExcludingGoodwill,change,0,,,,0,,,
-ImpairmentOfIntangibleAssetsIndefinitelivedExcludingGoodwill (level),ImpairmentOfIntangibleAssetsIndefinitelivedExcludingGoodwill,level,0,,,,0,,,
-ImpairmentOfIntangibleAssetsIndefinitelivedExcludingGoodwill (change),ImpairmentOfIntangibleAssetsIndefinitelivedExcludingGoodwill,change,0,,,,0,,,
 ImpairmentOfLongLivedAssetsHeldForUse (level),ImpairmentOfLongLivedAssetsHeldForUse,level,0,,,,0,,,
 ImpairmentOfLongLivedAssetsHeldForUse (change),ImpairmentOfLongLivedAssetsHeldForUse,change,0,,,,0,,,
 IncomeLossFromContinuingOperations (level),IncomeLossFromContinuingOperations,level,44,0.04573,,105.25,0,,,
@@ -478,7 +472,6 @@ LettersOfCreditOutstandingAmount (level),LettersOfCreditOutstandingAmount,level,
 LettersOfCreditOutstandingAmount (change),LettersOfCreditOutstandingAmount,change,0,,,,0,,,
 Liabilities (level),Liabilities,level,96,0.02408,2.98735,222.8125,82,0.01412,1.35757,317.57317
 Liabilities (change),Liabilities,change,96,0.00768,1.15599,222.14583,82,0.00082,0.08889,316.03659
-LiabilitiesAndStockholdersEquity (level),LiabilitiesAndStockholdersEquity,level,96,0.02828,15.25011,351.77083,82,0.0224,40.47011,461.45122
 LiabilitiesAndStockholdersEquity (change),LiabilitiesAndStockholdersEquity,change,96,-0.00071,-0.0791,351.29167,82,-0.01076,-1.03181,460.43902
 LiabilitiesCurrent (level),LiabilitiesCurrent,level,96,0.01468,1.59869,288.0625,82,0.01458,2.47142,387.13415
 LiabilitiesCurrent (change),LiabilitiesCurrent,change,96,0.00097,0.11979,287.73958,82,-0.00118,-0.11354,386.20732
@@ -660,8 +653,6 @@ PaymentsToMinorityShareholders (level),PaymentsToMinorityShareholders,level,0,,,
 PaymentsToMinorityShareholders (change),PaymentsToMinorityShareholders,change,0,,,,0,,,
 PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent (level),PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent,level,0,,,,63,-0.00989,-0.65176,106.34921
 PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent (change),PensionAndOtherPostretirementDefinedBenefitPlansLiabilitiesNoncurrent,change,0,,,,60,-0.01324,-1.20634,106.65
-PreferredStockValue (level),PreferredStockValue,level,75,-0.01309,-1.53658,135.18667,82,0.01601,1.04833,201.89024
-PreferredStockValue (change),PreferredStockValue,change,74,0.00544,0.73338,134.27027,82,0.01564,1.7638,201.58537
 PrepaidExpenseAndOtherAssetsCurrent (level),PrepaidExpenseAndOtherAssetsCurrent,level,52,-0.02223,-1.32118,121.26923,82,0.00412,0.59102,163.71951
 PrepaidExpenseAndOtherAssetsCurrent (change),PrepaidExpenseAndOtherAssetsCurrent,change,52,-0.02766,-3.04936,120.32692,82,0.00638,0.60046,162.5
 PrepaidExpenseCurrent (level),PrepaidExpenseCurrent,level,0,,,,0,,,
