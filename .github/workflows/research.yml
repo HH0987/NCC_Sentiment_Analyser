@@ -23,7 +23,9 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "scarcity" ]; then
+          if [ "$job" = "reversal" ]; then
+            python research/reversal_costs.py fetch 2>&1 | tee research/out/reversal_fetch_log.txt
+          elif [ "$job" = "scarcity" ]; then
             stage=$(cut -d' ' -f2 research/run_request.txt)
             python research/scarcity.py "$stage" 2>&1 | tee "research/out/scarcity_${stage}_log.txt"
           elif [ "$job" = "auction" ]; then
