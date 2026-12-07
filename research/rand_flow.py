@@ -1,0 +1,108 @@
+"""Rand flows around government coupon dates and BAT dividend fixings. Rules: research/PREREG15.md.
+    python research/rand_flow.py screen | confirm          (run on GitHub Actions)
+"""
+import os
+import sys
+
+import numpy as np
+import pandas as pd
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "out")
+SPLIT, COST = "2017-12-31", 0.0015
+# (day, months, live from, live to)
+GROUPS = [(15, (1, 7), "2005-07-01", "2020-01-31"), ("end", (1, 7), "2013-01-01", "2099-12-31"), ("end", (2, 8), "2004-01-01", "2099-12-31"),
+          (15, (3, 9), "2004-01-01", "2017-09-30"), ("end", (3, 9), "2006-09-01", "2099-12-31"), (21, (6, 12), "2004-01-01", "2099-12-31")]
+REDEMPTIONS = ["2009-08-31", "2010-08-31", "2011-08-31", "2014-01-15", "2014-09-15", "2014-12-21", "2015-09-15", "2016-09-15", "2017-09-15", "2018-12-21",
+               "2020-01-15", "2021-03-31", "2023-02-28", "2025-12-21"]
+BAT_FIX = ["2017-12-13", "2019-09-19", "2019-12-10", "2020-03-13", "2020-06-26", "2020-09-17", "2020-12-03", "2021-06-25", "2021-09-16", "2021-12-09",
+           "2022-03-10", "2022-06-24", "2022-12-08", "2023-03-09", "2023-06-30", "2023-09-14", "2023-12-08", "2024-03-07", "2024-06-14", "2024-09-12",
+           "2024-12-05", "2025-03-13", "2025-06-13", "2025-09-18", "2025-12-11", "2026-03-13", "2026-06-26"]
+
+
+def calendar(start, end):
+    """All 15th / 21st / month-end dates, flagged live coupon or control."""
+    rows = []
+    for m in pd.period_range(start, end, freq="M"):
+        for day in (15, 21, "end"):
+            d = m.end_time.normalize() if day == "end" else pd.Timestamp(m.year, m.month, day)
+            live = any(day == g and m.month in mm and pd.Timestamp(a) <= d <= pd.Timestamp(b) for g, mm, a, b in GROUPS)
+            rows.append((d, live, str(day)))
+    return pd.DataFrame(rows, columns=["date", "coupon", "kind"])
+
+
+def window(px, dates, a, b):
+    """Return of px from the close a trading days from D to the close b trading days from D. D rolls forward to a trading day."""
+    idx, out = px.index, []
+    for d in pd.to_datetime(list(dates)):
+        k = idx.searchsorted(d)
+        if k + a < 0 or k + b >= len(idx) or k >= len(idx) or (idx[k] - d).days > 5:
+            out.append(np.nan)
+            continue
+        out.append(px.iat[k + b] / px.iat[k + a] - 1)
+    return pd.Series(out, index=pd.to_datetime(list(dates)))
+
+
+def tstat(x):
+    x = pd.Series(x).dropna()
+    return (x.mean() / (x.std(ddof=1) / np.sqrt(len(x)))) if len(x) > 3 and x.std() > 0 else np.nan
+
+
+def welch(a, b):
+    a, b = pd.Series(a).dropna(), pd.Series(b).dropna()
+    return (a.mean() - b.mean()) / np.sqrt(a.var(ddof=1) / len(a) + b.var(ddof=1) / len(b))
+
+
+def row(name, x, verdict=""):
+    x = pd.Series(x).dropna()
+    yr = x.groupby(x.index.year).mean()
+    return f"| {name} | {len(x)} | {x.mean()*1e4:+.1f} | {tstat(x):.2f} | {(x>0).mean()*100:.0f}% | {int((yr>0).sum())}/{len(yr)} | {verdict} |"
+
+
+def clean(s):
+    s = s.dropna()
+    r = s.pct_change()
+    r[r.abs() > 0.12] = 0.0
+    return (1 + r.fillna(0)).cumprod() * s.iloc[0]
+
+
+def main(stage):
+    import yfinance as yf
+    raw = yf.download(["ZAR=X", "GBPZAR=X"], start="2003-12-01", auto_adjust=True, progress=False)["Close"]
+    raw.index = pd.to_datetime(raw.index).tz_localize(None)
+    usd, gbp = clean(raw["ZAR=X"]), clean(raw["GBPZAR=X"])
+    lo, hi = ("2004-01-01", SPLIT) if stage == "screen" else ("2018-01-01", str(usd.index[-1].date()))
+    cal = calendar(lo, hi)
+    cal = cal[cal.date <= usd.index[-4]]
+    cp, ct = cal[cal.coupon].date, cal[~cal.coupon].date
+    g_c, g_k = window(usd, cp, -3, 0), window(usd, ct, -3, 0)
+    net = g_c - COST
+    yr = net.dropna().groupby(net.dropna().index.year).mean()
+    diff_t = welch(g_c, g_k)
+    if stage == "screen":
+        ok = bool(net.mean() > 0 and tstat(net) >= 2.0 and (yr > 0).mean() >= 0.6 and diff_t >= 1.5)
+    else:
+        ok = bool(net.mean() > 0 and tstat(net) >= 1.5 and g_c.mean() > g_k.mean())
+    L = [f"## Rand flows, {stage}: {lo} to {hi}", "", f"USD/ZAR days: {len(usd.loc[lo:hi])}. Positive = rand weakened (dollar rose).", "",
+         "| Test | Events | Mean bps | t | Won | Years positive | Verdict |", "|---|---|---|---|---|---|---|",
+         row("Coupon dates: long dollar D-3 to D, net (primary)", net, "PASS" if ok else "FAIL"),
+         row("Coupon dates, before costs", g_c, ""), row("Control dates (no coupon), before costs", g_k, "should be ~0"),
+         f"| Coupon minus control | | {(g_c.mean()-g_k.mean())*1e4:+.1f} | {diff_t:.2f} | | | |",
+         row("Coupon dates: the three days after D, before costs", window(usd, cp, 0, 3), "info"),
+         row("Redemption dates: D-3 to D, before costs", window(usd, [d for d in REDEMPTIONS if lo <= d <= hi], -3, 0), "info")]
+    for kind in ("15", "21", "end"):
+        L.append(row(f"  coupon dates on the {kind}", window(usd, cal[cal.coupon & (cal.kind == kind)].date, -3, 0), "split"))
+        L.append(row(f"  control dates on the {kind}", window(usd, cal[~cal.coupon & (cal.kind == kind)].date, -3, 0), "split"))
+    bat = -window(gbp, BAT_FIX, -2, 0)
+    L += ["", "BAT dividend fixing, all years (positive = rand strengthened against sterling into the fixing):", "",
+          "| Test | Events | Mean bps | t | Won | Years positive | Verdict |", "|---|---|---|---|---|---|---|", row("BAT: buy rand D-2 to D, before costs", bat, "info"),
+          row("BAT: the two days after, before costs", -window(gbp, BAT_FIX, 0, 2), "info"),
+          "", "Primary by year (bps): " + "  ".join(f"{y}:{v*1e4:+.0f}" for y, v in yr.items()), "", f"{stage} verdict: {'PASS' if ok else 'FAIL'}"]
+    text = "\n".join(L)
+    os.makedirs(OUT, exist_ok=True)
+    open(os.path.join(OUT, f"rand_flow_{stage}.md"), "w").write(text + "\n")
+    print(text)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
