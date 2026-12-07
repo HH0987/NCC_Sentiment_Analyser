@@ -128,5 +128,43 @@ def month_end_only():
     print(text)
 
 
+def placebo():
+    """PREREG17: the same month-end split on other emerging-market currencies, and on the rand net of them."""
+    import yfinance as yf
+    names = {"ZAR=X": "rand", "MXN=X": "peso", "BRL=X": "real", "TRY=X": "lira", "PLN=X": "zloty", "HUF=X": "forint", "INR=X": "rupee"}
+    raw = yf.download(list(names), start="2003-12-01", auto_adjust=True, progress=False)["Close"]
+    raw.index = pd.to_datetime(raw.index).tz_localize(None)
+    usd = clean(raw["ZAR=X"])
+    px = {names[k]: clean(raw[k]).reindex(usd.index).ffill() for k in names if raw[k].notna().sum() > 500}
+    cal = calendar("2004-01-01", str(usd.index[-1].date()))
+    cal = cal[(cal.kind == "end") & (cal.date <= usd.index[-1])]
+    W = pd.DataFrame({n: window(p, cal.date, -3, 0) for n, p in px.items()})
+    W["coupon"] = cal.coupon.to_numpy()
+    others = [c for c in px if c != "rand"]
+    W["basket"] = W[others].mean(axis=1)
+    W["basket ex real"] = W[[c for c in others if c != "real"]].mean(axis=1)
+    W["rand minus basket"] = W["rand"] - W["basket"]
+    W["rand minus basket ex real"] = W["rand"] - W["basket ex real"]
+    L = ["## Is the month-end coupon gap specific to the rand?", "", f"Currencies available: {', '.join(px)}. Positive = currency weakened against the dollar.", ""]
+    res = {}
+    for label, lo, hi in (("2004-2017", "2004", "2017"), ("2018 on", "2018", "2099"), ("both", "2004", "2099")):
+        w = W.loc[lo:hi]
+        L += [f"### {label}: {int(w.coupon.sum())} coupon month ends, {int((~w.coupon).sum())} others", "",
+              "| Series | Coupon ends bps | Other ends bps | Gap bps | t |", "|---|---|---|---|---|"]
+        for col in ["rand", "basket", "basket ex real", "rand minus basket", "rand minus basket ex real"] + others:
+            c, k = w.loc[w.coupon, col], w.loc[~w.coupon, col]
+            t = welch(c, k)
+            res[(label, col)] = t
+            L.append(f"| {col} | {c.mean()*1e4:+.1f} | {k.mean()*1e4:+.1f} | {(c.mean()-k.mean())*1e4:+.1f} | {t:.2f} |")
+        L.append("")
+    a, b = res[("both", "rand minus basket")], res[("both", "basket")]
+    verdict = "SURVIVES" if (a >= 1.5 and b < 1.5) else ("FAILS" if (b >= 1.5 or a < 1.0) else "INCONCLUSIVE")
+    L.append(f"verdict (both periods): coupon story {verdict} (rand-specific gap t {a:.2f}; basket gap t {b:.2f})")
+    text = "\n".join(L)
+    os.makedirs(OUT, exist_ok=True)
+    open(os.path.join(OUT, "rand_flow_placebo.md"), "w").write(text + "\n")
+    print(text)
+
+
 if __name__ == "__main__":
-    month_end_only() if sys.argv[1] == "monthend" else main(sys.argv[1])
+    {"monthend": month_end_only, "placebo": placebo}.get(sys.argv[1], lambda: main(sys.argv[1]))()
