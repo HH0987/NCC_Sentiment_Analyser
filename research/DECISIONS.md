@@ -43,3 +43,19 @@ Locked periods still unopened for undetermined ideas: ML trees 2020-22 and 2023-
 | Scarcity model, fresh 2018-26 | -0.18 | 9 | -0.06 | -0.61 to +0.49 | REJECT |
 
 | One-week reversal at 3 bps, fresh 2011-17 and 2023-26 | -1.03 | 11 | -0.32 | -0.82 to +0.19 | REJECT |
+
+## Last locked periods opened (PREREG24, 7 Dec 2026)
+
+| Test | t | Years | Sharpe | 90% range | Verdict |
+|---|---|---|---|---|---|
+| ML trees, new data 2020-26 | -0.54 | 7 | -0.21 | -0.83 to +0.42 | REJECT |
+| ML trees, all data 2015-26 | 0.49 | 12 | +0.14 | -0.33 to +0.62 | UNDETERMINED |
+| Trend, own return, new data 2018-26 | 0.49 | 9 | +0.16 | -0.39 to +0.72 | UNDETERMINED |
+| Trend, own return, all data | 1.98 | 24 | +0.41 | +0.07 to +0.74 | UNDETERMINED |
+| Trend, extra over holding, new data 2018-26 | 0.23 | 9 | +0.08 | -0.47 to +0.63 | UNDETERMINED |
+| Trend, extra over holding, all data | 0.80 | 24 | +0.16 | -0.17 to +0.50 | UNDETERMINED |
+| Index-addition reversal, new data 2018-26 | 0.12 | 9 | +0.04 | -0.51 to +0.59 | UNDETERMINED |
+| Index-addition reversal, all data | 0.45 | 17 | +0.11 | -0.29 to +0.51 | UNDETERMINED |
+| (info) Index-addition run-up before the date, before costs, all data | 2.61 | 17 | +0.63 | +0.23 to +1.03 | CONTINUE |
+
+UNDETERMINED with no data left is recorded as "not shown to work" and set aside. No locked periods remain.

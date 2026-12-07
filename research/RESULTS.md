@@ -569,3 +569,22 @@ Long the week's worst fifth, short the best fifth, held five days. About 540-1,0
 Index members only: fresh periods together t -1.21, REJECT.
 Verdict: REJECT, and not because of costs. On the two unseen periods the strategy earns little or nothing even before costs. The 10-15% a year seen earlier came from crisis years (2008-2010, 2020, 2022); in 2018-2022 it also fell 40% at one point. The earlier rejection was right; the suspected wrongful rejection is cleared.
 Files: research/out/reversal_local.md, research/out/reversal_fetch.md.
+
+## Last locked periods opened (PREREG24, run 7 Dec 2026)
+
+| Test | t | Years | Sharpe | 90% range | Verdict |
+|---|---|---|---|---|---|
+| ML trees, new data 2020-26 | -0.54 | 7 | -0.21 | -0.83 to +0.42 | REJECT |
+| ML trees, all data 2015-26 | 0.49 | 12 | +0.14 | -0.33 to +0.62 | UNDETERMINED |
+| Trend, own return, new data 2018-26 | 0.49 | 9 | +0.16 | -0.39 to +0.72 | UNDETERMINED |
+| Trend, own return, all data | 1.98 | 24 | +0.41 | +0.07 to +0.74 | UNDETERMINED |
+| Trend, extra over holding, new data 2018-26 | 0.23 | 9 | +0.08 | -0.47 to +0.63 | UNDETERMINED |
+| Trend, extra over holding, all data | 0.80 | 24 | +0.16 | -0.17 to +0.50 | UNDETERMINED |
+| Index-addition reversal, new data 2018-26 | 0.12 | 9 | +0.04 | -0.51 to +0.59 | UNDETERMINED |
+| Index-addition reversal, all data | 0.45 | 17 | +0.11 | -0.29 to +0.51 | UNDETERMINED |
+| (info) Index-addition run-up before the date, before costs, all data | 2.61 | 17 | +0.63 | +0.23 to +1.03 | CONTINUE |
+
+- ML trees: +0.7% a year (t 0.19) in 2020-22 and -2.8% (t -0.89) in 2023-26. The 2015-19 result did not carry forward.
+- Trend following: +0.8% a year over cash since 2018 (t 0.49); +0.4% beyond holding the same assets (t 0.23). It made 7% in 2022 when holding lost 8%, as in 2008: protection, not extra return.
+- Index additions: shorting after the date earns nothing (+9 bps, t 0.12). The run-up in the five days before the date repeated: +131 bps (t 1.68) after +91 bps (t 2.02) on 2009-17. It cannot be traded from this file, and much of it may be the jump at the announcement itself; announcement dates are needed to tell.
+- No locked data remains. Nothing in the programme is CONTINUE.
