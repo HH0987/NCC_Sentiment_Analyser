@@ -24,3 +24,11 @@ Average of three standardised measures (each against its own previous 500 tradin
 - UNDETERMINED: open 2018 onwards and judge on the combined sample at t >= 2.5.
 - REJECT: stop.
 - 2 tries.
+
+## Amendment 1 (7 Dec 2026, after the screen, before opening 2018 onwards)
+Screen result: trades when scarce +41.0 bps, t 2.37, Sharpe 0.66 (range 0.20 to 1.12): CONTINUE.
+The confirm mark was not spelled out above. It is: the same standard applied to the scarce trades in the fresh period alone (2018 to the run date).
+- CONTINUE on fresh data: confirmed; next step is paper trading.
+- UNDETERMINED: judged on both periods together, where CONTINUE needs t >= 2.5.
+- REJECT: stop.
+The fresh period is opened once. The month-end part of it has been seen before without the scarcity condition (+9 bps, t 0.84); the auction part has not been seen.
