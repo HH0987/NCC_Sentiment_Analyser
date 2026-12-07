@@ -23,7 +23,10 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "randflow" ]; then
+          if [ "$job" = "divflow" ]; then
+            stage=$(cut -d' ' -f2 research/run_request.txt)
+            python research/dividend_flow.py "$stage" 2>&1 | tee "research/out/dividend_flow_${stage}_log.txt"
+          elif [ "$job" = "randflow" ]; then
             stage=$(cut -d' ' -f2 research/run_request.txt)
             python research/rand_flow.py "$stage" 2>&1 | tee "research/out/rand_flow_${stage}_log.txt"
           elif [ "$job" = "trend" ]; then
