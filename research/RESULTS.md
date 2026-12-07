@@ -495,3 +495,21 @@ Per event before costs: -5.7 bps over five days against 20 bps of costs. By size
 Verdict: FAIL, clearly. No run-up and no reversal in large companies even before costs. Confirm 2018-2026 not opened.
 With 9,365 events this is a precise zero, not a lack of power. Dividend flows do not move large, liquid shares.
 Files: research/out/dividend_flow_screen.md.
+
+## Treasury auction cycle (PREREG20, run 7 Dec 2026)
+
+Screen 2003-2017: 156 ten-year and 112 thirty-year auctions, 155 auction weeks. Short the ETF for the four days before, long for five days after.
+
+| Test | Events | Mean bps | t | Years positive |
+|---|---|---|---|---|
+| Both legs, after costs (primary) | 155 | +23.1 | 1.81 | 8 of 15: FAIL |
+| Both legs, before costs | 155 | +31.9 | 2.50 | 12 of 15 |
+| Placebo, ten days earlier | 155 | +5.9 | 0.43 | 6 of 15 |
+| Before-leg alone | 268 | +5.4 | 0.67 | 7 of 15 |
+| After-leg alone | 268 | +25.5 | 2.97 | 13 of 15 |
+| 10-year (IEF), both legs | 156 | +13.6 | 1.29 | 11 of 15 |
+| 30-year (TLT), both legs | 112 | +55.0 | 2.45 | 9 of 12 |
+
+Verdict: FAIL by the pre-set marks (t 1.81 against 2.0; 8 of 15 years against 9). Confirm 2018-2026 not opened.
+The nearest miss so far among mechanism tests: clear before costs, clean placebo. All of it is in the days after the auction and mostly in the 30-year. Caution: the after-leg alone is a long bond position, and bonds rose about 10-15 bps per five days in these years, so roughly half of its +25 bps is ordinary drift.
+Files: research/out/auction_flow_screen.md.
