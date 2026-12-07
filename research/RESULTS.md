@@ -432,3 +432,18 @@ Screen 2004-2017, USD/ZAR. Positive = rand weakened into the date, as predicted 
 Verdict: FAIL. Confirm 2018-2026 not opened. Signs agree with the mechanism in both arms but the sizes are within noise and below costs.
 Post-hoc observation, not a result: month-end coupon dates +36 bps (t 1.45) against non-coupon month ends -39 bps (t -2.05), a gap of about 75 bps (t about 2.4). The 15th and 21st dates go the other way. One of three splits looked at after the fact, so it is a lead for a fresh pre-registered test on 2018-2026, nothing more.
 Files: research/out/rand_flow_screen.md.
+
+## Month-end coupon dates against other month ends (PREREG16, run 7 Dec 2026)
+
+Unseen data, 2018 to Nov 2026, USD/ZAR, D-3 to D. Positive = rand weakened.
+
+| Test | Events | Mean bps | t | Verdict |
+|---|---|---|---|---|
+| Coupon month ends, before costs | 54 | +38.4 | 1.89 | |
+| Other month ends, before costs | 53 | -12.1 | -0.62 | |
+| Coupon minus other (primary) | | +50.5 | 1.79 | PASS (mark 1.5) |
+| Tradable: long dollar at coupon ends, short at others, after 15 bps | 107 | +10.3 | 0.73 | FAIL (mark 1.5) |
+
+Verdict: the pattern repeated on fresh data (screen gap about +75 bps, fresh gap +50 bps), which is the first replication in this project. It is not yet a strategy: after costs the tradable version did not clear its mark.
+Not ruled out: a calendar-month seasonal unrelated to coupons (coupon months are Jan-Mar and Jul-Sep). Next check: the same months on other emerging-market currencies, which have no South African coupons; if they show the same gap, the coupon story is wrong.
+Files: research/out/rand_flow_monthend.md.
