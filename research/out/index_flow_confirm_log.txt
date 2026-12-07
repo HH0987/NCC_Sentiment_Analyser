@@ -1,0 +1,122 @@
+$CERN: possibly delisted; no timezone found
+$BK: possibly delisted; no price data found  (1d 2017-11-01 -> 2026-12-07)
+$AGN: possibly delisted; no timezone found
+$XEC: possibly delisted; no timezone found
+$RHT: possibly delisted; no timezone found
+$JEC: possibly delisted; no timezone found
+$CELG: possibly delisted; no timezone found
+$JNPR: possibly delisted; no timezone found
+$WRK: possibly delisted; no timezone found
+$KSU: possibly delisted; no timezone found
+$PDCO: possibly delisted; no timezone found
+$ESRX: possibly delisted; no timezone found
+$FLIR: possibly delisted; no timezone found
+$COG: possibly delisted; no timezone found
+$WBA: possibly delisted; no timezone found
+$JWN: possibly delisted; no timezone found
+$CDAY: possibly delisted; no timezone found
+$BLL: possibly delisted; no timezone found
+$ANDV: possibly delisted; no timezone found
+$AET: possibly delisted; no timezone found
+$LLL: possibly delisted; no timezone found
+$PX: possibly delisted; no timezone found
+$ALXN: possibly delisted; no timezone found
+$HES: possibly delisted; no timezone found
+$PXD: possibly delisted; no timezone found
+$TWTR: possibly delisted; no timezone found
+$SRCL: possibly delisted; no timezone found
+$ADS: possibly delisted; no timezone found
+$DAY: possibly delisted; no timezone found
+$FI: possibly delisted; no price data found  (1d 2017-11-01 -> 2026-12-07)
+$VIAC: possibly delisted; no timezone found
+$ANTM: possibly delisted; no timezone found
+$ABC: possibly delisted; no timezone found
+$CMA: possibly delisted; no price data found  (1d 2017-11-01 -> 2026-12-07)
+$TMK: possibly delisted; no timezone found
+$HOLX: possibly delisted; no timezone found
+$UTX: possibly delisted; no timezone found
+$ATVI: possibly delisted; no timezone found
+$DFS: possibly delisted; no timezone found
+$CTL: possibly delisted; no timezone found
+$HBI: possibly delisted; no price data found  (1d 2017-11-01 -> 2026-12-07)
+$DISCK: possibly delisted; no timezone found
+$FL: possibly delisted; no timezone found
+$DISCA: possibly delisted; no timezone found
+$NBL: possibly delisted; no timezone found
+$DWDP: possibly delisted; no timezone found
+$DISH: possibly delisted; no timezone found
+$VAR: possibly delisted; no timezone found
+$WYND: possibly delisted; no timezone found
+$K: possibly delisted; no price data found  (1d 2017-11-01 -> 2026-12-07)
+$XLNX: possibly delisted; no timezone found
+$GGP: possibly delisted; no timezone found
+$MMC: possibly delisted; no timezone found
+$PBCT: possibly delisted; no timezone found
+$RTN: possibly delisted; no timezone found
+$ETFC: possibly delisted; no timezone found
+$SYMC: possibly delisted; no timezone found
+$TIF: possibly delisted; no timezone found
+$MXIM: possibly delisted; no timezone found
+$CA: possibly delisted; no price data found  (1d 2017-11-01 -> 2026-12-07)
+$SNI: possibly delisted; no timezone found
+$SCG: possibly delisted; no timezone found
+$TWX: possibly delisted; no timezone found
+$COL: possibly delisted; no timezone found
+$WCG: possibly delisted; no timezone found
+$XL: possibly delisted; no timezone found
+$FLT: possibly delisted; no timezone found
+$SEE: possibly delisted; no price data found  (1d 2017-11-01 -> 2026-12-07)
+$VIAB: possibly delisted; no timezone found
+$NLSN: possibly delisted; no timezone found
+$WLTW: possibly delisted; no timezone found
+$FBHS: possibly delisted; no timezone found
+$GPS: possibly delisted; no timezone found
+$NLOK: possibly delisted; no timezone found
+$DRE: possibly delisted; no timezone found
+$MRO: possibly delisted; no timezone found
+$EVHC: possibly delisted; no timezone found
+$FRC: possibly delisted; no timezone found
+$HRS: possibly delisted; no timezone found
+$HCP: possibly delisted; no timezone found
+$CTLT: possibly delisted; no timezone found
+$CTRA: possibly delisted; no price data found  (1d 2017-11-01 -> 2026-12-07)
+$ABMD: possibly delisted; no timezone found
+$TSS: possibly delisted; no timezone found
+$HFC: possibly delisted; no timezone found
+$CBS: possibly delisted; no timezone found
+$KORS: possibly delisted; no timezone found
+$PEAK: possibly delisted; no timezone found
+$CXO: possibly delisted; no timezone found
+$PKI: possibly delisted; no timezone found
+$MON: possibly delisted; no timezone found
+$RE: possibly delisted; no timezone found
+$SIVB: possibly delisted; no timezone found
+$CTXS: possibly delisted; no timezone found
+$MYL: possibly delisted; no timezone found
+$BHGE: possibly delisted; no timezone found
+$CHK: possibly delisted; no timezone found
+$ARNC: possibly delisted; no timezone found
+$IPG: possibly delisted; no price data found  (1d 2017-11-01 -> 2026-12-07)
+
+99 Failed downloads:
+['CERN', 'AGN', 'XEC', 'RHT', 'JEC', 'CELG', 'JNPR', 'WRK', 'KSU', 'PDCO', 'ESRX', 'FLIR', 'COG', 'WBA', 'JWN', 'CDAY', 'BLL', 'ANDV', 'AET', 'LLL', 'PX', 'ALXN', 'HES', 'PXD', 'TWTR', 'SRCL', 'ADS', 'DAY', 'VIAC', 'ANTM', 'ABC', 'TMK', 'HOLX', 'UTX', 'ATVI', 'DFS', 'CTL', 'DISCK', 'FL', 'DISCA', 'NBL', 'DWDP', 'DISH', 'VAR', 'WYND', 'XLNX', 'GGP', 'MMC', 'PBCT', 'RTN', 'ETFC', 'SYMC', 'TIF', 'MXIM', 'SNI', 'SCG', 'TWX', 'COL', 'WCG', 'XL', 'FLT', 'VIAB', 'NLSN', 'WLTW', 'FBHS', 'GPS', 'NLOK', 'DRE', 'MRO', 'EVHC', 'FRC', 'HRS', 'HCP', 'CTLT', 'ABMD', 'TSS', 'HFC', 'CBS', 'KORS', 'PEAK', 'CXO', 'PKI', 'MON', 'RE', 'SIVB', 'CTXS', 'MYL', 'BHGE', 'CHK', 'ARNC']: possibly delisted; no timezone found
+['BK', 'FI', 'CMA', 'HBI', 'K', 'CA', 'SEE', 'CTRA', 'IPG']: possibly delisted; no price data found  (1d 2017-11-01 -> 2026-12-07)
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/index_flow.py:102: UserWarning: obj.round has no effect with datetime, timedelta, or period dtypes. Use obj.dt.round(...) instead.
+  h1.round(6).to_csv(os.path.join(OUT, f"index_flow_{tag}.csv"), index=False)
+## Confirm 2018 on (Yahoo): 193 additions, 177 with prices; 195 deletions, 96 with prices
+
+Mean return per trade in bps (monthly average of trades).
+
+| Test | Trades | Mean bps | t | Trades won | Years positive | Verdict |
+|---|---|---|---|---|---|---|
+| H1 short addition vs SPY, D to D+10, net | 170 | +9 | 0.12 | 51% | 7/9 | FAIL |
+| Placebo: same trade from D+60, net | 171 | -69 | -1.09 | 52% | 3/9 | should be ~0 |
+| H1e entered at the buying close (D-1), net | 170 | -24 | -0.28 | 53% | 8/9 | info |
+| Run-up: long addition vs SPY, D-6 to D-1, gross | 164 | +131 | 1.68 | 49% | 8/10 | info |
+| Buying day: long addition vs SPY, D-2 to D-1, gross | 170 | -5 | -0.14 | 47% | 4/10 | info |
+| Deletions: long vs SPY, D to D+10, net (biased) | 81 | +112 | 0.46 | 41% | 5/9 | info |
+
+H1 by year (bps per trade): 2018:+49  2019:+3  2020:+260  2021:-1  2022:-8  2023:+106  2024:+241  2025:+61  2026:+105
+
+confirm verdict H1: FAIL
+
