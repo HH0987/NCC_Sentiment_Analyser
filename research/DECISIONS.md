@@ -1,0 +1,40 @@
+# Decision standard (adopted 7 Dec 2026)
+
+## Why
+Until now a test either cleared a pass mark or "failed". That treats "we showed it does not work" and "we could not tell" as the same thing. Wrongly rejecting a good strategy costs time, income and compute, so the two must be separated.
+
+## The standard
+For one pre-registered hypothesis with a mechanism (not for batteries of many strategies):
+- S = the strategy's yearly Sharpe ratio after costs, estimated as t divided by the square root of the years covered.
+- The 90% range for S is (t - 1.645) to (t + 1.645), each divided by the square root of the years.
+- Worthwhile = a Sharpe ratio of 0.5 or more.
+
+| Verdict | Rule | Meaning |
+|---|---|---|
+| CONTINUE | S >= 0.5 and the whole range is above zero | Evidence it works; test on fresh data |
+| REJECT | The top of the range is below 0.5 | Evidence it is not worthwhile, even allowing for luck |
+| UNDETERMINED | Anything else | Not enough data to say; get more before deciding |
+
+- UNDETERMINED is resolved with more data: open the next locked period and judge on the combined sample. Because that is a second look, CONTINUE then needs t >= 2.5 on the combined sample.
+- CONTINUE means keep investigating. Trading still needs a fresh-data confirmation and a paper-trading period.
+- A short test cannot reject: with 5 years of data even t = 0 is UNDETERMINED (range up to 0.74). Rejection needs roughly 11 years of flat results, or fewer years of clearly negative ones.
+
+## Past results under this standard
+
+| Test | t | Years | Sharpe | 90% range | Verdict |
+|---|---|---|---|---|---|
+| Month-end stock/bond flow, fresh 2018-26 | 0.84 | 9 | +0.28 | -0.27 to +0.83 | UNDETERMINED |
+| Month-end flow, both periods pooled | 2.38 | 22 | +0.51 | +0.16 to +0.86 | CONTINUE |
+| Index-addition reversal 2009-17 | 0.53 | 8 | +0.18 | -0.39 to +0.75 | UNDETERMINED |
+| ML trees, 108 features 2015-19 | 1.40 | 5 | +0.63 | -0.11 to +1.36 | UNDETERMINED |
+| Twelve-theme trees 2015-19 | -1.30 | 5 | -0.58 | -1.32 to +0.15 | REJECT |
+| Profit backed by cash, fresh 2023-26 | 0.75 | 4 | +0.38 | -0.45 to +1.21 | UNDETERMINED |
+| Trend following, own return 2003-17 | 2.12 | 15 | +0.55 | +0.12 to +0.98 | CONTINUE |
+| Trend following, extra over holding 2003-17 | 0.83 | 15 | +0.22 | -0.21 to +0.64 | UNDETERMINED |
+| Rand coupon dates 2004-17 | -0.37 | 14 | -0.10 | -0.54 to +0.34 | REJECT |
+| Dividend run-up before costs 2010-17 | -0.73 | 8 | -0.26 | -0.84 to +0.32 | REJECT |
+| Treasury auction cycle 2003-17 | 1.81 | 15 | +0.47 | +0.04 to +0.89 | UNDETERMINED |
+| Auction rebound, high dealer share 2008-17 | 1.11 | 9 | +0.37 | -0.18 to +0.91 | UNDETERMINED |
+
+Reading: three ideas are properly rejected. Most of what was called a fail is undetermined. The pooled month-end figure mixes a strong early period with a weak recent one, so its CONTINUE is weaker than it looks.
+Locked periods still unopened for undetermined ideas: auction cycle 2018-26; ML trees 2020-22 and 2023-26; trend 2018-26; index additions 2018-26.
