@@ -659,3 +659,32 @@ Files: research/out/chains.md.
 - Annual-report days only (four days around filing): one chain went the predicted way with t above 2.2: companies that filed later than the year before reacted 44 bps worse (t 2.94). Three went the wrong way at similar strength, so across 23 chains this is about what chance gives.
 
 Reading: in large companies, none of these 24 pieces of accounting logic catches investors out at results time. The step "investors have not noticed" is false for all of them. Full table: research/out/step4.md.
+
+## Refinancing beyond the forecast window (PREREG29, run 7 Dec 2026)
+
+S&P 500 members, twelve June cohorts 2012-2023, about 166 companies each. Spread = least exposed fifth minus most exposed fifth, return beyond market and sector.
+
+| Window after the signal | Mean spread | t | Cohorts right |
+|---|---|---|---|
+| Months 1-12 | -1.6% | -1.02 | 6 of 12 |
+| Months 13-24 | +2.5% | 1.66 | 8 of 12 |
+| Months 25-36 | +3.2% | 1.64 | 7 of 12 |
+| Months 13-36 (primary) | +5.6% | 3.90 (2.56 if the overlapping cohorts are counted as six) | 11 of 12 |
+
+Link: the signal predicts the rise in interest cost over 36 months (correlation +0.34, t 16.6).
+By the pre-set mark (t at or above 2.2) the primary test holds: the first in the programme.
+
+### Checks run after seeing the result (post-hoc; they change the interpretation)
+| Signal, months 13-36 | Mean spread | t (six cohorts) | Cohorts right |
+|---|---|---|---|
+| The chain (both parts) | +5.6% | 2.56 | 11 of 12 |
+| Part A alone: debt due in years 3-5 against profit | -1.4% | -0.52 | 6 of 12 |
+| Part B alone: low interest rate paid on debt | +7.9% | 3.40 | 12 of 12 |
+| Net debt to operating earnings | +1.8% | 0.79 | 7 of 12 |
+| Debt to assets | -1.3% | -0.40 | 4 of 12 |
+| Volatility / market sensitivity | -4.4% / -3.9% | -0.70 / -0.59 | |
+
+Reading: the result is real in this sample but it is not the chain. The maturity wall, the part that was meant to lie beyond analysts' window, adds nothing. All of it comes from one ingredient: companies paying a low interest rate on their debt lag sector peers in years two and three (7.9% over the two years, every cohort). It is not general indebtedness, volatility or market sensitivity.
+Untested explanations: a low ratio of interest to debt often means the debt was raised recently (a part-year of interest on a full year-end balance), and companies that have just borrowed heavily are documented to lag; or it marks convertible debt.
+Status: a post-hoc finding on seen data in a survivors-only universe. It needs a test on different companies before it counts.
+Files: research/out/long_horizon.md.
