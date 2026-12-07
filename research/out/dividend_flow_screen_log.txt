@@ -1,0 +1,265 @@
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ANDV"}}}
+$ATGE: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$ANDV: possibly delisted; no timezone found
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ARG"}}}
+$AKS: possibly delisted; no timezone found
+$ABMD: possibly delisted; no timezone found
+$ARG: possibly delisted; no timezone found
+$ALTR: possibly delisted; no timezone found
+$BDK: possibly delisted; no timezone found
+$ALXN: possibly delisted; no timezone found
+$BCR: possibly delisted; no timezone found
+$AABA: possibly delisted; no timezone found
+$ANTM: possibly delisted; no timezone found
+$ACS: possibly delisted; no timezone found
+$ADS: possibly delisted; no timezone found
+$ARNC: possibly delisted; no timezone found
+$AVP: possibly delisted; no timezone found
+$APOL: possibly delisted; no timezone found
+$AET: possibly delisted; no timezone found
+$ABC: possibly delisted; no timezone found
+$ANRZQ: possibly delisted; no timezone found
+$ATVI: possibly delisted; no timezone found
+$AYE: possibly delisted; no timezone found
+$AGN: possibly delisted; no timezone found
+
+22 Failed downloads:
+['ATGE']: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+['ANDV', 'AKS', 'ABMD', 'ARG', 'ALTR', 'BDK', 'ALXN', 'BCR', 'AABA', 'ANTM', 'ACS', 'ADS', 'ARNC', 'AVP', 'APOL', 'AET', 'ABC', 'ANRZQ', 'ATVI', 'AYE', 'AGN']: possibly delisted; no timezone found
+$CMCSK: possibly delisted; no timezone found
+$BMC: possibly delisted; no timezone found
+$CDAY: possibly delisted; no timezone found
+$BMS: possibly delisted; no timezone found
+$CFN: possibly delisted; no timezone found
+$CMA: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$CA: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$BRCM: possibly delisted; no timezone found
+$CBS: possibly delisted; no timezone found
+$CPGX: possibly delisted; no timezone found
+$CCE: possibly delisted; no timezone found
+$CEPH: possibly delisted; no timezone found
+$BIG: possibly delisted; no timezone found
+$BLL: possibly delisted; no timezone found
+$CHK: possibly delisted; no timezone found
+$BK: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$BNI: possibly delisted; no timezone found
+$CBE: possibly delisted; no timezone found
+$COV: possibly delisted; no timezone found
+$COL: possibly delisted; no timezone found
+$CERN: possibly delisted; no timezone found
+$COG: possibly delisted; no timezone found
+$BXLT: possibly delisted; no timezone found
+$BTUUQ: possibly delisted; no timezone found
+$BHGE: possibly delisted; no timezone found
+$BJS: possibly delisted; no timezone found
+$CITGQ: possibly delisted; no timezone found
+$CELG: possibly delisted; no timezone found
+
+28 Failed downloads:
+['CMCSK', 'BMC', 'CDAY', 'BMS', 'CFN', 'BRCM', 'CBS', 'CPGX', 'CCE', 'CEPH', 'BIG', 'BLL', 'CHK', 'BNI', 'CBE', 'COV', 'COL', 'CERN', 'COG', 'BXLT', 'BTUUQ', 'BHGE', 'BJS', 'CITGQ', 'CELG']: possibly delisted; no timezone found
+['CMA', 'CA', 'BK']: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$CTX: possibly delisted; no timezone found
+$DNB: possibly delisted; no timezone found
+$CVG: possibly delisted; no timezone found
+$CVH: possibly delisted; no timezone found
+$DO: possibly delisted; no timezone found
+$DNR: possibly delisted; no timezone found
+$DISCA: possibly delisted; no timezone found
+$DRE: possibly delisted; no timezone found
+$ENDP: possibly delisted; no timezone found
+$CTL: possibly delisted; no timezone found
+$DF: possibly delisted; no timezone found
+$CTLT: possibly delisted; no timezone found
+$DISH: possibly delisted; no timezone found
+$CTXS: possibly delisted; no timezone found
+$DTV: possibly delisted; no timezone found
+$CTRA: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$DWDP: possibly delisted; no timezone found
+$EKDKQ: possibly delisted; no timezone found
+$CVC: possibly delisted; no timezone found
+$CXO: possibly delisted; no timezone found
+$ESV: possibly delisted; no timezone found
+$DISCK: possibly delisted; no timezone found
+$ETFC: possibly delisted; no timezone found
+$DFS: possibly delisted; no timezone found
+$EVHC: possibly delisted; no timezone found
+$DAY: possibly delisted; no timezone found
+$ESRX: possibly delisted; no timezone found
+
+27 Failed downloads:
+['CTX', 'DNB', 'CVG', 'CVH', 'DO', 'DNR', 'DISCA', 'DRE', 'ENDP', 'CTL', 'DF', 'CTLT', 'DISH', 'CTXS', 'DTV', 'DWDP', 'EKDKQ', 'CVC', 'CXO', 'ESV', 'DISCK', 'ETFC', 'DFS', 'EVHC', 'DAY', 'ESRX']: possibly delisted; no timezone found
+['CTRA']: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$HOT: possibly delisted; no timezone found
+$FL: possibly delisted; no timezone found
+$FRC: possibly delisted; no timezone found
+$FLT: possibly delisted; no timezone found
+$FLIR: possibly delisted; no timezone found
+$GR: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$HSP: possibly delisted; no timezone found
+$HFC: possibly delisted; no timezone found
+$FDO: possibly delisted; no timezone found
+$HSH: possibly delisted; no timezone found
+$GPS: possibly delisted; no timezone found
+$GGP: possibly delisted; no timezone found
+$HOLX: possibly delisted; no timezone found
+$FI: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$HCP: possibly delisted; no timezone found
+$HRS: possibly delisted; no timezone found
+$HCBK: possibly delisted; no timezone found
+$HES: possibly delisted; no timezone found
+$HBI: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$GMCR: possibly delisted; no timezone found
+$FTR: possibly delisted; no timezone found
+$FBHS: possibly delisted; no timezone found
+$GAS: possibly delisted; no timezone found
+$FRX: possibly delisted; no timezone found
+$HAR: possibly delisted; no timezone found
+$HNZ: possibly delisted; no timezone found
+
+26 Failed downloads:
+['HOT', 'FL', 'FRC', 'FLT', 'FLIR', 'HSP', 'HFC', 'FDO', 'HSH', 'GPS', 'GGP', 'HOLX', 'HCP', 'HRS', 'HCBK', 'HES', 'GMCR', 'FTR', 'FBHS', 'GAS', 'FRX', 'HAR', 'HNZ']: possibly delisted; no timezone found
+['GR', 'FI', 'HBI']: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$KORS: possibly delisted; no timezone found
+$LVLT: possibly delisted; no timezone found
+$IPG: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$LM: possibly delisted; no timezone found
+$JEC: possibly delisted; no timezone found
+$LO: possibly delisted; no timezone found
+$LXK: possibly delisted; no timezone found
+$JCP: possibly delisted; no timezone found
+$KRFT: possibly delisted; no timezone found
+$JNPR: possibly delisted; no timezone found
+$LSI: possibly delisted; no timezone found
+$LLTC: possibly delisted; no timezone found
+$K: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$JWN: possibly delisted; no timezone found
+$IGT: possibly delisted; no timezone found
+$LLL: possibly delisted; no timezone found
+$JOY: possibly delisted; no timezone found
+$KSU: possibly delisted; no timezone found
+$JNS: possibly delisted; no timezone found
+
+19 Failed downloads:
+['KORS', 'LVLT', 'LM', 'JEC', 'LO', 'LXK', 'JCP', 'KRFT', 'JNPR', 'LSI', 'LLTC', 'JWN', 'IGT', 'LLL', 'JOY', 'KSU', 'JNS']: possibly delisted; no timezone found
+['IPG', 'K']: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$MJN: possibly delisted; no timezone found
+$MEE: possibly delisted; no timezone found
+$MWW: possibly delisted; no timezone found
+$MON: possibly delisted; no timezone found
+$MDP: possibly delisted; no timezone found
+$MMC: possibly delisted; no timezone found
+$NVLS: possibly delisted; no timezone found
+$MXIM: possibly delisted; no timezone found
+$NBL: possibly delisted; no timezone found
+$MIL: possibly delisted; no timezone found
+$MNK: possibly delisted; no timezone found
+$ODP: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$MWV: possibly delisted; no timezone found
+$MFE: possibly delisted; no timezone found
+$NOVL: possibly delisted; no timezone found
+$NSM: possibly delisted; no timezone found
+$MRO: possibly delisted; no timezone found
+$MOLX: possibly delisted; no timezone found
+$MYL: possibly delisted; no timezone found
+$NLOK: possibly delisted; no timezone found
+$MHS: possibly delisted; no timezone found
+$NYX: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$NLSN: possibly delisted; no timezone found
+
+23 Failed downloads:
+['MJN', 'MEE', 'MWW', 'MON', 'MDP', 'MMC', 'NVLS', 'MXIM', 'NBL', 'MIL', 'MNK', 'MWV', 'MFE', 'NOVL', 'NSM', 'MRO', 'MOLX', 'MYL', 'NLOK', 'MHS', 'NLSN']: possibly delisted; no timezone found
+['ODP', 'NYX']: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$RTN: possibly delisted; no timezone found
+$QEP: possibly delisted; no timezone found
+$QLGC: possibly delisted; no timezone found
+$PTV: possibly delisted; no timezone found
+$RSHCQ: possibly delisted; no timezone found
+$RAI: possibly delisted; no timezone found
+$SEE: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$RE: possibly delisted; no timezone found
+$SIVB: possibly delisted; no timezone found
+$PXD: possibly delisted; no timezone found
+$PBG: possibly delisted; no timezone found
+$RDC: possibly delisted; no timezone found
+$RHT: possibly delisted; no timezone found
+$RRD: possibly delisted; no timezone found
+$PKI: possibly delisted; no timezone found
+$PCP: possibly delisted; no timezone found
+$SIAL: possibly delisted; no timezone found
+$PEAK: possibly delisted; no timezone found
+$PDCO: possibly delisted; no timezone found
+$SCG: possibly delisted; no timezone found
+$PLL: possibly delisted; no timezone found
+$PX: possibly delisted; no timezone found
+$PGN: possibly delisted; no timezone found
+$RX: possibly delisted; no timezone found
+$PETM: possibly delisted; no timezone found
+$PBCT: possibly delisted; no timezone found
+
+26 Failed downloads:
+['RTN', 'QEP', 'QLGC', 'PTV', 'RSHCQ', 'RAI', 'RE', 'SIVB', 'PXD', 'PBG', 'RDC', 'RHT', 'RRD', 'PKI', 'PCP', 'SIAL', 'PEAK', 'PDCO', 'SCG', 'PLL', 'PX', 'PGN', 'RX', 'PETM', 'PBCT']: possibly delisted; no timezone found
+['SEE']: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$TIE: possibly delisted; no timezone found
+$STR: possibly delisted; no timezone found
+$SYMC: possibly delisted; no timezone found
+$VIAB: possibly delisted; no timezone found
+$TIF: possibly delisted; no timezone found
+$TWTR: possibly delisted; no timezone found
+$TWC: possibly delisted; no timezone found
+$TMK: possibly delisted; no timezone found
+$TWX: possibly delisted; no timezone found
+$UTX: possibly delisted; no timezone found
+$SUNEQ: possibly delisted; no timezone found
+$TEG: possibly delisted; no timezone found
+$TSS: possibly delisted; no timezone found
+$SVU: possibly delisted; no timezone found
+$SWN: possibly delisted; no timezone found
+$SWY: possibly delisted; no timezone found
+$VAR: possibly delisted; no timezone found
+$VIAC: possibly delisted; no timezone found
+$TLAB: possibly delisted; no timezone found
+$SNI: possibly delisted; no timezone found
+$STJ: possibly delisted; no timezone found
+$TGNA: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$SRCL: possibly delisted; no timezone found
+
+23 Failed downloads:
+['TIE', 'STR', 'SYMC', 'VIAB', 'TIF', 'TWTR', 'TWC', 'TMK', 'TWX', 'UTX', 'SUNEQ', 'TEG', 'TSS', 'SVU', 'SWN', 'SWY', 'VAR', 'VIAC', 'TLAB', 'SNI', 'STJ', 'SRCL']: possibly delisted; no timezone found
+['TGNA']: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$WBA: possibly delisted; no timezone found
+$WYE: possibly delisted; no timezone found
+$WLTW: possibly delisted; no timezone found
+$XTO: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+$X: possibly delisted; no timezone found
+$WIN: possibly delisted; no timezone found
+$XL: possibly delisted; no timezone found
+$WPX: possibly delisted; no timezone found
+$WYND: possibly delisted; no timezone found
+$WRK: possibly delisted; no timezone found
+$WFM: possibly delisted; no timezone found
+$XEC: possibly delisted; no timezone found
+$XLNX: possibly delisted; no timezone found
+$WCG: possibly delisted; no timezone found
+
+14 Failed downloads:
+['WBA', 'WYE', 'WLTW', 'X', 'WIN', 'XL', 'WPX', 'WYND', 'WRK', 'WFM', 'XEC', 'XLNX', 'WCG']: possibly delisted; no timezone found
+['XTO']: possibly delisted; no price data found  (1d 2009-06-01 -> 2026-12-07)
+## Dividend dates in single stocks, screen: 2010-01-01 to 2017-12-31
+
+628 tickers with prices; 9,365 ex-dividend events; on average 23 stocks held a day.
+
+| Test | Return a year | t | Sharpe | Years positive | Verdict |
+|---|---|---|---|---|---|
+| H1 run-up, five days before ex-date, after costs (primary) | -14.7% | -9.10 | -3.13 | 0/8 | FAIL |
+| H1 run-up, before costs | -1.2% | -0.73 | -0.25 | 3/8 |  |
+| Placebo: 30 days earlier, before costs | +0.1% | 0.08 | 0.03 | 5/8 | should be ~0 |
+| Placebo: 30 days earlier, after costs | -13.2% | -7.33 | -2.55 | 0/8 |  |
+| After: short ex-date to +4, before costs | -1.0% | -0.60 | -0.22 | 5/8 | info |
+| After: short, after costs | -14.6% | -8.30 | -3.03 | 0/8 | info |
+
+Per event, before costs: mean run-up -5.7 bps over five days (9,357 events; costs are 20 bps).
+By dividend size: small dividend -1.2 bps (yield 0.27%, rough t -0.2); medium -5.5 bps (yield 0.57%, rough t -1.1); large dividend -10.5 bps (yield 0.98%, rough t -2.1)
+
+Primary by year (%): 2010:-7.5  2011:-3.7  2012:-11.4  2013:-13.9  2014:-27.3  2015:-19.6  2016:-17.4  2017:-16.8
+
+screen verdict: FAIL
