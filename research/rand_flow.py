@@ -104,5 +104,29 @@ def main(stage):
     print(text)
 
 
+def month_end_only():
+    """PREREG16: month-end coupon dates against other month ends, 2018 on. Prints nothing else from the period."""
+    import yfinance as yf
+    raw = yf.download(["ZAR=X"], start="2017-11-01", auto_adjust=True, progress=False)["Close"]
+    raw.index = pd.to_datetime(raw.index).tz_localize(None)
+    usd = clean(raw.iloc[:, 0] if isinstance(raw, pd.DataFrame) else raw)
+    cal = calendar("2018-01-01", str(usd.index[-1].date()))
+    cal = cal[(cal.kind == "end") & (cal.date <= usd.index[-1])]
+    c, k = window(usd, cal[cal.coupon].date, -3, 0), window(usd, cal[~cal.coupon].date, -3, 0)
+    d_t = welch(c, k)
+    strat = pd.concat([c, -k]).sort_index() - COST
+    ok = bool(c.mean() > k.mean() and d_t >= 1.5)
+    L = [f"## Month-end coupon dates against other month ends: 2018-01-01 to {usd.index[-1].date()}", "", "Positive = rand weakened (dollar rose).", "",
+         "| Test | Events | Mean bps | t | Won | Years positive | Verdict |", "|---|---|---|---|---|---|---|",
+         row("Coupon month ends, D-3 to D, before costs", c, ""), row("Other month ends, D-3 to D, before costs", k, ""),
+         f"| Coupon minus other (primary) | | {(c.mean()-k.mean())*1e4:+.1f} | {d_t:.2f} | | | {'PASS' if ok else 'FAIL'} |",
+         row("Tradable: long dollar at coupon ends, short at others, net", strat, "PASS" if (strat.mean() > 0 and tstat(strat) >= 1.5) else "FAIL"),
+         "", f"verdict: {'PASS' if ok else 'FAIL'}"]
+    text = "\n".join(L)
+    os.makedirs(OUT, exist_ok=True)
+    open(os.path.join(OUT, "rand_flow_monthend.md"), "w").write(text + "\n")
+    print(text)
+
+
 if __name__ == "__main__":
-    main(sys.argv[1])
+    month_end_only() if sys.argv[1] == "monthend" else main(sys.argv[1])
