@@ -552,3 +552,20 @@ Files: research/out/scarcity_screen.md, research/out/scarcity_all.md.
 - 312 REJECT, 159 UNDETERMINED, 24 CONTINUE. About 24 CONTINUE are expected by luck alone, and none survives a check for the number tried (10% false-discovery rate). The batteries as a whole are what chance produces.
 - The named CONTINUE cases are already known: low price (a survivorship artefact), profit backed by cash and the two macro-switched rules (all failed on fresh data).
 - New: several fast reversal strategies made 7-9% a year before costs in both periods and were rejected only by the 10 bps cost assumption. Break-even is about 5 bps a trade. This is the clearest candidate for a wrongful rejection.
+
+## One-week reversal at realistic costs (PREREG23, run 7 Dec 2026)
+
+Long the week's worst fifth, short the best fifth, held five days. About 540-1,000 liquid shares; turnover about 75 times a year. Return beyond the market:
+
+| Period | Before costs | t | At 3 bps (primary) | t | Verdict at 3 bps |
+|---|---|---|---|---|---|
+| 2005-2010 (seen) | +13.5% | 2.52 | +8.6% | 1.62 | UNDETERMINED |
+| 2011-2017 (fresh) | +3.5% | 1.08 | -1.3% | -0.41 | REJECT |
+| 2018-2022 (seen) | +6.7% | 0.81 | +1.5% | 0.18 | UNDETERMINED |
+| 2023-2026 (fresh) | -1.8% | -0.30 | -6.9% | -1.18 | REJECT |
+| Fresh periods together | | | | -1.03 | REJECT (Sharpe -0.32, range -0.82 to +0.19) |
+| All periods together | | | | 0.21 | REJECT (Sharpe +0.05, range -0.31 to +0.40) |
+
+Index members only: fresh periods together t -1.21, REJECT.
+Verdict: REJECT, and not because of costs. On the two unseen periods the strategy earns little or nothing even before costs. The 10-15% a year seen earlier came from crisis years (2008-2010, 2020, 2022); in 2018-2022 it also fell 40% at one point. The earlier rejection was right; the suspected wrongful rejection is cleared.
+Files: research/out/reversal_local.md, research/out/reversal_fetch.md.

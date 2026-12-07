@@ -41,3 +41,5 @@ Locked periods still unopened for undetermined ideas: ML trees 2020-22 and 2023-
 
 | Scarcity model, screen 2005-17 | 2.37 | 13 | +0.66 | +0.20 to +1.12 | CONTINUE |
 | Scarcity model, fresh 2018-26 | -0.18 | 9 | -0.06 | -0.61 to +0.49 | REJECT |
+
+| One-week reversal at 3 bps, fresh 2011-17 and 2023-26 | -1.03 | 11 | -0.32 | -0.82 to +0.19 | REJECT |
