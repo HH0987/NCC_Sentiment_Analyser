@@ -447,3 +447,20 @@ Unseen data, 2018 to Nov 2026, USD/ZAR, D-3 to D. Positive = rand weakened.
 Verdict: the pattern repeated on fresh data (screen gap about +75 bps, fresh gap +50 bps), which is the first replication in this project. It is not yet a strategy: after costs the tradable version did not clear its mark.
 Not ruled out: a calendar-month seasonal unrelated to coupons (coupon months are Jan-Mar and Jul-Sep). Next check: the same months on other emerging-market currencies, which have no South African coupons; if they show the same gap, the coupon story is wrong.
 Files: research/out/rand_flow_monthend.md.
+
+## Is the month-end coupon gap specific to the rand? (PREREG17, run 7 Dec 2026)
+
+Same dates and window on five other emerging-market currencies (zloty unavailable). Gap = coupon month ends minus other month ends, bps; both periods together.
+
+| Series | Gap | t |
+|---|---|---|
+| Rand | +67 | 3.10 |
+| Basket of the other five | +42 | 3.75 |
+| Rand minus basket | +26 | 1.53 |
+| Peso / real / lira / forint / rupee | +33 / +50 / +50 / +62 / +14 | 2.32 / 2.75 / 2.24 / 3.65 / 1.48 |
+
+By period, basket gap: 2004-2017 +37 (t 2.44); 2018 on +40 (t 2.60). Rand minus basket: +38 (t 1.54) then +10 (t 0.46).
+
+Verdict: the coupon story FAILS by the pre-set rule. Currencies with no South African coupons show the same gap, so it is not the coupons. The rand-specific part is small and has shrunk to nothing since 2018.
+What is left is unexplained: the dollar tends to rise against emerging-market currencies in the last three days of January-March and July-September and to fall in the other months. It appears in both periods, but it was found by accident, has no mechanism, and at t 3.75 does not clear the bar for roughly 800 tries (about 4.1). A pattern to check on older data, not to trade.
+Files: research/out/rand_flow_placebo.md.
