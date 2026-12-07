@@ -166,5 +166,33 @@ def placebo():
     print(text)
 
 
+def dollar_history():
+    """PREREG18: the month-end pattern on the dollar index before 2004."""
+    import yfinance as yf
+    raw = yf.download("DX-Y.NYB", start="1970-01-01", auto_adjust=True, progress=False)["Close"]
+    raw.index = pd.to_datetime(raw.index).tz_localize(None)
+    dx = clean(raw.iloc[:, 0] if isinstance(raw, pd.DataFrame) else raw)
+    ends = [m.end_time.normalize() for m in pd.period_range(dx.index[10], dx.index[-1], freq="M")]
+    ends = [d for d in ends if d <= dx.index[-1]]
+    w = window(dx, ends, -3, 0)
+    A = w.index.month.isin([1, 2, 3, 7, 8, 9])
+    L = [f"## Month-end dollar pattern on the dollar index: data from {dx.index[0].date()}", "", "Positive = dollar rose into the month end.", "",
+         "| Period | A month ends | bps | B month ends | bps | Gap bps | t |", "|---|---|---|---|---|---|---|"]
+    res = {}
+    for label, lo, hi in (("to 2003 (primary)", "1970", "2003"), ("first half of that", "1970", str(int((dx.index[0].year + 2003) / 2))),
+                          ("second half of that", str(int((dx.index[0].year + 2003) / 2) + 1), "2003"), ("2004 on (information)", "2004", "2099")):
+        x = w.loc[lo:hi]
+        a, b = x[A[(w.index >= lo) & (w.index <= pd.Timestamp(hi + "-12-31"))]], x[~A[(w.index >= lo) & (w.index <= pd.Timestamp(hi + "-12-31"))]]
+        t = welch(a, b)
+        res[label] = t
+        L.append(f"| {label} | {a.notna().sum()} | {a.mean()*1e4:+.1f} | {b.notna().sum()} | {b.mean()*1e4:+.1f} | {(a.mean()-b.mean())*1e4:+.1f} | {t:.2f} |")
+    t = res["to 2003 (primary)"]
+    L += ["", f"verdict: {'SUPPORTED' if t >= 2.0 else ('NO SUPPORT' if t < 1.0 else 'INCONCLUSIVE')} (t {t:.2f})"]
+    text = "\n".join(L)
+    os.makedirs(OUT, exist_ok=True)
+    open(os.path.join(OUT, "rand_flow_dollar.md"), "w").write(text + "\n")
+    print(text)
+
+
 if __name__ == "__main__":
-    {"monthend": month_end_only, "placebo": placebo}.get(sys.argv[1], lambda: main(sys.argv[1]))()
+    {"monthend": month_end_only, "placebo": placebo, "dollar": dollar_history}.get(sys.argv[1], lambda: main(sys.argv[1]))()
