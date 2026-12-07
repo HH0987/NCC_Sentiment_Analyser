@@ -647,3 +647,15 @@ S&P 500 members, sector-neutral fifths, after costs, 2012 to Dec 2026. Return be
 
 Reading: the business steps are real and predictable (chains 1 and 3 especially), and the shares do not respond, because a step that anyone can compute from the annual report is already in the price. Predicting what the accounts will show is not the same as predicting a surprise. The missing link in every chain is step 4: what investors currently expect. Testing that needs analyst forecasts, which we do not hold.
 Files: research/out/chains.md.
+
+## Step 4 tested directly for 24 chains (PREREG28, run 7 Dec 2026)
+
+5,699 company-years, S&P 500 members, financial years 2012-2026. Reaction = return beyond the market from the year end to two days after the annual report (34 trading days on average), compared within sector and year. Spread = predicted-better fifth minus predicted-worse fifth.
+
+- Chains whose step 4 holds (t at or above 2.2): 0 of 23 testable (chain 18, credit-line draws, had too few companies). About 0.6 expected by luck.
+- Chains with even the predicted sign: 7 of 23. Average spread -23 bps.
+- Best: research capital to market value, +127 bps (t 1.19, right in 7 of 14 years). Worst: share pay, -147 bps (t -1.27).
+- The refinancing wall, whose business link was the strongest found (t 18), reacted the wrong way: -77 bps (t -1.04).
+- Annual-report days only (four days around filing): one chain went the predicted way with t above 2.2: companies that filed later than the year before reacted 44 bps worse (t 2.94). Three went the wrong way at similar strength, so across 23 chains this is about what chance gives.
+
+Reading: in large companies, none of these 24 pieces of accounting logic catches investors out at results time. The step "investors have not noticed" is false for all of them. Full table: research/out/step4.md.
