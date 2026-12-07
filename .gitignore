@@ -187,3 +187,4 @@ research/lab_log.csv
 research/ncc.duckdb
 research/ncc.duckdb.wal
 research/frame_*.pkl
+research/xbrl_annual.pkl.gz
