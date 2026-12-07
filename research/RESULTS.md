@@ -513,3 +513,20 @@ Screen 2003-2017: 156 ten-year and 112 thirty-year auctions, 155 auction weeks. 
 Verdict: FAIL by the pre-set marks (t 1.81 against 2.0; 8 of 15 years against 9). Confirm 2018-2026 not opened.
 The nearest miss so far among mechanism tests: clear before costs, clean placebo. All of it is in the days after the auction and mostly in the 30-year. Caution: the after-leg alone is a long bond position, and bonds rose about 10-15 bps per five days in these years, so roughly half of its +25 bps is ordinary drift.
 Files: research/out/auction_flow_screen.md.
+
+## Auction rebound conditioned on dealer share (PREREG21, run 7 Dec 2026)
+
+Dealer figures exist from Nov 2008, so the screen is Nov 2008 to Dec 2017: 211 auctions (88 high-share, 123 low-share), average dealer share 40%. Five days after the auction, minus normal drift.
+
+| Test | Events | Mean bps | t |
+|---|---|---|---|
+| High dealer share, after costs (primary a) | 71 | +20.3 | 1.11: FAIL |
+| High dealer share, before costs | 71 | +24.3 | 1.33 |
+| Low dealer share, before costs | 91 | +13.8 | 0.98 |
+| High minus low (primary b) | | +10.5 | 0.46: FAIL |
+| All auctions, no condition | 110 | +19.5 | 1.56 |
+| 30-year: high / low share | 46 / 55 | +14.5 / +34.8 | 0.51 / 1.37 |
+
+Verdict: FAIL. Dealer share does not sharpen the rebound; in the 30-year it points the wrong way. Confirm not opened. No further conditions will be added to the auction idea, as committed.
+The unconditional rebound, once normal bond drift is removed, is +19.5 bps at t 1.56: the same weak, right-signed, uneconomic result as the other flow tests.
+Files: research/out/auction_cond_screen.md.
