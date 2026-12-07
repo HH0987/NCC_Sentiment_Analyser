@@ -696,3 +696,17 @@ All S&P 500 members with debt, months 13-36:
 - Verdict: the recent-borrowing explanation is not confirmed. The effect stands apart from it.
 - Both sides contribute: the lowest-rate fifth lags its sector by 2.6%, the highest-rate fifth beats it by 3.5%.
 - Survivorship: 29% of June-2012 index members have no price data, falling to 6% by 2023. The spread is smallest in the early cohorts (where most are missing) and largest in the late ones, which argues against missing companies creating it. Not proof.
+
+## The low-interest-rate effect in different companies (PREREG30, run 7 Dec 2026)
+
+Smaller-company set on the laptop: 4,574 non-S&P companies with filings and prices, 344 banks left out, about 596 companies with the signal per June cohort (2012-2023).
+
+| Signal | Spread, months 13-36 | t (six cohorts) | Cohorts right |
+|---|---|---|---|
+| Interest rate paid on debt: highest fifth minus lowest fifth | +3.4% | 0.90 | 8 of 12 |
+| Debt growth: slowest minus fastest (comparison) | -0.1% | -0.01 | 6 of 12 |
+
+By fifth of interest rate, return against the average company: lowest -5.3%, then -7.7%, -6.5%, -4.1%, highest -1.9%.
+Verdict: FAIL (needed t 2.0). Same sign as in the S&P 500 test and about half the size, but far noisier (cohorts range from -9% to +18%), and this set is biased towards a pass because failed high-rate companies are missing.
+Conclusion on PREREG29-30: the S&P 500 result (+6% to +8%, 10-12 of 12 cohorts) did not repeat in different companies. It is recorded as an unconfirmed pattern in large companies, most likely chance given it was found after the fact. Not an edge.
+Files: research/small_lowrate.py; output on the laptop at research/out/small_lowrate.md.
