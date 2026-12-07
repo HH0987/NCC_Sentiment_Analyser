@@ -464,3 +464,18 @@ By period, basket gap: 2004-2017 +37 (t 2.44); 2018 on +40 (t 2.60). Rand minus 
 Verdict: the coupon story FAILS by the pre-set rule. Currencies with no South African coupons show the same gap, so it is not the coupons. The rand-specific part is small and has shrunk to nothing since 2018.
 What is left is unexplained: the dollar tends to rise against emerging-market currencies in the last three days of January-March and July-September and to fall in the other months. It appears in both periods, but it was found by accident, has no mechanism, and at t 3.75 does not clear the bar for roughly 800 tries (about 4.1). A pattern to check on older data, not to trade.
 Files: research/out/rand_flow_placebo.md.
+
+## Month-end dollar pattern before 2004 (PREREG18, run 7 Dec 2026)
+
+Dollar index, last three days of the month. A = Jan-Mar and Jul-Sep month ends; B = the rest. Gap = A minus B.
+
+| Period | Gap bps | t |
+|---|---|---|
+| 1971-2003 (primary) | +15.9 | 1.80 |
+| 1971-1986 | +26.5 | 2.27 |
+| 1987-2003 | +4.6 | 0.34 |
+| 2004 on (information) | +22.7 | 2.41 |
+
+Verdict: INCONCLUSIVE by the pre-set rule (needed 2.0). The sign is the same in every period over 55 years, but the effect is small (about 10 bps a trade if traded both ways, a Sharpe ratio near 0.4 by rough arithmetic) and there is still no mechanism. Dropped, as the rule said, unless a mechanism turns up.
+This closes the rand-flow line: the coupon explanation was wrong, and what remained is too weak to act on.
+Files: research/out/rand_flow_dollar.md.
