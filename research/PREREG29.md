@@ -20,3 +20,11 @@ Each June-end, from the latest annual report: rank of (debt due in years three t
 - The higher-rate cohorts are one episode, not a repeatable sample; they can illustrate, not prove.
 - Known bias: companies that failed or were bought are missing from the price data. For a bet that exposed companies do badly, that hides the worst cases and works against the chain.
 - 1 try (plus the comparisons listed).
+
+## Amendment 1 (written before running): is the low-interest-rate effect just recent borrowing?
+Post-hoc finding: companies paying a low interest rate on debt lag by 7.9% over months 13-36. Proposed explanation: the ratio is low when debt was raised recently, and recent heavy borrowers are known to lag.
+Checks, same cohorts and method:
+1. Do low-rate companies have faster debt growth over the past year? (rank correlation)
+2. Does debt growth alone give a similar spread?
+3. Does the low-rate spread survive (a) measuring the rate on average debt over the year, which removes the part-year distortion; (b) removing what debt growth explains (residual of the rate rank on the debt-growth rank, each month); (c) within the third of companies whose debt grew least?
+Reading: the explanation is confirmed if debt growth alone gives a similar spread and the low-rate spread falls by more than half in 3(a)-(c). If the spread survives, the effect is something else and stands on its own.
