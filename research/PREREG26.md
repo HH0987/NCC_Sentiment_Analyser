@@ -22,3 +22,6 @@ Search 2012-2019. Hold-out 2020 to the end of the data.
 3. Across all features, does the search-period t predict the hold-out t?
 - These are correlations before any costs. A feature that passes is a lead for one written-down strategy test, not a strategy.
 - Counted as one population-level look at the hold-out.
+
+## Amendment 1 (after the first run, before reading results as findings)
+The first run ranked "liabilities and equity over assets" top with t above 15. That ratio is exactly 1 for 99.9% of companies, so every company in a sector tied, and the tie value depends only on sector size, which the return ranking shares. A mechanical artefact, not a correlation. Fix: a feature is left out if fewer than half its values in a typical month are distinct. Nothing else changed.
