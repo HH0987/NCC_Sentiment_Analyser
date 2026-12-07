@@ -37,4 +37,7 @@ For one pre-registered hypothesis with a mechanism (not for batteries of many st
 | Auction rebound, high dealer share 2008-17 | 1.11 | 9 | +0.37 | -0.18 to +0.91 | UNDETERMINED |
 
 Reading: three ideas are properly rejected. Most of what was called a fail is undetermined. The pooled month-end figure mixes a strong early period with a weak recent one, so its CONTINUE is weaker than it looks.
-Locked periods still unopened for undetermined ideas: auction cycle 2018-26; ML trees 2020-22 and 2023-26; trend 2018-26; index additions 2018-26.
+Locked periods still unopened for undetermined ideas: ML trees 2020-22 and 2023-26; trend 2018-26; index additions 2018-26. (The auction cycle's fresh period was opened by PREREG22 on 7 Dec 2026: -16 bps per auction week; closed.)
+
+| Scarcity model, screen 2005-17 | 2.37 | 13 | +0.66 | +0.20 to +1.12 | CONTINUE |
+| Scarcity model, fresh 2018-26 | -0.18 | 9 | -0.06 | -0.61 to +0.49 | REJECT |

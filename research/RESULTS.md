@@ -530,3 +530,18 @@ Dealer figures exist from Nov 2008, so the screen is Nov 2008 to Dec 2017: 211 a
 Verdict: FAIL. Dealer share does not sharpen the rebound; in the 30-year it points the wrong way. Confirm not opened. No further conditions will be added to the auction idea, as committed.
 The unconditional rebound, once normal bond drift is removed, is +19.5 bps at t 1.56: the same weak, right-signed, uneconomic result as the other flow tests.
 Files: research/out/auction_cond_screen.md.
+
+## Balance-sheet scarcity model (PREREG22, run 7 Dec 2026)
+
+Judged by research/DECISIONS.md. Scarcity index = rate volatility, share volatility and dealer-bank share drawdown, known the day before. Trades pooled: auction rebound and month-end rebalancing, after costs.
+
+| Period | Trades when scarce | Mean bps | t | Sharpe | 90% range | Verdict |
+|---|---|---|---|---|---|---|
+| Screen 2005-2017 | 103 | +41.0 | 2.37 | +0.66 | +0.20 to +1.12 | CONTINUE |
+| Fresh 2018-2026 | 90 | -2.8 | -0.18 | -0.06 | -0.61 to +0.49 | REJECT |
+| Both | 193 | +20.6 | 1.75 | +0.37 | +0.02 to +0.73 | (undetermined) |
+
+Not scarce: +6.7 bps (t 1.01) on the screen, -3.9 bps (t -0.39) fresh. Mechanism slope: t 1.73 on the screen, t -0.81 fresh.
+Verdict: REJECT on fresh data, as pre-set (the reject is narrow, 0.49 against 0.5, but the estimate itself is negative). Scarcity concentrated the return before 2018 (35% of trades earned about three quarters of the profit) and did nothing after. In 2020 the scarce-state trades lost 10%: providing liquidity into the March 2020 fall was the wrong side.
+By-product: the auction rebound is now seen on fresh data, -16 bps per auction week in both states (107 auction weeks). The auction idea is closed.
+Files: research/out/scarcity_screen.md, research/out/scarcity_all.md.
