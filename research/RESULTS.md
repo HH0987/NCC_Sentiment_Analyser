@@ -479,3 +479,19 @@ Dollar index, last three days of the month. A = Jan-Mar and Jul-Sep month ends; 
 Verdict: INCONCLUSIVE by the pre-set rule (needed 2.0). The sign is the same in every period over 55 years, but the effect is small (about 10 bps a trade if traded both ways, a Sharpe ratio near 0.4 by rough arithmetic) and there is still no mechanism. Dropped, as the rule said, unless a mechanism turns up.
 This closes the rand-flow line: the coupon explanation was wrong, and what remained is too weak to act on.
 Files: research/out/rand_flow_dollar.md.
+
+## Dividend dates in single stocks (PREREG19, run 7 Dec 2026)
+
+S&P 500 members, 2010-2017, 9,365 ex-dividend events, about 23 stocks held a day, hedged with the member average.
+
+| Test | Return a year | t |
+|---|---|---|
+| Run-up, five days before the ex-date, after costs (primary) | -14.7% | -9.10: FAIL |
+| Run-up, before costs | -1.2% | -0.73 |
+| Placebo, 30 days earlier, before costs | +0.1% | 0.08 |
+| Short for five days from the ex-date, before costs | -1.0% | -0.60 |
+
+Per event before costs: -5.7 bps over five days against 20 bps of costs. By size: small dividends -1 bps, medium -6, large -11, the opposite of what a buying flow predicts.
+Verdict: FAIL, clearly. No run-up and no reversal in large companies even before costs. Confirm 2018-2026 not opened.
+With 9,365 events this is a precise zero, not a lack of power. Dividend flows do not move large, liquid shares.
+Files: research/out/dividend_flow_screen.md.
