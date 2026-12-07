@@ -604,3 +604,15 @@ Files: research/out/reversal_local.md, research/out/reversal_fetch.md.
 
 Reading: on this data a good back-test from random search is luck. The best rule found (t 3.78, +5.1% a year) lost 3.5% a year afterwards. Searching harder produces more good-looking back-tests, not more profit. The average random strategy loses, because costs are certain and the signal is not.
 Files: research/out/random_search.md, research/out/random_search.csv.
+
+## Supplier finance disclosures: what is in the SEC file (description only, 7 Dec 2026)
+
+Scan of all 20,636 company files in companyfacts.zip (downloaded 4 Dec 2026) for the supplier finance tags introduced in 2023.
+- 289 companies report something; 258 have a ticker; 271 give a positive amount outstanding; 118 of those are current or recent S&P 500 members.
+- Coverage by balance-sheet year: 2022: 125 companies, 2023: 221, 2024: 255, 2025: 262, 2026 so far: 219. About 240 also report the yearly additions and settlements.
+- Total outstanding: about $167bn.
+- Against trade payables (247 companies): median 10%, top quarter above 23%, top tenth above 38%; 56 companies above 25% and 16 above 50%.
+- Against reported debt (184 companies): median 5%, top tenth above 71%.
+- Largest relative to payables (amount at least $100m): Krispy Kreme 89%, Advance Auto Parts 85%, Dycom 78%, Tapestry 74%, O'Reilly 72%, Monro 69%, JD.com 67%, AutoZone 64%, VF 56%, HP 51%, Genuine Parts 50%.
+- Largest by amount: JD.com $17.9bn, Alibaba $15.4bn, HP $10.9bn, Walmart $7.5bn, Procter & Gamble $6.5bn, AutoZone $5.5bn, O'Reilly $5.2bn.
+Reading: enough to work with. About 250 companies with three to four years of figures, and wide variation in how heavily they rely on it. Car-parts and clothing retailers stand out. Not checked: whether each figure is the amount outstanding or a programme limit, and a few values above 100% of payables suggest some sit outside trade payables.
