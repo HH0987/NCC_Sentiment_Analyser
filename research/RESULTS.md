@@ -545,3 +545,10 @@ Not scarce: +6.7 bps (t 1.01) on the screen, -3.9 bps (t -0.39) fresh. Mechanism
 Verdict: REJECT on fresh data, as pre-set (the reject is narrow, 0.49 against 0.5, but the estimate itself is negative). Scarcity concentrated the return before 2018 (35% of trades earned about three quarters of the profit) and did nothing after. In 2020 the scarce-state trades lost 10%: providing liquidity into the March 2020 fall was the wrong side.
 By-product: the auction rebound is now seen on fresh data, -16 bps per auction week in both states (107 auction weeks). The auction idea is closed.
 Files: research/out/scarcity_screen.md, research/out/scarcity_all.md.
+
+## Every stored strategy re-scored (7 Dec 2026)
+
+495 stored strategies (price, fundamentals, sector-adjusted fundamentals, banks, smaller companies), both periods combined, judged by research/DECISIONS.md. No new data opened. Full table: research/RESCORE.md.
+- 312 REJECT, 159 UNDETERMINED, 24 CONTINUE. About 24 CONTINUE are expected by luck alone, and none survives a check for the number tried (10% false-discovery rate). The batteries as a whole are what chance produces.
+- The named CONTINUE cases are already known: low price (a survivorship artefact), profit backed by cash and the two macro-switched rules (all failed on fresh data).
+- New: several fast reversal strategies made 7-9% a year before costs in both periods and were rejected only by the 10 bps cost assumption. Break-even is about 5 bps a trade. This is the clearest candidate for a wrongful rejection.
