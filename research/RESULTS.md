@@ -415,3 +415,20 @@ Ten ETFs, 12-month trend, long and short, each position sized to equal risk. Scr
 Verdict: FAIL on the control. Trend made money (t 2.12, 13 of 15 years) but did not beat simply holding the same assets at the same risk (alpha +1.0%, t 0.83). Confirm 2018-2026 not opened.
 What it did do: +6.5% in 2008 when the passive basket lost 2.7%. It behaves as crisis protection, not as a source of extra return, in a period when almost everything rose.
 Files: research/out/trend_screen.md.
+
+## Rand flows: government coupons and BAT dividend fixings (PREREG15, 7 Dec 2026)
+
+Screen 2004-2017, USD/ZAR. Positive = rand weakened into the date, as predicted for coupons.
+
+| Test | Events | Mean bps | t |
+|---|---|---|---|
+| Coupon dates, long dollar D-3 to D, after 15 bps costs (primary) | 142 | -5.6 | -0.37: FAIL |
+| Coupon dates, before costs | 142 | +9.4 | 0.63 |
+| Control dates | 362 | +1.2 | 0.12 |
+| Coupon minus control | | +8.2 | 0.45 |
+| Three days after D | 142 | -8.6 | -0.60 |
+| BAT fixing: buy rand D-2 to D (27 events, 2017-2026) | 27 | +12.2 | 0.61 |
+
+Verdict: FAIL. Confirm 2018-2026 not opened. Signs agree with the mechanism in both arms but the sizes are within noise and below costs.
+Post-hoc observation, not a result: month-end coupon dates +36 bps (t 1.45) against non-coupon month ends -39 bps (t -2.05), a gap of about 75 bps (t about 2.4). The 15th and 21st dates go the other way. One of three splits looked at after the fact, so it is a lead for a fresh pre-registered test on 2018-2026, nothing more.
+Files: research/out/rand_flow_screen.md.
