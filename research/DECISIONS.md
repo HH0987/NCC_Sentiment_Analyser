@@ -59,3 +59,12 @@ Locked periods still unopened for undetermined ideas: ML trees 2020-22 and 2023-
 | (info) Index-addition run-up before the date, before costs, all data | 2.61 | 17 | +0.63 | +0.23 to +1.03 | CONTINUE |
 
 UNDETERMINED with no data left is recorded as "not shown to work" and set aside. No locked periods remain.
+
+## Five-step strategies (PREREG27)
+
+| Test | t | Years | Sharpe | 90% range | Verdict |
+|---|---|---|---|---|---|
+| Refinancing wall, when yields rising | -1.01 | 15 | -0.26 | -0.69 to +0.16 | REJECT |
+| Hidden assets (research capital) | 0.42 | 15 | +0.11 | -0.32 to +0.53 | UNDETERMINED |
+| Owner earnings | 0.24 | 15 | +0.06 | -0.36 to +0.49 | REJECT |
+| Borrowing with the direction of yields | -1.64 | 15 | -0.42 | -0.85 to +0.00 | REJECT |

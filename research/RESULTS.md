@@ -633,3 +633,17 @@ Reading: enough to work with. About 250 companies with three to four years of fi
 Reading: there was more than luck in 2012-2019, almost all of it one theme: more borrowing went with higher returns (interest expense +0.024, liabilities +0.024, long-term debt +0.020, equity -0.019). After 2020 the signs mostly held but the sizes halved and none is significant. Returns here are not adjusted for market sensitivity, and indebted companies move more with the market, so in a rising market this is probably just that. No single filing figure has a stable correlation with next month's return in large companies.
 Amendment 1 removed a mechanical artefact (a ratio that is always exactly 1 scored t above 15 through tied ranks).
 Limits: annual reports only, S&P 500 members only, one-month horizon. Full table: research/out/filing_scan_all.csv.
+
+## Four five-step strategies (PREREG27, run 7 Dec 2026)
+
+S&P 500 members, sector-neutral fifths, after costs, 2012 to Dec 2026. Return beyond the market.
+
+| Chain | 2012-19 | 2020-26 | Whole period | t | Verdict | Business link |
+|---|---|---|---|---|---|---|
+| 1 Refinancing wall (when yields rising) | -1.8% | -1.1% | -1.5% | -1.01 | REJECT | Holds strongly: exposure predicts the rise in interest cost (correlation +0.25, t 18) |
+| 2 Hidden assets (research capital to market value) | +1.5% | +0.7% | +1.1% | 0.42 | UNDETERMINED | Does not hold: more research capital went with falling gross profit to assets (-0.12, t -3.1) |
+| 3 Owner earnings (free cash flow less share pay) | +2.0% | -0.5% | +0.6% | 0.24 | REJECT | Holds: share pay predicts later buybacks (+0.09, t 7.5); but no better than plain free cash flow (+0.4%) |
+| 4 Borrowing with the direction of yields | +0.3% | -6.2% | -2.9% | -1.64 | REJECT | Half holds: the indebted cut their interest burden in both conditions |
+
+Reading: the business steps are real and predictable (chains 1 and 3 especially), and the shares do not respond, because a step that anyone can compute from the annual report is already in the price. Predicting what the accounts will show is not the same as predicting a surprise. The missing link in every chain is step 4: what investors currently expect. Testing that needs analyst forecasts, which we do not hold.
+Files: research/out/chains.md.
