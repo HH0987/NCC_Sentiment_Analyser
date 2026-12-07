@@ -688,3 +688,11 @@ Reading: the result is real in this sample but it is not the chain. The maturity
 Untested explanations: a low ratio of interest to debt often means the debt was raised recently (a part-year of interest on a full year-end balance), and companies that have just borrowed heavily are documented to lag; or it marks convertible debt.
 Status: a post-hoc finding on seen data in a survivors-only universe. It needs a test on different companies before it counts.
 Files: research/out/long_horizon.md.
+
+### Is the low-interest-rate effect just recent borrowing? (PREREG29 amendment 1)
+All S&P 500 members with debt, months 13-36:
+- Low rate and past-year debt growth are related (rank correlation +0.40), but debt growth alone gives no spread (-0.4%, t -0.14).
+- The low-rate spread is +6.3% (t 2.61, 10 of 12 cohorts) and survives: +5.0% on average debt, +5.8% with debt growth removed, +8.2% among companies whose debt grew least. Among those whose debt grew most it disappears (-0.8%).
+- Verdict: the recent-borrowing explanation is not confirmed. The effect stands apart from it.
+- Both sides contribute: the lowest-rate fifth lags its sector by 2.6%, the highest-rate fifth beats it by 3.5%.
+- Survivorship: 29% of June-2012 index members have no price data, falling to 6% by 2023. The spread is smallest in the early cohorts (where most are missing) and largest in the late ones, which argues against missing companies creating it. Not proof.
