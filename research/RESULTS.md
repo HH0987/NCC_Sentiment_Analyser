@@ -588,3 +588,19 @@ Files: research/out/reversal_local.md, research/out/reversal_fetch.md.
 - Trend following: +0.8% a year over cash since 2018 (t 0.49); +0.4% beyond holding the same assets (t 0.23). It made 7% in 2022 when holding lost 8%, as in 2008: protection, not extra return.
 - Index additions: shorting after the date earns nothing (+9 bps, t 0.12). The run-up in the five days before the date repeated: +131 bps (t 1.68) after +91 bps (t 2.02) on 2009-17. It cannot be traded from this file, and much of it may be the jump at the announcement itself; announcement dates are needed to tell.
 - No locked data remains. Nothing in the programme is CONTINUE.
+
+## Does random feature search find anything that lasts? (PREREG25, run 7 Dec 2026)
+
+400 random two-feature strategies on S&P 500 members. Search 2012-2019, hold-out 2020 to Dec 2026.
+
+| Measure | Value |
+|---|---|
+| Does the search-period t predict the hold-out t? (rank correlation) | +0.10 |
+| Best 20 in the search: average t / Sharpe | +1.92 / +0.54 |
+| The same 20 in the hold-out: average t / Sharpe / return beyond market | -0.28 / -0.08 / -0.7% |
+| Best 20 positive in the hold-out | 8 of 20 |
+| CONTINUE in the search / again in the hold-out | 11 / 0 |
+| Average of all 400, search / hold-out t | -0.82 / -0.48 |
+
+Reading: on this data a good back-test from random search is luck. The best rule found (t 3.78, +5.1% a year) lost 3.5% a year afterwards. Searching harder produces more good-looking back-tests, not more profit. The average random strategy loses, because costs are certain and the signal is not.
+Files: research/out/random_search.md, research/out/random_search.csv.
