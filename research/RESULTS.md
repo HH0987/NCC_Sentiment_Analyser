@@ -748,3 +748,15 @@ Verdict by the pre-set rule: LUCK (all three had to pass).
 What the tests do and do not show: within TLT since 2003 the pattern is solid (not a knife-edge setting, and the fall days are special against random days). It is absent from the bond market before 2002. But the rebuilt bond series does not reproduce it even on 2003 onwards (+0.39%, t 0.62 against TLT's +1.68%, t 2.06 with the same late entry), although the two series correlate 0.94 day to day. So test 1 cannot separate two readings: an effect in how the ETF itself trades around sharp falls, or luck in one instrument. Tests 2 and 3 cannot settle it either, because they reuse the same 37 trades.
 Status: not confirmed. A check on Treasury futures over the same years would separate "the ETF" from "the bond market".
 Files: research/out/trees_check.md.
+
+### The surviving tree on other bond markets (PREREG32 amendment 1, run 8 Dec 2026)
+| Market | Trades | Yearly gain | t |
+|---|---|---|---|
+| TLT (original) | 38 | +1.59% | 2.64 |
+| Treasury bond futures, 2003 on | 31 | +0.25% | 0.77 |
+| UK gilts ETF | 49 | -0.34% | -0.60 |
+| Canada long bonds ETF | 52 | +0.69% | 0.64 |
+| Germany long bonds ETF | 32 | -0.14% | -0.23 |
+| Same market, not independent: TLH / VGLT / EDV | 43 / 26 / 28 | +0.68% / +1.67% / +2.69% | 1.17 / 2.67 / 2.60 |
+
+Verdict: CLOSED. Not in futures, not in any of three other countries. It shows only in US long-bond ETFs, which hold the same bonds and share the same days, so that is one observation, not three. Either luck or a quirk of how those funds close on sharp-fall days; at under two trades a year it would not be a usable strategy either way. (IEF returned no data in this run.)
