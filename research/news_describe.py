@@ -36,7 +36,9 @@ def main():
         if not (f.lower().startswith("stock_news") and f.lower().endswith(".csv")):
             continue
         try:
-            h = pd.read_csv(f"https://huggingface.co/datasets/{REPO}/resolve/main/{f}", nrows=300, dtype=str, on_bad_lines="skip")
+            import io, requests                                 # only the first 3 MB: pandas would otherwise download the whole file into memory
+            raw = requests.get(f"https://huggingface.co/datasets/{REPO}/resolve/main/{f}", headers={"Range": "bytes=0-3000000"}, timeout=120).content[:3_000_001]
+            h = pd.read_csv(io.BytesIO(raw[: raw.rfind(b"\n")]), dtype=str, on_bad_lines="skip", engine="python").iloc[:-1].head(300)
             d = find(h.columns, "date", "datetime", "time")
             x = find(h.columns, "article", "text", "content")
             L.extend(["", f"{f}: columns {', '.join(h.columns)}. Date examples: {'; '.join(h[d].dropna().astype(str).head(3)) if d else 'none'}. "

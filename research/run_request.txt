@@ -1,1 +1,1 @@
-newsdesc describe FNSPID via parquet 2026-12-08T13:50:52Z
+newsdesc describe FNSPID range read 2026-12-08T13:53:14Z
