@@ -733,3 +733,18 @@ Five ideas x six ETFs x five levels, 2003 to Dec 2026. Search to 2016, hold-out 
 
 Reading: adding conditions does not add return; it removes trades. Each condition roughly halves the sample, so by level 4 a strategy has about 40 trades in 24 years and its branch probabilities are noise (for example one tree's P(stopped) was 71% in the search and 0% in the hold-out). The one CONTINUE (buy long bonds after a sharp fall, managed exit: 37 trades, 68% won, t 1.90 then 2.02) is the number chance predicts among 150. Breakouts lost in both periods. Nothing here is an edge.
 Files: research/out/trees.md, research/out/trees_all.csv.
+
+## Is the surviving tree luck? (PREREG32, run 8 Dec 2026)
+
+The tree: buy TLT after a sharp fall (uptrend, VIX high, shares weak), managed exit.
+
+| Test | Result | Pass? |
+|---|---|---|
+| 1. Earlier history: rebuilt 30-year bond, 1977 to mid-2002 (75 trades) | +0.25% a year, t 0.30. 1977-89: +0.89% (t 1.21); 1990-2002: -0.38% (t -0.71) | FAIL |
+| 2. Random days in place of the sharp falls (2,000 draws) | Real +40.0% total against a random average of +1.7%; beats 100% | PASS |
+| 3. Fifteen neighbouring settings | 15 of 15 positive; median t 2.12 against the original 2.76 | PASS |
+
+Verdict by the pre-set rule: LUCK (all three had to pass).
+What the tests do and do not show: within TLT since 2003 the pattern is solid (not a knife-edge setting, and the fall days are special against random days). It is absent from the bond market before 2002. But the rebuilt bond series does not reproduce it even on 2003 onwards (+0.39%, t 0.62 against TLT's +1.68%, t 2.06 with the same late entry), although the two series correlate 0.94 day to day. So test 1 cannot separate two readings: an effect in how the ETF itself trades around sharp falls, or luck in one instrument. Tests 2 and 3 cannot settle it either, because they reuse the same 37 trades.
+Status: not confirmed. A check on Treasury futures over the same years would separate "the ETF" from "the bond market".
+Files: research/out/trees_check.md.
