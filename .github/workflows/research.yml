@@ -23,7 +23,10 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "treescheck2" ]; then
+          if [ "$job" = "newsdesc" ]; then
+            pip install -q huggingface_hub
+            python research/news_describe.py 2>&1 | tee research/out/news_describe_log.txt
+          elif [ "$job" = "treescheck2" ]; then
             python research/trees_check2.py 2>&1 | tee research/out/trees_check2_log.txt
           elif [ "$job" = "treescheck" ]; then
             python research/trees_check.py 2>&1 | tee research/out/trees_check_log.txt
