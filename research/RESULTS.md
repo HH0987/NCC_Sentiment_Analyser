@@ -803,3 +803,25 @@ Files: research/out/dislocation_news.md.
 
 Reading: for large companies, headline text (its presence, its type, its tone) is in the price by the close. There is no drift afterwards to trade at a daily horizon. The treasury events of interest barely appear in headlines at all; they live in filings.
 Files: research/out/headline_test.md.
+
+## Headline tests on smaller companies (PREREG35, run 8 Dec 2026)
+
+Companies outside the S&P 500 with at least 50 headlines in 2010-2019: 5,356 tickers, 2,616 with Yahoo prices (the rest returned no data, mostly delisted; 433 of 600 past or present S&P members were found, so some missing ones are renames). About 1,560 eligible companies a day, median trading $6.5m a day. 1.78 million headlines.
+The first run lost 87% of tickers to Yahoo rate limits and is not used (kept as research/out/small_news_incomplete_run1.md).
+
+| Test | Result | Verdict |
+|---|---|---|
+| A. News presence (with minus without, 5 days) | +7 bps, t 1.07; placebo +9 bps | FAIL |
+| B. Types (luck check across 13) | none survives; management change reverses -171 bps over 20 days (t -3.87) but only -43 bps over 5 | FAIL |
+| C. Payout raised (predicted up) | 4,589 events; +51 bps on the day, then +28 bps over 5 days (t 3.50) and +44 bps over 20 (t 2.71); +53 / +45 in the two halves | PASS (statistical) |
+| C. Other five treasury hypotheses | none passes; rating cut -87 bps over 20 days (t -2.23) in the predicted direction but opposite halves; payout cut and finance chief leaving too noisy | FAIL |
+| D. Tone (VADER) | +19 bps on the day, +7 bps over the next 5 (t 3.48) | PASS (statistical) |
+
+Profit (5-day holds as pre-registered, positions at most 20% of capital):
+- Payout raised: -21.0% a year at 30 bps each way (REJECT); +1.5% at 10 bps (UNDETERMINED). Break-even about 11 bps each way.
+- Tone: -31.1% at 30 bps, -8.5% at 10 bps (REJECT). The 7 bps drift is far below any cost.
+- All other portfolios: REJECT at 30 bps.
+
+Reading: the first text results to pass a pre-set statistical mark, and both in smaller companies, as the "fewer people watching" logic predicts; nothing comparable showed in the S&P 500. Neither is tradable as pre-registered: the drift is real but smaller than the cost of capturing it over five days. Both are published effects (drift after dividend increases; news tone). Caveats: survivors only, which flatters buy signals; keyword-typed headlines.
+Possible next test (new, not a rescue): payout raised in smaller companies, 20-day hold, on 2020-2023 headlines from the larger FNSPID file, which is unseen.
+Files: research/out/small_news.md.

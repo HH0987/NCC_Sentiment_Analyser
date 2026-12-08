@@ -71,3 +71,11 @@ UNDETERMINED with no data left is recorded as "not shown to work" and set aside.
 
 | Dislocation: fade no-news moves, 10 bps | -5.14 | 10 | -1.63 | -2.15 to -1.11 | REJECT |
 | Dislocation: follow news moves, 10 bps | -5.72 | 10 | -1.81 | -2.33 to -1.29 | REJECT |
+
+## Headline tests, smaller companies (PREREG35)
+
+| Test | t | Years | Sharpe | 90% range | Verdict |
+|---|---|---|---|---|---|
+| Payout raised, buy, 5-day hold, 30 bps | -6.36 | 10 | -2.01 | -2.53 to -1.49 | REJECT |
+| Payout raised, buy, 5-day hold, 10 bps | 0.47 | 10 | +0.15 | -0.37 to +0.67 | UNDETERMINED |
+| Follow tone, 5-day hold, 30 bps | -33.98 | 10 | -10.75 | -11.27 to -10.23 | REJECT |
