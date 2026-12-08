@@ -23,7 +23,9 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "treescheck" ]; then
+          if [ "$job" = "treescheck2" ]; then
+            python research/trees_check2.py 2>&1 | tee research/out/trees_check2_log.txt
+          elif [ "$job" = "treescheck" ]; then
             python research/trees_check.py 2>&1 | tee research/out/trees_check_log.txt
           elif [ "$job" = "trees" ]; then
             python research/trees.py 2>&1 | tee research/out/trees_log.txt

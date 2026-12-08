@@ -16,3 +16,10 @@ On TLT, the same tree with the fall threshold at 1.0, 1.25, 1.5, 1.75 and 2.0 an
 
 ## Verdict
 Real only if all three pass. Otherwise luck. 1 try.
+
+## Amendment 1 (8 Dec 2026, before running): one more market check
+Test 1 failed on a bond series rebuilt from yields, which did not reproduce TLT's result even on the same years, so it could not separate "luck" from "specific to how the ETF trades". Added check, same tree, same conditions (VIX and SPY):
+- Treasury bond futures (ZB=F), 2003 on. Days from the 20th of February, May, August and November to the 5th of the next month are skipped as signal days, because the continuous price jumps when the contract rolls.
+- Long government bond ETFs in other markets, each on its own history: UK (IGLT.L), Canada (XLB.TO), Germany (EXX6.DE). Different bonds, different sharp-fall days.
+- Shown for information only (same bonds as TLT, so not independent): IEF, TLH, VGLT, EDV.
+Reading: the effect exists beyond TLT if the futures show it (t at or above 1.5) or at least two of the three foreign ETFs do. Otherwise the idea is closed as luck or a quirk of one fund.
