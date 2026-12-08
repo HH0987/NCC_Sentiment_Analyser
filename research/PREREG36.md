@@ -25,3 +25,6 @@ PREREG35 (2010-2019): after a headline that a company outside the S&P 500 raised
 
 ## Power, stated before running
 A synthetic check with a planted +76 bps drift and about 660 events recovered +63 bps at t 1.46, so with the likely 1,000-2,000 real events, a true effect the size of 2010-2019's (+44 bps) could easily miss t 1.5. So the statistical result is also reported with its 90% range: if it misses t 1.5 but the range still includes +44 bps, it is recorded as UNDETERMINED (not enough data), not as a rejection, in line with research/DECISIONS.md. It is rejected only if the range excludes +44 bps.
+
+## Amendment 1 (before any returns were computed)
+The first run failed at the price download: a timer variable in the shared download function had the same name as the download's start date, so every request was sent with the current time as its start. The news reading had finished (4,468 payout-raised headlines, 2020 to December 2023); no prices or returns were computed. Variable renamed; rerun with rules unchanged.

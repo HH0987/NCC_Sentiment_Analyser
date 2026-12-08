@@ -50,9 +50,9 @@ def prices(tickers, start="2009-01-01", end="2020-02-01"):
     import yfinance.shared as ysh
     got = {"Open": [], "Close": [], "Volume": []}
     have, status = set(), {"rate limited": 0, "no data": 0}
-    queue, start = list(tickers), time.time()
+    queue, t_begin = list(tickers), time.time()
     retry = []
-    while (queue or retry) and time.time() - start < 100 * 60:
+    while (queue or retry) and time.time() - t_begin < 100 * 60:
         if not queue:
             time.sleep(90)
             queue, retry = retry, []
