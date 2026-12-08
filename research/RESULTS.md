@@ -760,3 +760,16 @@ Files: research/out/trees_check.md.
 | Same market, not independent: TLH / VGLT / EDV | 43 / 26 / 28 | +0.68% / +1.67% / +2.69% | 1.17 / 2.67 / 2.60 |
 
 Verdict: CLOSED. Not in futures, not in any of three other countries. It shows only in US long-bond ETFs, which hold the same bonds and share the same days, so that is one observation, not three. Either luck or a quirk of how those funds close on sharp-fall days; at under two trades a year it would not be a usable strategy either way. (IEF returned no data in this run.)
+
+## The FNSPID news archive, described (8 Dec 2026; no back-test)
+
+Two news files: a headline file (5.7 GB, 13.1 million rows) and a larger file with article text (23.2 GB, sampled only). Full pass over the headline file via a Parquet copy.
+- Dates run to 2020 in the headline file; the larger file's first rows are dated December 2023.
+- Before 2009 the items carry no usable ticker (one placeholder value), so ticker-level news starts in 2009.
+- 2010-2019: 3,500 to 5,600 tickers a year, 495 to 577 past or present S&P 500 members covered, with at least one item on 18% to 50% of each covered member's trading days.
+- 66% of items carry a time of day, in UTC, clustered at 08:00-12:00 UTC (before the US open). The rest are date-only.
+- About 5% are repeats of the same ticker, day and headline. Typical headline is 60 characters.
+- The headline file's first 300 rows have no article text; the larger file's first 300 all do.
+- A handful of rows have impossible dates (1914, 1969).
+Reading: usable for a headline-level test on 2010-2019 for large companies, with a time stamp on two thirds of items. Not usable before 2009. The larger file is needed for 2020-2023 and for anything that reads article text; it has not been described in full.
+Detail: research/out/news_archive.md.
