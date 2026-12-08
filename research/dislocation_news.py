@@ -66,10 +66,11 @@ def news_matrix(idx, cols):
     return pd.DataFrame(N, index=idx, columns=cols), pd.DataFrame(T, index=idx, columns=cols)
 
 
-def analyse(O, C, N, thr=2.5, hold=5):
+def analyse(O, C, N, thr=2.5, hold=5, elig=None):
     ret = C.pct_change()
     ret = ret.where(ret.abs() < 0.6)
-    elig = membership(C.index, C.columns) & (C.shift(1) >= 5)
+    if elig is None:
+        elig = membership(C.index, C.columns) & (C.shift(1) >= 5)
     mkt = ret.where(elig).mean(axis=1)
     abn = ret.sub(mkt, axis=0)
     oc = (C / O - 1).where(lambda d: d.abs() < 0.6)
