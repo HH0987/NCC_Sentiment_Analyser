@@ -26,9 +26,12 @@ def main():
     t0 = time.time()
     info = HfApi().dataset_info(REPO, files_metadata=True)
     files = sorted(((s.rfilename, s.size or 0) for s in info.siblings), key=lambda x: x[0])
-    L = [f"## The FNSPID news archive ({REPO}), described {pd.Timestamp.utcnow().date()}", "", "### Files", "", "| File | Size |", "|---|---|"]
+    L = [f"## The FNSPID news archive ({REPO}), described {pd.Timestamp.now('UTC').date()}", "", "### Files", "", "| File | Size |", "|---|---|"]
     for f, sz in files:
         L.append(f"| {f} | {sz/1e9:.2f} GB |" if sz > 5e7 else f"| {f} | {sz/1e6:.1f} MB |")
+    os.makedirs(OUT, exist_ok=True)
+    open(os.path.join(OUT, "news_archive.md"), "w").write("\n".join(L) + "\n")
+    print("\n".join(L), flush=True)
     sp = set(open(os.path.join(HERE, "spx_members_2010_on.txt")).read().split())
     news = [(f, sz) for f, sz in files if f.lower().startswith("stock_news") and f.lower().endswith(".csv")]
     for f, sz in sorted(news, key=lambda x: x[1]):
@@ -47,14 +50,12 @@ def main():
         if not (dcol and tcol and hcol):
             continue
         use = [c for c in (dcol, tcol, hcol, pcol, ucol) if c]
-        n = bad = dup = timed = has_text = 0
+        n = bad = dup = timed = dup_n = 0
+        has_text = head[xcol].notna().mean() if xcol else 0
         per_year, tick_year, sp_days, pubs, seen, title_len = {}, {}, {}, {}, set(), []
         complete = True
         try:
-            for ch in pd.read_csv(url, chunksize=250_000, usecols=lambda c: c in use + ([xcol] if xcol else []), dtype=str, on_bad_lines="skip"):
-                if xcol:
-                    has_text += ch[xcol].notna().sum()
-                    ch = ch.drop(columns=[xcol])
+            for ch in pd.read_csv(url, chunksize=100_000, usecols=lambda c: c in use, dtype=str, on_bad_lines="skip"):   # article text is not read: too large
                 d = pd.to_datetime(ch[dcol], errors="coerce", utc=True)
                 bad += d.isna().sum()
                 ch = ch[d.notna()].assign(_d=d[d.notna()])
@@ -62,9 +63,11 @@ def main():
                 timed += ((ch._d.dt.hour != 0) | (ch._d.dt.minute != 0)).sum()
                 ch["_y"], ch["_day"] = ch._d.dt.year, ch._d.dt.strftime("%Y%m%d")
                 tk = ch[tcol].astype(str).str.upper()
-                key = (tk + "|" + ch._day + "|" + ch[hcol].astype(str).str[:80]).map(hash)
+                key = pd.util.hash_pandas_object(tk + "|" + ch._day + "|" + ch[hcol].astype(str).str[:80], index=False)
+                key = key[key % 10 == 0]                               # a one-in-ten sample of items is enough to estimate repeats
                 isdup = key.isin(seen) | key.duplicated()
                 dup += isdup.sum()
+                dup_n += len(key)
                 seen.update(key[~isdup].tolist())
                 for y, g in ch.groupby("_y"):
                     per_year[y] = per_year.get(y, 0) + len(g)
@@ -86,8 +89,8 @@ def main():
             L.append("No dated rows read.")
             continue
         L += [f"Rows read: {n:,}{'' if complete else ' (partial: time budget reached, so yearly counts are incomplete)'}; rows with an unreadable date: {bad:,}.",
-              f"Items carrying a time of day: {timed/n*100:.0f}%. Repeats of the same ticker, day and headline: {dup/n*100:.0f}%.",
-              (f"Rows with article text: {has_text/(n+bad)*100:.0f}%." if xcol else "No article-text column."),
+              f"Items carrying a time of day: {timed/n*100:.0f}%. Repeats of the same ticker, day and headline: {dup/max(dup_n,1)*100:.0f}%.",
+              (f"Rows with article text (first 2,000 rows only): {has_text*100:.0f}%." if xcol else "No article-text column."),
               f"Typical headline length: {int(np.median(title_len))} characters.", "",
               "| Year | Items | Tickers | S&P members covered | Share of S&P member trading days with at least one item |", "|---|---|---|---|---|"]
         for y in sorted(per_year):
@@ -96,6 +99,8 @@ def main():
             L.append(f"| {y} | {per_year[y]:,} | {len(tick_year[y]):,} | {len(spt)} | {min(share, 1)*100:.0f}% |")
         if pubs:
             L += ["", "Largest sources: " + ", ".join(f"{k} ({v:,})" for k, v in sorted(pubs.items(), key=lambda z: -z[1])[:8])]
+        open(os.path.join(OUT, "news_archive.md"), "w").write("\n".join(L) + "\n")
+        print("\n".join(L[-40:]), flush=True)
     text = "\n".join(L)
     os.makedirs(OUT, exist_ok=True)
     open(os.path.join(OUT, "news_archive.md"), "w").write(text + "\n")
