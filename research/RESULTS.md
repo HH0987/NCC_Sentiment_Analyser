@@ -825,3 +825,21 @@ Profit (5-day holds as pre-registered, positions at most 20% of capital):
 Reading: the first text results to pass a pre-set statistical mark, and both in smaller companies, as the "fewer people watching" logic predicts; nothing comparable showed in the S&P 500. Neither is tradable as pre-registered: the drift is real but smaller than the cost of capturing it over five days. Both are published effects (drift after dividend increases; news tone). Caveats: survivors only, which flatters buy signals; keyword-typed headlines.
 Possible next test (new, not a rescue): payout raised in smaller companies, 20-day hold, on 2020-2023 headlines from the larger FNSPID file, which is unseen.
 Files: research/out/small_news.md.
+
+## Payout raised in smaller companies, 20-day hold, on unseen 2020-2023 headlines (PREREG36, run 8 Dec 2026)
+
+4,468 payout-raised headlines from 2020 to December 2023 (both news files); 730 became eligible events (companies outside the S&P 500 with prices and enough trading). About 1,490 eligible companies a day.
+
+| Measure | 2010-2019 (where the idea came from) | 2020-2023 (unseen) |
+|---|---|---|
+| News day | +51 bps | +57 bps |
+| Next 5 days | +28 bps (t 3.50) | -7 bps (t -0.23) |
+| Next 20 days | +44 bps (t 2.71) | -31 bps (t -0.67); 90% range -108 to +46 |
+| By year, 20 days | +53 / +45 (two halves) | 2020 +186, 2021 -148, 2022 -53, 2023 -44 |
+
+Profit, 20-day book, each position at most 10%: -9.6% a year at 30 bps each way, -4.7% at 10 bps, -2.3% before costs. Against IWM: -8.6%. All REJECT except before costs (UNDETERMINED).
+
+Verdict: the drift did not carry forward. The estimate turned negative in three of four years; statistically it is only UNDETERMINED because 730 events cannot rule out the old +44 bps (the range's top is +46), but as a trade it is rejected at every cost level. The idea is closed.
+Corrected after the run: the script's first statistical verdict (REJECT) used a range that was too narrow because it mixed two different averages; recomputed from the saved events, and the script fixed.
+Two failed attempts before this run: one where my code sent the wrong start date to the price download (no returns computed), recorded in PREREG36.
+Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.

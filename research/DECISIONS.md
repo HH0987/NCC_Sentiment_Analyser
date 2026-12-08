@@ -79,3 +79,5 @@ UNDETERMINED with no data left is recorded as "not shown to work" and set aside.
 | Payout raised, buy, 5-day hold, 30 bps | -6.36 | 10 | -2.01 | -2.53 to -1.49 | REJECT |
 | Payout raised, buy, 5-day hold, 10 bps | 0.47 | 10 | +0.15 | -0.37 to +0.67 | UNDETERMINED |
 | Follow tone, 5-day hold, 30 bps | -33.98 | 10 | -10.75 | -11.27 to -10.23 | REJECT |
+
+| Payout raised, smaller companies, 20-day book, 2020-23, 30 bps | -2.11 | 4 | -1.00 | -1.79 to -0.22 | REJECT |

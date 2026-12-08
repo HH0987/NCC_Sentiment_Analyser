@@ -196,13 +196,14 @@ def main(news_fn=None, prices_fn=None):
     d = ev.groupby("date").f20.mean()
     t20 = nw_t(d.to_numpy(), lags=19) if len(d) > 30 else np.nan
     d5 = ev.groupby("date").f5.mean()
-    ok1 = bool(ev.f20.mean() > 0 and t20 >= 1.5)
-    se = ev.f20.mean() / t20 if t20 and np.isfinite(t20) and t20 != 0 else np.nan
-    lo90, hi90 = ev.f20.mean() - 1.645 * abs(se), ev.f20.mean() + 1.645 * abs(se)
+    m20 = d.mean()                                   # the t-statistic is on the by-day average, so the range must use the same average
+    ok1 = bool(m20 > 0 and t20 >= 1.5)
+    se = m20 / t20 if t20 and np.isfinite(t20) and t20 != 0 else np.nan
+    lo90, hi90 = m20 - 1.645 * abs(se), m20 + 1.645 * abs(se)
     stat = "PASS" if ok1 else ("UNDETERMINED (range still includes +44 bps)" if hi90 >= 0.0044 else "REJECT (range excludes +44 bps)")
     yr = ev.groupby(ev.date.dt.year).f20.agg(["mean", "count"])
     L.extend(["### 1. Statistical test", "", f"{len(ev):,} events. On the news day: {np.nanmean(ev.a0)*1e4:+.0f} bps beyond the average. "
-              f"Next 5 days: {ev.f5.mean()*1e4:+.0f} bps (t {nw_t(d5.to_numpy(), lags=4):.2f}). Next 20 days: {ev.f20.mean()*1e4:+.0f} bps (t {t20:.2f}). "
+              f"Next 5 days: {d5.mean()*1e4:+.0f} bps (t {nw_t(d5.to_numpy(), lags=4):.2f}). Next 20 days: {m20*1e4:+.0f} bps (t {t20:.2f}). "
               f"90% range {lo90*1e4:+.0f} to {hi90*1e4:+.0f} bps. {stat} (mark: t 1.5). For comparison, 2010-2019: +44 bps, t 2.71.",
               "By year (bps, events): " + "  ".join(f"{y}: {r['mean']*1e4:+.0f} ({int(r['count'])})" for y, r in yr.iterrows()), "",
               "### 2. Profit test", "", "| Book | Cost each way | Return a year | t | Sharpe (90% range) | Worst fall | Verdict |", "|---|---|---|---|---|---|---|"])
