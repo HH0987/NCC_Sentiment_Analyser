@@ -44,28 +44,45 @@ def news_tickers(min_n=50):
 
 
 def prices(tickers):
+    """Yahoo rate-limits large requests, so: batches of 40 with pauses, then two slower passes over the tickers that came back empty."""
     import yfinance as yf
-    O, C, V = [], [], []
-    for i in range(0, len(tickers), 100):
-        ch = tickers[i:i + 100]
-        y = [t.replace(".", "-") for t in ch]
-        for attempt in range(3):
-            try:
-                raw = yf.download(y, start="2009-01-01", end="2020-02-01", auto_adjust=True, progress=False, threads=True)
-                break
-            except Exception:  # noqa: BLE001
-                time.sleep(20)
-        else:
-            continue
-        ren = dict(zip(y, ch))
-        O.append(raw["Open"].rename(columns=ren)); C.append(raw["Close"].rename(columns=ren)); V.append(raw["Volume"].rename(columns=ren))
-        time.sleep(1)
+    got = {"Open": [], "Close": [], "Volume": []}
+    have = set()
+
+    def fetch(batch):
+        y = [t.replace(".", "-") for t in batch]
+        try:
+            raw = yf.download(y, start="2009-01-01", end="2020-02-01", auto_adjust=True, progress=False, threads=False)
+        except Exception:  # noqa: BLE001
+            return 0
+        if raw is None or raw.empty:
+            return 0
+        ren = dict(zip(y, batch))
+        cl = raw["Close"].rename(columns=ren)
+        ok = [c for c in cl.columns if cl[c].notna().sum() > 250 and c not in have]
+        for k in got:
+            got[k].append(raw[k].rename(columns=ren)[ok])
+        have.update(ok)
+        return len(ok)
+
+    passes = []
+    todo = list(tickers)
+    for size, pause, wait in ((40, 4, 0), (20, 10, 180), (10, 15, 300)):
+        time.sleep(wait)
+        n0 = len(have)
+        for i in range(0, len(todo), size):
+            fetch(todo[i:i + size])
+            time.sleep(pause)
+        passes.append(len(have) - n0)
+        todo = [t for t in todo if t not in have]
+        if not todo:
+            break
+    prices.passes = passes
     cat = lambda b: pd.concat(b, axis=1).loc[:, lambda x: ~x.columns.duplicated()]
-    O, C, V = cat(O), cat(C), cat(V)
+    O, C, V = cat(got["Open"]), cat(got["Close"]), cat(got["Volume"])
     for x in (O, C, V):
         x.index = pd.to_datetime(x.index).tz_localize(None)
-    keep = C.columns[C.notna().sum() > 250]
-    return O[keep].astype("float32"), C[keep].astype("float64"), V[keep].astype("float32")
+    return O.astype("float32"), C.astype("float64"), V.astype("float32")
 
 
 def pick(df, e):
@@ -90,8 +107,11 @@ def main(prices_fn=None, news_fn=None, tickers=None):
     t0 = time.time()
     tickers = tickers or news_tickers()
     O, C, V = (prices_fn or prices)(tickers)
+    sp_list = set(open(os.path.join(HERE, "spx_members_2010_on.txt")).read().split())
     L.extend([f"## Headline tests on companies outside the S&P 500, {LO[:4]}-{HI[:4]}", "",
-              f"Tickers with at least 50 headlines: {len(tickers):,}; with Yahoo prices: {C.shape[1]:,} ({C.shape[1]/max(len(tickers),1)*100:.0f}%)."])
+              f"Tickers with at least 50 headlines: {len(tickers):,}; with Yahoo prices: {C.shape[1]:,} ({C.shape[1]/max(len(tickers),1)*100:.0f}%). "
+              f"Found per pass: {getattr(prices, 'passes', [])}. Of these tickers, past or present S&P members found: "
+              f"{len(set(C.columns) & sp_list)} of {len(set(tickers) & sp_list)} (a check on how much is missing for reasons other than delisting)."])
     save()
     member = membership(C.index, C.columns)
     dvol = (C * V).rolling(60, min_periods=40).median().shift(1)

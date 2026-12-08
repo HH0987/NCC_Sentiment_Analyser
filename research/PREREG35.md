@@ -18,3 +18,6 @@ Portfolios for anything that passes, and for the four PREREG33/34 portfolios for
 News flags shuffled in time within each company, for test A.
 
 21 tries.
+
+## Amendment 1 (8 Dec 2026): first run incomplete, rerun with the same rules
+The first run obtained prices for only 670 of 5,356 tickers (13%). The log shows 43 rate-limit refusals from Yahoo, so most were lost to the data source refusing requests, not to delisting, and the 670 are not a fair sample. Its results are kept in the history but not used. The price download now goes in small batches with pauses and two slower retry passes. Nothing else changes. The rerun is the test.
