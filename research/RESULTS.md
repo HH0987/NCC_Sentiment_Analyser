@@ -710,3 +710,26 @@ By fifth of interest rate, return against the average company: lowest -5.3%, the
 Verdict: FAIL (needed t 2.0). Same sign as in the S&P 500 test and about half the size, but far noisier (cohorts range from -9% to +18%), and this set is biased towards a pass because failed high-rate companies are missing.
 Conclusion on PREREG29-30: the S&P 500 result (+6% to +8%, 10-12 of 12 cohorts) did not repeat in different companies. It is recorded as an unconfirmed pattern in large companies, most likely chance given it was found after the fact. Not an edge.
 Files: research/small_lowrate.py; output on the laptop at research/out/small_lowrate.md.
+
+## 150 decision-tree strategies of rising complexity (PREREG31, run 8 Dec 2026)
+
+Five ideas x six ETFs x five levels, 2003 to Dec 2026. Search to 2016, hold-out 2017 on. Returns beyond the instrument's ordinary return, after costs.
+
+| Measure | Value |
+|---|---|
+| Verdicts on all data | 1 continue, 26 undetermined, 123 reject |
+| Continue expected by luck | 1.1 |
+| Surviving the luck check | 0 |
+| Search t predicts hold-out t? | rank correlation +0.06 |
+| Best 15 in the search, then in the hold-out | t +1.63, then -0.42; 5 of 15 positive |
+
+| Level | Adds | Trades per strategy | Average t, search | Hold-out |
+|---|---|---|---|---|
+| 1 | event only | 207 | -0.10 | -0.29 |
+| 2 | trend | 127 | -0.40 | -0.27 |
+| 3 | volatility state | 81 | -0.24 | -0.26 |
+| 4 | second market | 41 | -0.06 | -0.36 |
+| 5 | target, stop and switch | 47 | +0.13 | +0.01 |
+
+Reading: adding conditions does not add return; it removes trades. Each condition roughly halves the sample, so by level 4 a strategy has about 40 trades in 24 years and its branch probabilities are noise (for example one tree's P(stopped) was 71% in the search and 0% in the hold-out). The one CONTINUE (buy long bonds after a sharp fall, managed exit: 37 trades, 68% won, t 1.90 then 2.02) is the number chance predicts among 150. Breakouts lost in both periods. Nothing here is an edge.
+Files: research/out/trees.md, research/out/trees_all.csv.
