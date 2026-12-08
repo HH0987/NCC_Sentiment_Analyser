@@ -791,3 +791,15 @@ Reading: the news flag is informative about the move itself (sharp moves are 2.4
 One split (news counted only if timed) had too few cases to compute and is ignored.
 So the simplest form of the original design, whether there is news, does not work in large companies. What the text says is untested.
 Files: research/out/dislocation_news.md.
+
+## What the headlines say (PREREG34, run 8 Dec 2026)
+
+583 past or present S&P 500 members, 2010-2019, 684,073 headlines. Keyword rules matched: earnings 20.8%, analyst rating 8.7%, guidance 3.0%, deal 2.4%, payout raised 0.7%, legal 0.6%, the other treasury types 0.2% or less each.
+
+- A. Under-reaction by type (does the share keep moving the way it moved on the news day?): no type shows it. Largest t over five days: debt raised +18 bps (t 1.64, 701 events); earnings +2 bps (t 0.61, 22,654 events). None survives the luck check.
+- B. Treasury hypotheses, direction set by content: none passes. Payout raised: +16 bps over five days (t 2.60) but opposite signs in the two halves at 20 days, and -3.5% a year as a portfolio after costs. Rating raised went the wrong way (-49 bps over 20 days, t -2.13). Payout cuts (98 events) and finance chiefs leaving (166) are too rare in headlines to say anything.
+- C. Tone (VADER, the original design): shares moved 9 bps with the tone on the day and 0 bps (t -0.01) over the next five. As a portfolio: -12.6% a year after costs.
+- All seven portfolios: REJECT.
+
+Reading: for large companies, headline text (its presence, its type, its tone) is in the price by the close. There is no drift afterwards to trade at a daily horizon. The treasury events of interest barely appear in headlines at all; they live in filings.
+Files: research/out/headline_test.md.
