@@ -1,0 +1,971 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+$ACE: possibly delisted; no timezone found
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ABY"}}}
+$AAC: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ACY: possibly delisted; no timezone found
+$ABY: possibly delisted; no timezone found
+$AAU: possibly delisted; no timezone found
+$ABX: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ACTS: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ADRA: possibly delisted; no timezone found
+$ACT: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ABIO: possibly delisted; no timezone found
+$ACHN: possibly delisted; no timezone found
+$ACTA: possibly delisted; no timezone found
+$ACPW: possibly delisted; no timezone found
+$AAN: possibly delisted; no timezone found
+$ADAT: possibly delisted; no timezone found
+$AAVL: possibly delisted; no timezone found
+$ABC: possibly delisted; no timezone found
+$AEGN: possibly delisted; no timezone found
+$ABAC: possibly delisted; no timezone found
+$ABCO: possibly delisted; no timezone found
+$ABB: possibly delisted; no timezone found
+$ACFC: possibly delisted; no timezone found
+$ACAT: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ACMP: possibly delisted; no timezone found
+$ABTL: possibly delisted; no timezone found
+$ACOR: possibly delisted; no timezone found
+$ACST: possibly delisted; no timezone found
+$ADMS: possibly delisted; no timezone found
+$ADS: possibly delisted; no timezone found
+$ADES: possibly delisted; no timezone found
+$ACXM: possibly delisted; no timezone found
+$ABDC: possibly delisted; no timezone found
+$ABCD: possibly delisted; no timezone found
+$ADRU: possibly delisted; no timezone found
+$ADXS: possibly delisted; no timezone found
+$ACC: possibly delisted; no timezone found
+$ADGE: possibly delisted; no timezone found
+$ADVS: possibly delisted; no timezone found
+$ADRD: possibly delisted; no timezone found
+$AAMC: possibly delisted; no timezone found
+$ACAS: possibly delisted; no timezone found
+$ABAX: possibly delisted; no timezone found
+$ADMP: possibly delisted; no timezone found
+$ACH: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ADEP: possibly delisted; no timezone found
+$AAWW: possibly delisted; no timezone found
+$ADNC: possibly delisted; no timezone found
+$ADK: possibly delisted; no timezone found
+$AE: possibly delisted; no timezone found
+$ABGB: possibly delisted; no timezone found
+$ADHD: possibly delisted; no timezone found
+$AAV: possibly delisted; no timezone found
+$ACG: possibly delisted; no timezone found
+$ADRE: possibly delisted; no timezone found
+$ACRX: possibly delisted; no timezone found
+$ADZ: possibly delisted; no timezone found
+$ABMD: possibly delisted; no timezone found
+
+57 Failed downloads:
+['ACE', 'ACY', 'ABY', 'AAU', 'ADRA', 'ABIO', 'ACHN', 'ACTA', 'ACPW', 'AAN', 'ADAT', 'AAVL', 'ABC', 'AEGN', 'ABAC', 'ABCO', 'ABB', 'ACFC', 'ACMP', 'ABTL', 'ACOR', 'ACST', 'ADMS', 'ADS', 'ADES', 'ACXM', 'ABDC', 'ABCD', 'ADRU', 'ADXS', 'ACC', 'ADGE', 'ADVS', 'ADRD', 'AAMC', 'ACAS', 'ABAX', 'ADMP', 'ADEP', 'AAWW', 'ADNC', 'ADK', 'AE', 'ABGB', 'ADHD', 'AAV', 'ACG', 'ADRE', 'ACRX', 'ADZ', 'ABMD']: possibly delisted; no timezone found
+['AAC', 'ABX', 'ACTS', 'ACT', 'ACAT', 'ACH']: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AEY: possibly delisted; no timezone found
+$AIRM: possibly delisted; no timezone found
+$AETI: possibly delisted; no timezone found
+$AHP: possibly delisted; no timezone found
+$AEGR: possibly delisted; no timezone found
+$AL: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AGOL: possibly delisted; no timezone found
+$ALEX: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AERI: possibly delisted; no timezone found
+$AKER: possibly delisted; no timezone found
+$AIXG: possibly delisted; no timezone found
+$ALDR: possibly delisted; no timezone found
+$AFH: possibly delisted; no timezone found
+$AEZS: possibly delisted; no timezone found
+$AFT: possibly delisted; no timezone found
+$ALIM: possibly delisted; no timezone found
+$AIF: possibly delisted; no timezone found
+$AIB: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AHT: possibly delisted; no price data found  (1d 2009-01-01 -> 2020-02-01)
+$AGU: possibly delisted; no timezone found
+$AGN: possibly delisted; no timezone found
+$AGII: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AIMC: possibly delisted; no timezone found
+$AFFX: possibly delisted; no timezone found
+$AEPI: possibly delisted; no timezone found
+$AHC: possibly delisted; no timezone found
+$AF: possibly delisted; no timezone found
+$AKAO: possibly delisted; no timezone found
+$AHGP: possibly delisted; no timezone found
+$AHL: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ALD: possibly delisted; no timezone found
+$AFMD: possibly delisted; no timezone found
+$AGTC: possibly delisted; no timezone found
+$AINC: possibly delisted; no timezone found
+$ALFA: possibly delisted; no timezone found
+$AKRX: possibly delisted; no timezone found
+$AET: possibly delisted; no timezone found
+$AKS: possibly delisted; no timezone found
+$AKP: possibly delisted; no timezone found
+$AFOP: possibly delisted; no timezone found
+$AGF: possibly delisted; no timezone found
+$AGC: possibly delisted; no timezone found
+$AINV: possibly delisted; no timezone found
+$ALE: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AES: possibly delisted; no price data found  (1d 2009-01-01 -> 2020-02-01)
+$AFAM: possibly delisted; no timezone found
+$AHPI: possibly delisted; no timezone found
+$ALJ: possibly delisted; no timezone found
+$ALDW: possibly delisted; no timezone found
+$AGA: possibly delisted; no timezone found
+$AGRX: possibly delisted; no timezone found
+$AHH: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AFSI: possibly delisted; no timezone found
+$AEL: possibly delisted; no timezone found
+$AKG: possibly delisted; no timezone found
+$AI: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+
+56 Failed downloads:
+['AEY', 'AIRM', 'AETI', 'AHP', 'AEGR', 'AGOL', 'AERI', 'AKER', 'AIXG', 'ALDR', 'AFH', 'AEZS', 'AFT', 'ALIM', 'AIF', 'AGU', 'AGN', 'AIMC', 'AFFX', 'AEPI', 'AHC', 'AF', 'AKAO', 'AHGP', 'ALD', 'AFMD', 'AGTC', 'AINC', 'ALFA', 'AKRX', 'AET', 'AKS', 'AKP', 'AFOP', 'AGF', 'AGC', 'AINV', 'AFAM', 'AHPI', 'ALJ', 'ALDW', 'AGA', 'AGRX', 'AFSI', 'AEL', 'AKG']: possibly delisted; no timezone found
+['AL', 'ALEX', 'AIB', 'AGII', 'AHL', 'ALE', 'AHH', 'AI']: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+['AHT', 'AES']: possibly delisted; no price data found  (1d 2009-01-01 -> 2020-02-01)
+$ANH: possibly delisted; no timezone found
+$APOL: possibly delisted; no timezone found
+$AMRB: possibly delisted; no timezone found
+$ALOG: possibly delisted; no timezone found
+$ANV: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ALXA: possibly delisted; no timezone found
+$AMNB: possibly delisted; no timezone found
+$APC: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AMDA: possibly delisted; no timezone found
+$ARDM: possibly delisted; no timezone found
+$AMSWA: possibly delisted; no timezone found
+$ANAT: possibly delisted; no timezone found
+$API: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AOL: possibly delisted; no timezone found
+$ARC: possibly delisted; no timezone found
+$ALQA: possibly delisted; no timezone found
+$AMBC: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AMRE: possibly delisted; no timezone found
+$APRI: possibly delisted; no timezone found
+$AMID: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ANAC: possibly delisted; no timezone found
+$ALXN: possibly delisted; no timezone found
+$AMJ: possibly delisted; no timezone found
+$APPY: possibly delisted; no timezone found
+$AND: possibly delisted; no timezone found
+$AQXP: possibly delisted; no timezone found
+$AMTG: possibly delisted; no timezone found
+$AMFW: possibly delisted; no timezone found
+$ANCX: possibly delisted; no timezone found
+$ALU: possibly delisted; no timezone found
+$ALOT: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ALR: possibly delisted; no timezone found
+$AMOT: possibly delisted; no timezone found
+$AMED: possibly delisted; no timezone found
+$AMIC: possibly delisted; no timezone found
+$AMRI: possibly delisted; no timezone found
+$AMCC: possibly delisted; no timezone found
+$AMAG: possibly delisted; no timezone found
+$ARCW: possibly delisted; no timezone found
+$ANY: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AMSG: possibly delisted; no timezone found
+$AMRK: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AOI: possibly delisted; no timezone found
+$AMWD: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ANCI: possibly delisted; no timezone found
+$ANAD: possibly delisted; no timezone found
+$APL: possibly delisted; no timezone found
+$APTO: possibly delisted; no timezone found
+$ARCX: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ALTR: possibly delisted; no timezone found
+$ALSK: possibly delisted; no timezone found
+$AMZG: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ANW: possibly delisted; no timezone found
+$ARCI: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ANTM: possibly delisted; no timezone found
+$APP: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+
+56 Failed downloads:
+['ANH', 'APOL', 'AMRB', 'ALOG', 'ALXA', 'AMNB', 'AMDA', 'ARDM', 'AMSWA', 'ANAT', 'AOL', 'ARC', 'ALQA', 'AMRE', 'APRI', 'ANAC', 'ALXN', 'AMJ', 'APPY', 'AND', 'AQXP', 'AMTG', 'AMFW', 'ANCX', 'ALU', 'ALR', 'AMOT', 'AMED', 'AMIC', 'AMRI', 'AMCC', 'AMAG', 'ARCW', 'AMSG', 'AOI', 'ANCI', 'ANAD', 'APL', 'APTO', 'ALTR', 'ALSK', 'ANW', 'ANTM']: possibly delisted; no timezone found
+['ANV', 'APC', 'API', 'AMBC', 'AMID', 'ALOT', 'ANY', 'AMRK', 'AMWD', 'ARCX', 'AMZG', 'ARCI', 'APP']: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ARTX: possibly delisted; no timezone found
+$ASNA: possibly delisted; no timezone found
+$ARMH: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ARRY: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AT: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ATTO: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ATL: possibly delisted; no timezone found
+$AST: possibly delisted; no timezone found
+$ATHN: possibly delisted; no timezone found
+$ATTU: possibly delisted; no timezone found
+$ASGN: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AV: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ATU: possibly delisted; no timezone found
+$ATLS: possibly delisted; no timezone found
+$AVB: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AUXL: possibly delisted; no timezone found
+$AUY: possibly delisted; no timezone found
+$ATSG: possibly delisted; no timezone found
+$ARO: possibly delisted; no timezone found
+$AVG: possibly delisted; no timezone found
+$ARRS: possibly delisted; no timezone found
+$ATAX: possibly delisted; no timezone found
+$ATNY: possibly delisted; no timezone found
+$ATE: possibly delisted; no timezone found
+$ARGS: possibly delisted; no timezone found
+$ARII: possibly delisted; no timezone found
+$ATML: possibly delisted; no timezone found
+$ATVI: possibly delisted; no timezone found
+$AREX: possibly delisted; no timezone found
+$ATHX: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AVH: possibly delisted; no timezone found
+$ATRS: possibly delisted; no timezone found
+$ASFI: possibly delisted; no timezone found
+$ATK: possibly delisted; no timezone found
+$ATV: possibly delisted; no timezone found
+$ARI: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AVEO: possibly delisted; no timezone found
+$AVHI: possibly delisted; no timezone found
+$ASMI: possibly delisted; no timezone found
+$AUQ: possibly delisted; no timezone found
+$ASCMA: possibly delisted; no timezone found
+$ARIA: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$ARQL: possibly delisted; no timezone found
+$ATRI: possibly delisted; no timezone found
+$ATW: possibly delisted; no timezone found
+$ARNA: possibly delisted; no timezone found
+
+46 Failed downloads:
+['ARTX', 'ASNA', 'ATL', 'AST', 'ATHN', 'ATTU', 'ATU', 'ATLS', 'AUXL', 'AUY', 'ATSG', 'ARO', 'AVG', 'ARRS', 'ATAX', 'ATNY', 'ATE', 'ARGS', 'ARII', 'ATML', 'ATVI', 'AREX', 'AVH', 'ATRS', 'ASFI', 'ATK', 'ATV', 'AVEO', 'AVHI', 'ASMI', 'AUQ', 'ASCMA', 'ARQL', 'ATRI', 'ATW', 'ARNA']: possibly delisted; no timezone found
+['ARMH', 'ARRY', 'AT', 'ATTO', 'ASGN', 'AV', 'AVB', 'ATHX', 'ARI', 'ARIA']: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$AXDX: possibly delisted; no timezone found
+$AZPN: possibly delisted; no timezone found
+$BBNK: possibly delisted; no timezone found
+$AVNR: possibly delisted; no timezone found
+$BBCN: possibly delisted; no timezone found
+$BABY: possibly delisted; no timezone found
+$AVX: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BASI: possibly delisted; no timezone found
+$BALT: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BBOX: possibly delisted; no timezone found
+$AWH: possibly delisted; no timezone found
+$AXL: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BCR: possibly delisted; no timezone found
+$BAS: possibly delisted; no timezone found
+$AYT: possibly delisted; no timezone found
+$AYR: possibly delisted; no timezone found
+$BAGR: possibly delisted; no timezone found
+$AVP: possibly delisted; no timezone found
+$BAMM: possibly delisted; no timezone found
+$AXN: possibly delisted; no timezone found
+$BAM: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BBL: possibly delisted; no timezone found
+$BCOM: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BCOR: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BCA: possibly delisted; no timezone found
+$BBG: possibly delisted; no timezone found
+$AVL: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BAL: possibly delisted; no timezone found
+$AXAS: possibly delisted; no timezone found
+$BDGE: possibly delisted; no timezone found
+$BDBD: possibly delisted; no timezone found
+$BBX: possibly delisted; no timezone found
+$AVOL: possibly delisted; no timezone found
+$BBF: possibly delisted; no timezone found
+$BDE: possibly delisted; no timezone found
+$AVID: possibly delisted; no timezone found
+$BDG: possibly delisted; no timezone found
+$AXLL: possibly delisted; no timezone found
+$AXU: possibly delisted; no timezone found
+$BBBY: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BBRY: possibly delisted; no timezone found
+$AWAY: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BBRC: possibly delisted; no timezone found
+$AXE: possibly delisted; no timezone found
+$BDD: possibly delisted; no timezone found
+$BCOV: possibly delisted; no timezone found
+$BAA: possibly delisted; no timezone found
+$AVIV: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+
+48 Failed downloads:
+['AXDX', 'AZPN', 'BBNK', 'AVNR', 'BBCN', 'BABY', 'BASI', 'BBOX', 'AWH', 'BCR', 'BAS', 'AYT', 'AYR', 'BAGR', 'AVP', 'BAMM', 'AXN', 'BBL', 'BCA', 'BBG', 'BAL', 'AXAS', 'BDGE', 'BDBD', 'BBX', 'AVOL', 'BBF', 'BDE', 'AVID', 'BDG', 'AXLL', 'AXU', 'BBRY', 'BBRC', 'AXE', 'BDD', 'BCOV', 'BAA']: possibly delisted; no timezone found
+['AVX', 'BALT', 'AXL', 'BAM', 'BCOM', 'BCOR', 'AVL', 'BBBY', 'AWAY', 'AVIV']: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BLT: possibly delisted; no timezone found
+$BLH: possibly delisted; no timezone found
+$BKCC: possibly delisted; no timezone found
+$BIOD: possibly delisted; no timezone found
+$BNCL: possibly delisted; no timezone found
+$BKK: possibly delisted; no timezone found
+$BNCN: possibly delisted; no timezone found
+$BITA: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BIN: possibly delisted; no timezone found
+$BIG: possibly delisted; no timezone found
+$BIK: possibly delisted; no timezone found
+$BJZ: possibly delisted; no timezone found
+$BFIN: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BGI: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BGFV: possibly delisted; no timezone found
+$BKJ: possibly delisted; no timezone found
+$BIOA: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BKEP: possibly delisted; no timezone found
+$BLNG: possibly delisted; no timezone found
+$BIOS: possibly delisted; no timezone found
+$BHBK: possibly delisted; no timezone found
+$BFR: possibly delisted; no timezone found
+$BID: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BFK: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BFZ: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BKS: possibly delisted; no timezone found
+$BDR: possibly delisted; no timezone found
+$BERY: possibly delisted; no timezone found
+$BKH: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BLUE: possibly delisted; no timezone found
+$BLL: possibly delisted; no timezone found
+$BLCM: possibly delisted; no timezone found
+$BIOC: possibly delisted; no timezone found
+$BIOL: possibly delisted; no timezone found
+$BGCP: possibly delisted; no timezone found
+$BKMU: possibly delisted; no timezone found
+$BHI: possibly delisted; no timezone found
+$BGG: possibly delisted; no timezone found
+$BEBE: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BIRT: possibly delisted; no timezone found
+$BECN: possibly delisted; no timezone found
+$BDSI: possibly delisted; no timezone found
+$BEL: possibly delisted; no timezone found
+$BFO: possibly delisted; no timezone found
+$BLOX: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BMTC: possibly delisted; no timezone found
+$BEE: possibly delisted; no timezone found
+$BMR: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BMS: possibly delisted; no timezone found
+$BHLB: possibly delisted; no timezone found
+$BIF: possibly delisted; no timezone found
+$BK: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BEAT: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BJK: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+
+54 Failed downloads:
+['BLT', 'BLH', 'BKCC', 'BIOD', 'BNCL', 'BKK', 'BNCN', 'BIN', 'BIG', 'BIK', 'BJZ', 'BGFV', 'BKJ', 'BKEP', 'BLNG', 'BIOS', 'BHBK', 'BFR', 'BKS', 'BDR', 'BERY', 'BLUE', 'BLL', 'BLCM', 'BIOC', 'BIOL', 'BGCP', 'BKMU', 'BHI', 'BGG', 'BIRT', 'BECN', 'BDSI', 'BEL', 'BFO', 'BMTC', 'BEE', 'BMS', 'BHLB', 'BIF']: possibly delisted; no timezone found
+['BITA', 'BFIN', 'BGI', 'BIOA', 'BID', 'BFK', 'BFZ', 'BKH', 'BEBE', 'BLOX', 'BMR', 'BK', 'BEAT', 'BJK']: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BNFT: possibly delisted; no timezone found
+$BOFI: possibly delisted; no timezone found
+$BTA: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BSCJ: possibly delisted; no timezone found
+$BONA: possibly delisted; no timezone found
+$BTUI: possibly delisted; no timezone found
+$BOTA: possibly delisted; no timezone found
+$BSI: possibly delisted; no timezone found
+$BSFT: possibly delisted; no timezone found
+$BSJG: possibly delisted; no timezone found
+$BRG: possibly delisted; no timezone found
+$BWINB: possibly delisted; no timezone found
+$BOBE: possibly delisted; no timezone found
+$BPT: possibly delisted; no timezone found
+$BVSN: possibly delisted; no timezone found
+$BSDM: possibly delisted; no timezone found
+$BSJK: possibly delisted; no timezone found
+$BPL: possibly delisted; no timezone found
+$BORN: possibly delisted; no timezone found
+$BRKL: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BOM: possibly delisted; no timezone found
+$BRCD: possibly delisted; no timezone found
+$BSE: possibly delisted; no timezone found
+$BONT: possibly delisted; no timezone found
+$BRLI: possibly delisted; no timezone found
+$BSTC: possibly delisted; no timezone found
+$BSMX: possibly delisted; no timezone found
+$BUNL: possibly delisted; no timezone found
+$BPI: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BT: possibly delisted; no timezone found
+$BRSS: possibly delisted; no timezone found
+$BRKS: possibly delisted; no timezone found
+$BWC: possibly delisted; no timezone found
+$BSQR: possibly delisted; no timezone found
+$BOCH: possibly delisted; no timezone found
+$BRP: possibly delisted; no timezone found
+$BOI: possibly delisted; no timezone found
+$BTN: possibly delisted; no timezone found
+$BSJH: possibly delisted; no timezone found
+$BVX: possibly delisted; no timezone found
+$BUNT: possibly delisted; no timezone found
+$BPFH: possibly delisted; no timezone found
+$BREW: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BTX: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BRAQ: possibly delisted; no timezone found
+$BOXC: possibly delisted; no timezone found
+$BRAZ: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BONE: possibly delisted; no timezone found
+$BPK: possibly delisted; no timezone found
+$BRXX: possibly delisted; no timezone found
+$BRFS: possibly delisted; no timezone found
+$BSJM: possibly delisted; no timezone found
+$BRCM: possibly delisted; no timezone found
+$BRDR: possibly delisted; no timezone found
+
+54 Failed downloads:
+['BNFT', 'BOFI', 'BSCJ', 'BONA', 'BTUI', 'BOTA', 'BSI', 'BSFT', 'BSJG', 'BRG', 'BWINB', 'BOBE', 'BPT', 'BVSN', 'BSDM', 'BSJK', 'BPL', 'BORN', 'BOM', 'BRCD', 'BSE', 'BONT', 'BRLI', 'BSTC', 'BSMX', 'BUNL', 'BT', 'BRSS', 'BRKS', 'BWC', 'BSQR', 'BOCH', 'BRP', 'BOI', 'BTN', 'BSJH', 'BVX', 'BUNT', 'BPFH', 'BRAQ', 'BOXC', 'BONE', 'BPK', 'BRXX', 'BRFS', 'BSJM', 'BRCM', 'BRDR']: possibly delisted; no timezone found
+['BTA', 'BRKL', 'BPI', 'BREW', 'BTX', 'BRAZ']: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CBMX: possibly delisted; no timezone found
+$CART: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CAPN: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CACQ: possibly delisted; no timezone found
+$BZH: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BZM: possibly delisted; no timezone found
+$BWP: possibly delisted; no timezone found
+$CASM: possibly delisted; no timezone found
+$BWS: possibly delisted; no timezone found
+$CBZ: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CCRN: possibly delisted; no timezone found
+$CBRX: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CBAY: possibly delisted; no timezone found
+$CBM: possibly delisted; no timezone found
+$CBMG: possibly delisted; no timezone found
+$BXS: possibly delisted; no timezone found
+$CAS: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CBPX: possibly delisted; no timezone found
+$CBAK: possibly delisted; no timezone found
+$CCMP: possibly delisted; no timezone found
+$CAFE: possibly delisted; no timezone found
+$CCCL: possibly delisted; no timezone found
+$BWLD: possibly delisted; no timezone found
+$CALL: possibly delisted; no timezone found
+$CAMP: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CCG: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CCIH: possibly delisted; no timezone found
+$CCLP: possibly delisted; no timezone found
+$CASI: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CADC: possibly delisted; no timezone found
+$CCO: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CALD: possibly delisted; no timezone found
+$CBST: possibly delisted; no timezone found
+$CBPO: possibly delisted; no timezone found
+$CCCR: possibly delisted; no timezone found
+$CA: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CALI: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$BXE: possibly delisted; no timezone found
+$CBG: possibly delisted; no timezone found
+$CBLI: possibly delisted; no timezone found
+$CAK: possibly delisted; no timezone found
+$BZC: possibly delisted; no timezone found
+$CAM: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CBNJ: possibly delisted; no timezone found
+$CAJ: possibly delisted; no timezone found
+$CAB: possibly delisted; no timezone found
+$CBF: possibly delisted; no timezone found
+$CATM: possibly delisted; no timezone found
+$CCF: possibly delisted; no timezone found
+$CAW: possibly delisted; no timezone found
+$CCC: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CBND: possibly delisted; no timezone found
+$CAP: possibly delisted; no timezone found
+$CCE: possibly delisted; no timezone found
+$CBA: possibly delisted; no timezone found
+$CBB: possibly delisted; no timezone found
+$CBR: possibly delisted; no timezone found
+$CBK: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+
+58 Failed downloads:
+['CBMX', 'CACQ', 'BZM', 'BWP', 'CASM', 'BWS', 'CCRN', 'CBAY', 'CBM', 'CBMG', 'BXS', 'CBPX', 'CBAK', 'CCMP', 'CAFE', 'CCCL', 'BWLD', 'CALL', 'CCIH', 'CCLP', 'CADC', 'CALD', 'CBST', 'CBPO', 'CCCR', 'BXE', 'CBG', 'CBLI', 'CAK', 'BZC', 'CBNJ', 'CAJ', 'CAB', 'CBF', 'CATM', 'CCF', 'CAW', 'CBND', 'CAP', 'CCE', 'CBA', 'CBB', 'CBR']: possibly delisted; no timezone found
+['CART', 'CAPN', 'BZH', 'CBZ', 'CBRX', 'CAS', 'CAMP', 'CCG', 'CASI', 'CCO', 'CA', 'CALI', 'CAM', 'CCC', 'CBK']: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CERU: possibly delisted; no timezone found
+$CHFC: possibly delisted; no timezone found
+$CEO: possibly delisted; no timezone found
+$CEMI: possibly delisted; no timezone found
+$CHSP: possibly delisted; no timezone found
+$CETV: possibly delisted; no timezone found
+$CFNL: possibly delisted; no timezone found
+$CHFN: possibly delisted; no timezone found
+$CERE: possibly delisted; no timezone found
+$CHU: possibly delisted; no timezone found
+$CELP: possibly delisted; no timezone found
+$CEMP: possibly delisted; no timezone found
+$CGIX: possibly delisted; no timezone found
+$CEA: possibly delisted; no timezone found
+$CEFL: possibly delisted; no timezone found
+$CGG: possibly delisted; no timezone found
+$CHKE: possibly delisted; no timezone found
+$CIDM: possibly delisted; no timezone found
+$CGA: possibly delisted; no timezone found
+$CHIE: possibly delisted; no timezone found
+$CEM: possibly delisted; no timezone found
+$CDI: possibly delisted; no timezone found
+$CHLN: possibly delisted; no timezone found
+$CHIM: possibly delisted; no timezone found
+$CHOP: possibly delisted; no timezone found
+$CCSC: possibly delisted; no timezone found
+$CHA: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CH: possibly delisted; no price data found  (1d 2009-01-01 -> 2020-02-01)
+$CDR: possibly delisted; no timezone found
+$CHMT: possibly delisted; no timezone found
+$CHK: possibly delisted; no timezone found
+$CHIX: possibly delisted; no timezone found
+$CHL: possibly delisted; no timezone found
+$CHS: possibly delisted; no timezone found
+$CIE: possibly delisted; no timezone found
+$CGI: possibly delisted; no timezone found
+$CFX: possibly delisted; no timezone found
+$CHNA: possibly delisted; no timezone found
+$CFN: possibly delisted; no timezone found
+$CECE: possibly delisted; no timezone found
+$CHXF: possibly delisted; no timezone found
+$CEL: possibly delisted; no timezone found
+$CEQP: possibly delisted; no timezone found
+$CIF: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CHN: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CCXI: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+
+46 Failed downloads:
+['CERU', 'CHFC', 'CEO', 'CEMI', 'CHSP', 'CETV', 'CFNL', 'CHFN', 'CERE', 'CHU', 'CELP', 'CEMP', 'CGIX', 'CEA', 'CEFL', 'CGG', 'CHKE', 'CIDM', 'CGA', 'CHIE', 'CEM', 'CDI', 'CHLN', 'CHIM', 'CHOP', 'CCSC', 'CDR', 'CHMT', 'CHK', 'CHIX', 'CHL', 'CHS', 'CIE', 'CGI', 'CFX', 'CHNA', 'CFN', 'CECE', 'CHXF', 'CEL', 'CEQP']: possibly delisted; no timezone found
+['CHA', 'CIF', 'CHN', 'CCXI']: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+['CH']: possibly delisted; no price data found  (1d 2009-01-01 -> 2020-02-01)
+$COBO: possibly delisted; no timezone found
+$COBZ: possibly delisted; no timezone found
+$CNNX: possibly delisted; no timezone found
+$CNTF: possibly delisted; no timezone found
+$CJJD: possibly delisted; no timezone found
+$CLNT: possibly delisted; no timezone found
+$CIU: possibly delisted; no timezone found
+$CKSW: possibly delisted; no timezone found
+$CNIT: possibly delisted; no timezone found
+$CMU: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CNV: possibly delisted; no timezone found
+$CLGX: possibly delisted; no timezone found
+$CMDT: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CNW: possibly delisted; no timezone found
+$CIMT: possibly delisted; no timezone found
+$CMFN: possibly delisted; no timezone found
+$CJES: possibly delisted; no timezone found
+$CNDA: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CKP: possibly delisted; no timezone found
+$CLNY: possibly delisted; no timezone found
+$CNHI: possibly delisted; no timezone found
+$CLR: possibly delisted; no timezone found
+$CLUB: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CO: possibly delisted; no timezone found
+$CLRX: possibly delisted; no timezone found
+$CLD: possibly delisted; no timezone found
+$CISG: possibly delisted; no timezone found
+$COCO: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CODE: possibly delisted; no timezone found
+$CNDO: possibly delisted; no timezone found
+$CKH: possibly delisted; no timezone found
+$CNXR: possibly delisted; no timezone found
+$CLMS: possibly delisted; no timezone found
+$CNCE: possibly delisted; no timezone found
+$CLVS: possibly delisted; no timezone found
+$CNSL: possibly delisted; no timezone found
+$CMLP: possibly delisted; no timezone found
+$COB: possibly delisted; no timezone found
+$CMD: possibly delisted; no timezone found
+$CMGE: possibly delisted; no timezone found
+$CIO: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CMN: possibly delisted; no timezone found
+$CLI: possibly delisted; no timezone found
+$CNBKA: possibly delisted; no timezone found
+$CMA: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CMCSK: possibly delisted; no timezone found
+$CLSN: possibly delisted; no timezone found
+$CIVI: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CKEC: possibly delisted; no timezone found
+$CLC: possibly delisted; no timezone found
+$CLDN: possibly delisted; no timezone found
+$CIR: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CLCT: possibly delisted; no timezone found
+$CMRX: possibly delisted; no timezone found
+
+54 Failed downloads:
+['COBO', 'COBZ', 'CNNX', 'CNTF', 'CJJD', 'CLNT', 'CIU', 'CKSW', 'CNIT', 'CNV', 'CLGX', 'CNW', 'CIMT', 'CMFN', 'CJES', 'CKP', 'CLNY', 'CNHI', 'CLR', 'CO', 'CLRX', 'CLD', 'CISG', 'CODE', 'CNDO', 'CKH', 'CNXR', 'CLMS', 'CNCE', 'CLVS', 'CNSL', 'CMLP', 'COB', 'CMD', 'CMGE', 'CMN', 'CLI', 'CNBKA', 'CMCSK', 'CLSN', 'CKEC', 'CLC', 'CLDN', 'CLCT', 'CMRX']: possibly delisted; no timezone found
+['CMU', 'CMDT', 'CNDA', 'CLUB', 'COCO', 'CIO', 'CMA', 'CIVI', 'CIR']: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CONN: possibly delisted; no timezone found
+$COSI: possibly delisted; no timezone found
+$CRC: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$COVS: possibly delisted; no timezone found
+$CORE: possibly delisted; no timezone found
+$CR: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CPTA: possibly delisted; no timezone found
+$COV: possibly delisted; no timezone found
+$CPE: possibly delisted; no timezone found
+$CRRC: possibly delisted; no timezone found
+$CRR: possibly delisted; no timezone found
+$CQH: possibly delisted; no timezone found
+$COUP: possibly delisted; no timezone found
+$CRME: possibly delisted; no timezone found
+$CSCB: possibly delisted; no timezone found
+$CPLA: possibly delisted; no timezone found
+$CPHD: possibly delisted; no timezone found
+$CONE: possibly delisted; no timezone found
+$COT: possibly delisted; no timezone found
+$CRY: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CRDC: possibly delisted; no timezone found
+$CROP: possibly delisted; no timezone found
+$COW: possibly delisted; no timezone found
+$CRDS: possibly delisted; no timezone found
+$CSC: possibly delisted; no timezone found
+$CPSI: possibly delisted; no timezone found
+$CPST: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$COMM: possibly delisted; no timezone found
+$CRCM: possibly delisted; no timezone found
+$CORI: possibly delisted; no timezone found
+$CPN: possibly delisted; no timezone found
+$CPL: possibly delisted; no timezone found
+$CSCR: possibly delisted; no timezone found
+$COH: possibly delisted; no timezone found
+$CRTN: possibly delisted; no timezone found
+$CPG: possibly delisted; no timezone found
+$CRZO: possibly delisted; no timezone found
+$CRWN: possibly delisted; no timezone found
+$CRMT: possibly delisted; no price data found  (1d 2009-01-01 -> 2020-02-01)
+$CPHR: possibly delisted; no timezone found
+$CRAY: possibly delisted; no timezone found
+$CRED: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CPAH: possibly delisted; no timezone found
+$CREE: possibly delisted; no timezone found
+$CPRX: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$COWN: possibly delisted; no timezone found
+$COL: possibly delisted; no timezone found
+$COOL: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CORR: possibly delisted; no timezone found
+$CS: possibly delisted; no timezone found
+$CSFL: possibly delisted; no timezone found
+$CSBK: possibly delisted; no timezone found
+$CROC: possibly delisted; no timezone found
+
+53 Failed downloads:
+['CONN', 'COSI', 'COVS', 'CORE', 'CPTA', 'COV', 'CPE', 'CRRC', 'CRR', 'CQH', 'COUP', 'CRME', 'CSCB', 'CPLA', 'CPHD', 'CONE', 'COT', 'CRDC', 'CROP', 'COW', 'CRDS', 'CSC', 'CPSI', 'COMM', 'CRCM', 'CORI', 'CPN', 'CPL', 'CSCR', 'COH', 'CRTN', 'CPG', 'CRZO', 'CRWN', 'CPHR', 'CRAY', 'CPAH', 'CREE', 'COWN', 'COL', 'CORR', 'CS', 'CSFL', 'CSBK', 'CROC']: possibly delisted; no timezone found
+['CRC', 'CR', 'CRY', 'CPST', 'CRED', 'CPRX', 'COOL']: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+['CRMT']: possibly delisted; no price data found  (1d 2009-01-01 -> 2020-02-01)
+$CUR: possibly delisted; no timezone found
+$CTG: possibly delisted; no timezone found
+$CTRL: possibly delisted; no timezone found
+$CYT: possibly delisted; no timezone found
+$CUI: possibly delisted; no timezone found
+$CUBA: possibly delisted; no timezone found
+$CYBX: possibly delisted; no timezone found
+$CXO: possibly delisted; no timezone found
+$CYCC: possibly delisted; no timezone found
+$CTWS: possibly delisted; no timezone found
+$CVCY: possibly delisted; no timezone found
+$CVOL: possibly delisted; no timezone found
+$CTCT: possibly delisted; no timezone found
+$CYRN: possibly delisted; no timezone found
+$CXDC: possibly delisted; no timezone found
+$CVG: possibly delisted; no timezone found
+$CUB: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CUNB: possibly delisted; no timezone found
+$CVA: possibly delisted; no timezone found
+$CVTI: possibly delisted; no timezone found
+$CTL: possibly delisted; no timezone found
+$CTHR: possibly delisted; no timezone found
+$CUK: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CSLT: possibly delisted; no timezone found
+$CXE: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CYOU: possibly delisted; no timezone found
+$CYBR: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CTRX: possibly delisted; no timezone found
+$CYTX: possibly delisted; no timezone found
+$CTXS: possibly delisted; no timezone found
+$CTLT: possibly delisted; no timezone found
+$CVD: possibly delisted; no timezone found
+$CY: possibly delisted; no timezone found
+$CSJ: possibly delisted; no timezone found
+$CSUN: possibly delisted; no timezone found
+$CTIB: possibly delisted; no timezone found
+$CVGW: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CSS: possibly delisted; no timezone found
+$CU: possibly delisted; no timezone found
+$CSH: possibly delisted; no timezone found
+$CYB: possibly delisted; no timezone found
+$CVRR: possibly delisted; no timezone found
+$CUO: possibly delisted; no timezone found
+$CST: possibly delisted; no timezone found
+$CVC: possibly delisted; no timezone found
+$CYS: possibly delisted; no timezone found
+$CYN: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$CSII: possibly delisted; no timezone found
+$CVLY: possibly delisted; no timezone found
+$CYTR: possibly delisted; no timezone found
+$CTT: possibly delisted; no timezone found
+$CWEI: possibly delisted; no timezone found
+$CSOD: possibly delisted; no timezone found
+$CYBE: possibly delisted; no timezone found
+$CXP: possibly delisted; no timezone found
+$CSI: possibly delisted; no timezone found
+$CYNI: possibly delisted; no timezone found
+$CTNN: possibly delisted; no timezone found
+
+58 Failed downloads:
+['CUR', 'CTG', 'CTRL', 'CYT', 'CUI', 'CUBA', 'CYBX', 'CXO', 'CYCC', 'CTWS', 'CVCY', 'CVOL', 'CTCT', 'CYRN', 'CXDC', 'CVG', 'CUNB', 'CVA', 'CVTI', 'CTL', 'CTHR', 'CSLT', 'CYOU', 'CTRX', 'CYTX', 'CTXS', 'CTLT', 'CVD', 'CY', 'CSJ', 'CSUN', 'CTIB', 'CSS', 'CU', 'CSH', 'CYB', 'CVRR', 'CUO', 'CST', 'CVC', 'CYS', 'CSII', 'CVLY', 'CYTR', 'CTT', 'CWEI', 'CSOD', 'CYBE', 'CXP', 'CSI', 'CYNI', 'CTNN']: possibly delisted; no timezone found
+['CUB', 'CUK', 'CXE', 'CYBR', 'CVGW', 'CYN']: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$DBUK: possibly delisted; no timezone found
+$DBGR: possibly delisted; no timezone found
+$DBD: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+$DATE: possibly delisted; no timezone found
+$DEL: possibly delisted; no timezone found
+$DGL: possibly delisted; no timezone found
+$DCT: possibly delisted; no timezone found
+$DCNG: possibly delisted; no timezone found
+$DCIX: possibly delisted; no timezone found
+$DAG: possibly delisted; no timezone found
+$DHRM: possibly delisted; no timezone found
+$DF: possibly delisted; no timezone found
+$DBS: possibly delisted; no timezone found
+$DEPO: possibly delisted; no timezone found
+$DHIL: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+
+72 Failed downloads:
+['DBUK', 'DBGR', 'DATE', 'DEL', 'DGL', 'DCT', 'DCNG', 'DCIX', 'DAG', 'DHRM', 'DF', 'DBS', 'DEPO']: possibly delisted; no timezone found
+['DBD', 'DHIL']: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+['DFT', 'DARA', 'DBO', 'DBMX', 'DECK', 'DEST', 'DIN', 'DISCA', 'DFRG', 'DAR', 'DGS', 'DGLY', 'DGAZ', 'DHX', 'DBEZ', 'DDD', 'DCI', 'DDM', 'DEO', 'DIG', 'DDF', 'DATA', 'DFE', 'DIRT', 'CZWI', 'DBC', 'DEG', 'DEJ', 'DEE', 'CZZ', 'DBBR', 'DBB', 'DGP', 'DBA', 'DAIO', 'DAKT', 'DAC', 'DENN', 'DIAX', 'DBP', 'DGAS', 'DGSE', 'D', 'DEX', 'DAN', 'DBV', 'DEM', 'DHR', 'DB', 'DANG', 'DGI', 'DDR', 'DE', 'DHG', 'DFVS', 'DFS', 'DDC']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+99 Failed downloads:
+['DPM', 'DLB', 'DRYS', 'DQ', 'DOC', 'DSUM', 'DLA', 'DM', 'DRAD', 'DSCO', 'DLTR', 'DRWI', 'DPW', 'DJCI', 'DVHL', 'DOX', 'DMLP', 'DSM', 'DMRC', 'DRI', 'DMD', 'DISCK', 'DRA', 'DSKX', 'DLN', 'DRD', 'DVA', 'DRII', 'DMF', 'DSX', 'DIT', 'DTYL', 'DTSI', 'DOV', 'DLR', 'DPRX', 'DPLO', 'DRR', 'DO', 'DSU', 'DNOW', 'DTE', 'DLX', 'DRAM', 'DTLK', 'DISH', 'DON', 'DNN', 'DTD', 'DK', 'DSCI', 'DSWL', 'DLPH', 'DMB', 'DLHC', 'DTV', 'DUST', 'DVAX', 'DOW', 'DVD', 'DOOR', 'DRQ', 'DJP', 'DPU', 'DSKY', 'DTN', 'DRRX', 'DTYS', 'DRW', 'DKL', 'DPK', 'DTO', 'DNB', 'DST', 'DRNA', 'DLS', 'DNBF', 'DRV', 'DRL', 'DLBL', 'DRE', 'DUK', 'DVCR', 'DOL', 'DVP', 'DTUS', 'DMND', 'DRIV', 'DVN', 'DNKN', 'DSLV', 'DJCO', 'DTUL', 'DOVR', 'DRC', 'DNR', 'DKS', 'DV', 'DLNG']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+$EFUT: possibly delisted; no timezone found
+
+99 Failed downloads:
+['DXM', 'ECC', 'EBIO', 'EFF', 'E', 'DX', 'EBR', 'EEI', 'ECOL', 'ECT', 'DYN', 'EA', 'DYSL', 'EEB', 'DYNT', 'EBTC', 'EBSB', 'EGAN', 'DVY', 'DYAX', 'DXYN', 'DXJS', 'DXR', 'EEME', 'EDS', 'EEM', 'EFSC', 'EGN', 'DXJR', 'ECON', 'EEQ', 'ED', 'EBF', 'EFA', 'EEFT', 'EAC', 'EE', 'DWRE', 'ECR', 'EDE', 'EFU', 'EDAP', 'DWTI', 'DY', 'EC', 'ECPG', 'DXCM', 'ECTE', 'DXKW', 'EEMA', 'EFNL', 'DYY', 'EELV', 'EFZ', 'DXJ', 'DWCH', 'DXJC', 'ECF', 'DZZ', 'EBAY', 'EDC', 'EDR', 'DWSN', 'ECOM', 'EGI', 'EARN', 'DXD', 'EEP', 'EGLE', 'EEV', 'EET', 'EBMT', 'ECNS', 'EGHT', 'DWA', 'EDN', 'EFII', 'ECYT', 'EBIX', 'DXGE', 'EGL', 'EFC', 'EFT', 'EEMV', 'ECA', 'EAT', 'EFX', 'EFAV', 'EGAS', 'EBS', 'EFOI', 'DXJF', 'ECH', 'DW', 'EFO', 'EGLT', 'DWX', 'EGBN']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['EFUT']: possibly delisted; no timezone found
+$EMCI: possibly delisted; no timezone found
+
+99 Failed downloads:
+['EHIC', 'ENT', 'ENSV', 'EMI', 'EPRS', 'EPIQ', 'EHTH', 'EPS', 'EMCB', 'EGOV', 'EPP', 'ENOC', 'EMD', 'ENG', 'ENDP', 'ENBL', 'EOG', 'EPOL', 'ENZY', 'ELMD', 'ELD', 'EOD', 'EIG', 'ENI', 'ENL', 'EGT', 'EMR', 'EPU', 'EIDO', 'EPV', 'EOS', 'ELTK', 'EMN', 'EMES', 'ELGX', 'ENVA', 'EML', 'EMJ', 'EPHE', 'ELX', 'EIS', 'EMMS', 'EL', 'ENLC', 'EMLB', 'EPE', 'ENB', 'EOC', 'ENZN', 'EMFM', 'EIV', 'ENPH', 'EMAG', 'EGP', 'EIRL', 'ENZ', 'EPAX', 'EMCF', 'EPI', 'ENH', 'EPM', 'ENFC', 'EGRX', 'ELY', 'ENTR', 'ELLI', 'EMAN', 'ELS', 'EOX', 'EGY', 'EMSA', 'EIGI', 'EGPT', 'ENTG', 'ELOS', 'EMHY', 'EMCR', 'EJ', 'EIA', 'ELNK', 'ENLK', 'EMB', 'EPAM', 'ENZL', 'ENR', 'ENVI', 'ELRC', 'EOPN', 'EMQQ', 'ENTA', 'ELLO', 'EPR', 'EGO', 'EME', 'ELON', 'ENOR', 'ENS', 'ENSG']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['EMCI']: possibly delisted; no timezone found
+Crumb fetch rate-limited (HTTP 429), continuing without crumb
+
+96 Failed downloads:
+['EV', 'EWA', 'EWHS', 'ESS', 'ESSA', 'ESPR', 'EUFX', 'EWEM', 'ESEA', 'ESCA', 'EVR', 'EVTC', 'ESTE', 'EWGS', 'EVK', 'ETE', 'EUO', 'ETAK', 'ERX', 'EUDG', 'EQM', 'ESIO', 'EVBS', 'EVI', 'EQAL', 'EWK', 'EWBC', 'EVOL', 'EQLT', 'ESTX', 'EVO', 'EQY', 'ERIC', 'ESV', 'ERH', 'ETR', 'EVEP', 'ERO', 'EQIX', 'EVRY', 'EVDY', 'ETX', 'ESGR', 'EWJ', 'ETN', 'EUM', 'ERW', 'ESNT', 'EVLV', 'EVY', 'EVGN', 'ESRT', 'EPZM', 'EUFN', 'ERIE', 'ESI', 'EWG', 'ERB', 'ETH', 'ESE', 'ESYS', 'EVAR', 'EQT', 'ETP', 'ESLT', 'ESP', 'EVOK', 'EW', 'EURL', 'ERJ', 'ETF', 'EVER', 'ETB', 'EROS', 'ETW', 'EQC', 'ERA', 'ESSX', 'ETFC', 'ERF', 'EVHC', 'ESL', 'ESR', 'ERY', 'EVP', 'ETM', 'ETRM', 'EU', 'ESRX', 'EWC', 'EWCS', 'ERII', 'EVM', 'ERUS', 'ETG', 'EVJ']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+$FDO: possibly delisted; no timezone found
+
+98 Failed downloads:
+['FCH', 'FDML', 'FBP', 'FAS', 'FAM', 'FCN', 'FBNK', 'EWP', 'FEP', 'EXAR', 'EXAM', 'FEU', 'FATE', 'EWQ', 'FCEL', 'FDUS', 'FDS', 'EWL', 'FAZ', 'EXR', 'FDP', 'EXXI', 'FBHS', 'FEIM', 'FBR', 'FBT', 'FAF', 'EXA', 'EXPO', 'FDD', 'FEMB', 'EXT', 'FBZ', 'FEMS', 'FES', 'EWN', 'FCHI', 'FARM', 'FE', 'EYES', 'FCG', 'EZA', 'FCT', 'FEEU', 'EXLS', 'EWM', 'EXLP', 'EZPW', 'EXL', 'FCAN', 'EWU', 'FDEF', 'FCCO', 'FEM', 'FCF', 'FCX', 'FCBC', 'EWZ', 'EXP', 'FDX', 'FELE', 'EXTR', 'FEIC', 'FCA', 'EZU', 'FEN', 'FBMS', 'EWY', 'EWUS', 'FET', 'FENG', 'FAST', 'EWT', 'FAX', 'EWW', 'FBSS', 'FCS', 'EXPD', 'FCSC', 'FCAP', 'FCNCA', 'EXFO', 'EWSS', 'EXPE', 'FCOR', 'FBC', 'EXK', 'FCAU', 'FARO', 'FANG', 'EWO', 'FELP', 'FDN', 'FCB', 'FAC', 'FBIZ', 'EXEL']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['FDO']: possibly delisted; no timezone found
+$FNSR: possibly delisted; no timezone found
+Crumb fetch rate-limited (HTTP 429), continuing without crumb
+
+98 Failed downloads:
+['FMBI', 'FLTX', 'FGEN', 'FNF', 'FNCL', 'FPI', 'FLO', 'FEUZ', 'FMX', 'FIZZ', 'FLWS', 'FJP', 'FMN', 'FIX', 'FLR', 'FFBC', 'FLML', 'FL', 'FOXF', 'FIVZ', 'FLC', 'FISH', 'FIG', 'FOLD', 'FLL', 'FORTY', 'FIEU', 'FMY', 'FFHL', 'FIBK', 'FIVN', 'FN', 'FLN', 'FNLC', 'FOSL', 'FOR', 'FLIC', 'FISI', 'FKU', 'FMER', 'FMK', 'FMI', 'FNB', 'FFIN', 'FLTR', 'FOE', 'FOX', 'FLXS', 'FIVE', 'FNFG', 'FGB', 'FF', 'FONR', 'FHY', 'FHCO', 'FI', 'FMNB', 'FICO', 'FGM', 'FGP', 'FNHC', 'FINL', 'FIS', 'FFG', 'FNJN', 'FFC', 'FLT', 'FLXN', 'FLS', 'FPL', 'FIGY', 'FOIL', 'FFKT', 'FEX', 'FORR', 'FORM', 'FMS', 'FINZ', 'FHN', 'FLIR', 'FNBC', 'FHK', 'FEZ', 'FORD', 'FORX', 'FLY', 'FEYE', 'FOXA', 'FLEX', 'FLAT', 'FMD', 'FINU', 'FITB', 'FM', 'FKO', 'FMC', 'FOMX']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['FNSR']: possibly delisted; no timezone found
+
+97 Failed downloads:
+['FUD', 'FXN', 'FRPT', 'FREE', 'FTR', 'FSBW', 'FRME', 'FVE', 'FXR', 'FRM', 'FSTA', 'FRC', 'FULT', 'FUN', 'FSM', 'FXSG', 'FWM', 'FRBK', 'FXB', 'FRPH', 'FRN', 'FWP', 'FTNT', 'GARS', 'GAS', 'FTA', 'FSP', 'GABC', 'FSLR', 'FRAN', 'GAZ', 'GAIA', 'FR', 'G', 'FWRD', 'FSFG', 'GALT', 'FTD', 'GAB', 'FXCB', 'GAIN', 'FUND', 'FRS', 'FRBA', 'FTI', 'GAM', 'FWDI', 'FXA', 'FSYS', 'FSC', 'FSGI', 'FSRV', 'FSAM', 'FPO', 'FRED', 'FXH', 'FRAK', 'FSTR', 'FXG', 'FUL', 'FXL', 'FUEL', 'FXS', 'FXCM', 'FSI', 'FXP', 'GB', 'FSL', 'FTY', 'FSNN', 'FUR', 'FTT', 'FXY', 'FWDD', 'FTEK', 'GBAB', 'FSS', 'FRSH', 'FRI', 'FRA', 'FUNC', 'FRO', 'FTGC', 'FXC', 'FVD', 'FT', 'FUE', 'FPX', 'FULL', 'FTK', 'FRP', 'FPRX', 'FSIC', 'FRD', 'FSBK', 'GALE', 'FXD']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+$GBB: possibly delisted; no timezone found
+$GMLP: possibly delisted; no timezone found
+
+97 Failed downloads:
+['GBSN', 'GMAN', 'GDOT', 'GER', 'GCO', 'GCAP', 'GIMO', 'GBLI', 'GMZ', 'GDL', 'GLF', 'GGP', 'GLAD', 'GD', 'GBL', 'GNBC', 'GLU', 'GEX', 'GBNK', 'GMCR', 'GHDX', 'GMT', 'GMO', 'GEVA', 'GDX', 'GGM', 'GBIM', 'GII', 'GIG', 'GCA', 'GGG', 'GEOS', 'GILD', 'GIGA', 'GBCI', 'GILT', 'GMK', 'GMED', 'GDXJ', 'GFF', 'GLOP', 'GNC', 'GCI', 'GLOB', 'GBDC', 'GBF', 'GF', 'GKNT', 'GLPW', 'GBX', 'GFA', 'GIII', 'GLDX', 'GLD', 'GFED', 'GLT', 'GDV', 'GGT', 'GLTR', 'GIL', 'GNCA', 'GHM', 'GG', 'GDAY', 'GFIG', 'GLL', 'GEF', 'GLRE', 'GIB', 'GLBZ', 'GHY', 'GHL', 'GLP', 'GIFI', 'GNCMA', 'GENE', 'GLMD', 'GLBS', 'GIGM', 'GDP', 'GLUU', 'GCH', 'GEO', 'GME', 'GLYC', 'GERN', 'GGOV', 'GLOG', 'GEVO', 'GHC', 'GGB', 'GFI', 'GCBC', 'GIS', 'GLNG']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['GBB', 'GMLP']: possibly delisted; no timezone found
+$GSI: possibly delisted; no timezone found
+
+98 Failed downloads:
+['GVP', 'GSS', 'GTS', 'GURE', 'GY', 'GRF', 'GPX', 'GORO', 'GRU', 'GSOL', 'HA', 'GRBK', 'GST', 'GNVC', 'GRH', 'GPS', 'GSVC', 'GWPH', 'GNMA', 'GTI', 'GRPN', 'HABT', 'GRO', 'GULF', 'GRIF', 'GPRE', 'GVA', 'GWRE', 'GPRO', 'GNTX', 'GRX', 'GTT', 'GOMO', 'GPI', 'GPT', 'GSH', 'GXP', 'GRWN', 'GRAM', 'HAIN', 'HALL', 'GXC', 'GNE', 'GXG', 'GNMK', 'GRMN', 'GSBC', 'GPK', 'GWW', 'GTIM', 'HAE', 'GSAT', 'GPN', 'GOLD', 'GWB', 'GUR', 'GTY', 'GOGO', 'GWR', 'GSP', 'GPOR', 'GZT', 'GPL', 'GOOG', 'GOV', 'GOOGL', 'GTLS', 'GOL', 'GSL', 'GNRC', 'GRFS', 'HAL', 'GOF', 'GTIV', 'GPIC', 'HAFC', 'GPC', 'GTE', 'GTXI', 'GNW', 'GUID', 'GNI', 'GPRK', 'GRUB', 'GSIT', 'GWGH', 'GTU', 'H', 'GRI', 'GYEN', 'GSB', 'GRT', 'HACK', 'GXF', 'GSC', 'GREK', 'GSK']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['GSI']: possibly delisted; no timezone found
+$HCAP: possibly delisted; no timezone found
+
+99 Failed downloads:
+['HCN', 'HMC', 'HL', 'HIVE', 'HIG', 'HHS', 'HK', 'HEI', 'HBIO', 'HMY', 'HIFS', 'HASI', 'HERO', 'HEVY', 'HCOM', 'HIL', 'HLT', 'HE', 'HDSN', 'HCKT', 'HBM', 'HEB', 'HIW', 'HEOP', 'HEWG', 'HCBK', 'HEP', 'HLIT', 'HH', 'HCCI', 'HEEM', 'HLS', 'HNRG', 'HAP', 'HGG', 'HGT', 'HI', 'HNNA', 'HBP', 'HNP', 'HNR', 'HAYN', 'HELE', 'HFC', 'HECO', 'HMSY', 'HME', 'HCHC', 'HEWJ', 'HILL', 'HBAN', 'HCI', 'HBOS', 'HHC', 'HF', 'HEES', 'HLX', 'HCA', 'HEAR', 'HALO', 'HMLP', 'HLSS', 'HBMD', 'HAS', 'HNSN', 'HMPR', 'HDV', 'HNI', 'HFBL', 'HCP', 'HMNY', 'HGR', 'HFBC', 'HEDJ', 'HAR', 'HFWA', 'HIE', 'HDP', 'HCSG', 'HDLV', 'HBI', 'HDS', 'HCC', 'HDY', 'HDNG', 'HD', 'HBHC', 'HMTV', 'HBCP', 'HBNC', 'HNH', 'HCLP', 'HIIQ', 'HILO', 'HMN', 'HGSH', 'HAWK', 'HDB']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['HCAP']: possibly delisted; no timezone found
+
+100 Failed downloads:
+['HTM', 'HSKA', 'IAT', 'HSTM', 'HQH', 'HYGS', 'HOG', 'HTLF', 'HTBK', 'HOLI', 'HW', 'IBIO', 'HYHG', 'HWAY', 'HYXU', 'HYS', 'HSP', 'HPQ', 'IAG', 'IAK', 'HURC', 'HSII', 'IBKR', 'HSY', 'IBN', 'IBOC', 'HSGX', 'IBP', 'HRTG', 'HTR', 'HUM', 'HP', 'HSOL', 'HZNP', 'HOV', 'HYT', 'HWKN', 'HRZN', 'HSBC', 'HSC', 'HYEM', 'HUSA', 'IBND', 'HTBX', 'HYND', 'HSNI', 'HTBI', 'IBB', 'HOT', 'HOMB', 'HOFT', 'HRT', 'HYLS', 'HUBS', 'HTZ', 'HZO', 'HTGC', 'HWBK', 'HY', 'HURN', 'HOLX', 'HYI', 'HRS', 'IACI', 'HYD', 'HYH', 'HXL', 'HPT', 'IART', 'HTH', 'IBKC', 'IBCP', 'HUBG', 'HPY', 'HTA', 'HTS', 'HTHT', 'HYG', 'HNT', 'HPJ', 'HPTX', 'HRTX', 'HQL', 'HUN', 'HPP', 'HRC', 'HVT', 'HSIC', 'HQY', 'HTCH', 'HYLD', 'HTWR', 'HTY', 'HSON', 'IAU', 'HT', 'HOS', 'HWCC', 'IAI', 'IBM']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+98 Failed downloads:
+['ICN', 'ICON', 'ICD', 'ICE', 'IM', 'INCR', 'IEP', 'INDY', 'IFF', 'INB', 'IDSY', 'IEX', 'IDU', 'INDB', 'IMLP', 'IHI', 'ICB', 'IFN', 'IMI', 'IHC', 'IDX', 'ICFI', 'ICCC', 'IGF', 'IJR', 'IFT', 'IGT', 'IDXJ', 'IIVI', 'IEC', 'IIIN', 'IGTE', 'INFI', 'INDL', 'ICL', 'INCY', 'IIN', 'IKGH', 'III', 'IDA', 'IHE', 'IMPV', 'INDA', 'IMO', 'IKNX', 'IGV', 'IGC', 'IF', 'IMMU', 'IMDZ', 'IJH', 'ICPT', 'ICLD', 'IHF', 'IMKTA', 'IFON', 'IL', 'IDRA', 'IILG', 'IDV', 'INFU', 'IDT', 'INAP', 'IGLD', 'IEZ', 'INBK', 'ICF', 'IDHQ', 'INFY', 'ICAD', 'IDN', 'IKAN', 'IMPR', 'INFA', 'IDTI', 'INFN', 'IG', 'IMN', 'INCO', 'IMAX', 'ICA', 'IDXX', 'IEF', 'IGR', 'ICEL', 'ICUI', 'IMOS', 'IDI', 'ICLR', 'ILF', 'IBTX', 'ILMN', 'IESC', 'IMS', 'IMNP', 'IGN', 'IMUC', 'IHY']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+$IPE: possibly delisted; no timezone found
+
+100 Failed downloads:
+['ISIL', 'IVC', 'IO', 'INTX', 'INVN', 'ISH', 'IOSP', 'INUV', 'INTT', 'ITW', 'IPAR', 'ITF', 'IRT', 'IPHS', 'INOD', 'IPGP', 'INP', 'IRF', 'ITR', 'ITRN', 'IRL', 'ININ', 'IPW', 'ITE', 'IPXL', 'IVAN', 'IPO', 'INGR', 'INN', 'IVH', 'ITRI', 'IPWR', 'IRET', 'INTC', 'IVZ', 'ISBC', 'IPG', 'IUSG', 'IVOP', 'ISTR', 'IRMD', 'IQNT', 'ISLE', 'INO', 'IRBT', 'IROQ', 'ITC', 'IT', 'ITT', 'IR', 'ISIG', 'IRWD', 'ISCA', 'ITUB', 'ITA', 'ITM', 'INSY', 'IVR', 'INWK', 'INTU', 'INXN', 'IPCM', 'ISSI', 'ISNS', 'IVE', 'ITIC', 'ISRL', 'IVV', 'IPCI', 'IRR', 'INTL', 'IRDM', 'ITG', 'IPAC', 'IPDN', 'INXX', 'IRE', 'ITCI', 'INPH', 'IPI', 'ISR', 'IPCC', 'INS', 'ISIS', 'IP', 'IRC', 'IPAS', 'ISSC', 'IUSB', 'INVT', 'INVE', 'ITB', 'IOC', 'INGN', 'IRS', 'ISD', 'IRIX', 'IVAC', 'ISRA']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['IPE']: possibly delisted; no timezone found
+
+94 Failed downloads:
+['JJG', 'JHX', 'JUNO', 'JBSS', 'JRJC', 'JRN', 'IYR', 'JOEZ', 'JJC', 'IYY', 'JJT', 'JCTCF', 'JIVE', 'JO', 'JASO', 'JKD', 'JPNL', 'JJE', 'JRVR', 'JKJ', 'JGBT', 'JGBS', 'JPEP', 'JOB', 'JMI', 'JJS', 'JNUG', 'JD', 'JKS', 'JMLP', 'JCI', 'JCOM', 'JAH', 'JOUT', 'JASN', 'JJA', 'JBT', 'IXYS', 'JJN', 'IWC', 'JEC', 'JNK', 'JMP', 'IYM', 'IYZ', 'JDD', 'JBLU', 'JPM', 'IYG', 'JBHT', 'JGBL', 'IYE', 'JOY', 'JNS', 'JGV', 'IXC', 'JNJ', 'IWB', 'JJSF', 'JPC', 'IXP', 'JMEI', 'JTPY', 'JPS', 'JPMV', 'JST', 'JHI', 'JGH', 'JMM', 'IWM', 'IYF', 'IWD', 'JOBS', 'JPI', 'JSC', 'JAKK', 'JCS', 'JDSU', 'IXUS', 'IWO', 'JWN', 'JGBB', 'JNPR', 'JGW', 'IYK', 'JAZZ', 'JFR', 'IYC', 'JACK', 'JFC', 'JONE', 'JCP', 'JGBD', 'JPP']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+$KLXI: possibly delisted; no timezone found
+
+96 Failed downloads:
+['KSU', 'KFX', 'KOSS', 'KBWY', 'KIRK', 'KNDI', 'KOF', 'KR', 'KMF', 'KONA', 'KT', 'KBWR', 'KELYA', 'KMB', 'KMT', 'KBIO', 'KONE', 'KCG', 'KOP', 'K', 'KATE', 'KEQU', 'KBR', 'KFY', 'KERX', 'KOOL', 'KFYP', 'KEF', 'KKR', 'KEYW', 'KIM', 'KNOP', 'KODK', 'KORU', 'KB', 'KBWB', 'KMDA', 'KANG', 'KINS', 'KGJI', 'KTEC', 'KCNY', 'KPTI', 'KTOS', 'KRC', 'KST', 'KCE', 'KROO', 'KOS', 'KBAL', 'KOPN', 'KGC', 'KED', 'KRE', 'KOL', 'KMPR', 'KEM', 'KEY', 'KO', 'KCAP', 'KNL', 'KAI', 'KNOW', 'KRNY', 'KTWO', 'KOLD', 'KMM', 'KSS', 'KBH', 'KMI', 'KTCC', 'KFFB', 'KBSF', 'KIN', 'KND', 'KUTV', 'KS', 'KEP', 'KRG', 'KRU', 'KALU', 'KMG', 'KITE', 'KORS', 'KEG', 'KAR', 'KEX', 'KE', 'KBWP', 'JYNT', 'JXSB', 'KFS', 'KBE', 'KIO', 'KKD']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['KLXI']: possibly delisted; no timezone found
+
+100 Failed downloads:
+['LDL', 'LDP', 'LE', 'KXI', 'LL', 'LEG', 'LMT', 'LECO', 'LEU', 'LCUT', 'LMNX', 'KYE', 'KWT', 'LEI', 'LEJU', 'LAZ', 'KYN', 'LCNB', 'LEDS', 'LD', 'LKFN', 'LINC', 'LAG', 'LMCK', 'LEMB', 'LG', 'LMCA', 'LBIX', 'LEN', 'LLEX', 'LBAI', 'LBRDK', 'LGF', 'LIQT', 'LION', 'KYTH', 'KVHI', 'LARK', 'KWR', 'LBY', 'LMIA', 'LMLP', 'LMRK', 'LII', 'KYO', 'LAYN', 'LFVN', 'LAMR', 'LIQD', 'LM', 'LLDM', 'LAS', 'LINE', 'LBTYK', 'KZ', 'LIT', 'LIVE', 'LAD', 'LFC', 'LMAT', 'LAND', 'LEE', 'LHCG', 'LABL', 'LDR', 'LBND', 'LDRH', 'LLTC', 'LITB', 'LIOX', 'LLNW', 'LH', 'LMOS', 'LEO', 'L', 'KWEB', 'LAQ', 'KW', 'LGI', 'LMNR', 'LLEM', 'LANC', 'LGND', 'LNBB', 'LDOS', 'LBTYA', 'LADR', 'LBRDA', 'LGCY', 'LDF', 'LIME', 'LFUS', 'LLL', 'LAKE', 'LJPC', 'LEDD', 'LLSC', 'LACO', 'LLY', 'LCI']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+$LPSN: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+
+99 Failed downloads:
+['LUB', 'MBLY', 'MAN', 'LOV', 'LXP', 'LOCM', 'MAGS', 'LWAY', 'MAMS', 'MBLX', 'LPNT', 'LRN', 'MBCN', 'MBFI', 'LSTR', 'LRE', 'MATX', 'LPCN', 'LUV', 'LPHI', 'LTPZ', 'LTBR', 'LVNTA', 'LPI', 'LTS', 'LNN', 'LPL', 'LPT', 'MBII', 'MA', 'LYTS', 'LTXB', 'LPTH', 'LODE', 'MAIN', 'M', 'LND', 'MARK', 'LRCX', 'LWC', 'LTM', 'LZB', 'LOCK', 'LNC', 'MAA', 'MATR', 'LXU', 'LXK', 'LSG', 'LXFR', 'MANT', 'LORL', 'LNT', 'LNCO', 'LTRX', 'LTRPA', 'LSCC', 'LNDC', 'MAR', 'LVL', 'LRAD', 'MBG', 'LOCO', 'LYB', 'LUX', 'MAC', 'MBB', 'LNCE', 'LOPE', 'LOOK', 'MAS', 'LOGI', 'LPG', 'LPLA', 'LOGM', 'LXRX', 'LPX', 'LYV', 'LVLT', 'LOAN', 'LQ', 'LOW', 'LSC', 'LNKD', 'LXFT', 'LQD', 'MACK', 'MAG', 'MARA', 'LOJN', 'MAV', 'LTL', 'MANH', 'LPTN', 'LSBK', 'MASI', 'LONG', 'LTC']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['LPSN']: Data doesn't exist for startDate = 1230786000, endDate = 1580533200
+
+97 Failed downloads:
+['MFSF', 'MFC', 'MDIV', 'MFLX', 'MEG', 'MG', 'MFRI', 'METR', 'MIDD', 'MFRM', 'MCHI', 'MGCD', 'MERC', 'MICT', 'MFI', 'MCP', 'MET', 'MBTF', 'MHY', 'MCN', 'MFM', 'MGN', 'MGU', 'MIK', 'MGPI', 'MGIC', 'MFT', 'MEET', 'MDCA', 'MEI', 'MCO', 'MCR', 'MELA', 'MCRI', 'MGT', 'MENT', 'MFNC', 'MEA', 'MCRL', 'MCF', 'MDXG', 'MBRG', 'MGV', 'MDP', 'MBVT', 'MBT', 'MCC', 'MDLZ', 'MFA', 'MDT', 'MES', 'MDW', 'MDWD', 'MHO', 'MFD', 'MCHX', 'MFV', 'MDSO', 'MCHP', 'MEN', 'MCUR', 'MHH', 'MEP', 'MDCO', 'MCS', 'MHK', 'MCBC', 'MHFI', 'MCY', 'MHGC', 'MEIP', 'MHF', 'MDC', 'MBSD', 'MDGN', 'MGRC', 'MDY', 'MIFI', 'MC', 'MHN', 'MBWM', 'MHR', 'MCZ', 'MBUU', 'MDRX', 'MERU', 'MCK', 'MCGC', 'MDU', 'MDAS', 'MGLN', 'MFG', 'MDLY', 'MIC', 'MDVN', 'MGEE', 'MCD']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+96 Failed downloads:
+['MLNX', 'MMSI', 'MIL', 'MPAA', 'MNST', 'MNKD', 'MRK', 'MNK', 'MSB', 'MOG-A', 'MNR', 'MORE', 'MLN', 'MPLX', 'MIY', 'MLPA', 'MRD', 'MRVC', 'MMC', 'MPB', 'MOBI', 'MRH', 'MILL', 'MOS', 'MRCY', 'MNI', 'MNTA', 'MKTX', 'MRO', 'MLPL', 'MOCO', 'MKSI', 'MNA', 'MLR', 'MPET', 'MRTN', 'MLPW', 'MORN', 'MLPN', 'MITT', 'MON', 'MLPY', 'MKC', 'MMLP', 'MKL', 'MMV', 'MOV', 'MLHR', 'MPWR', 'MOC', 'MJN', 'MKTO', 'MRKT', 'MRLN', 'MLP', 'MIND', 'MIN', 'MPEL', 'MITL', 'MODN', 'MLAB', 'MORT', 'MLPG', 'MOH', 'MIXT', 'MPA', 'MMYT', 'MRCC', 'MINI', 'MO', 'MOFG', 'MPO', 'MNRK', 'MPW', 'MPX', 'MNTX', 'MPC', 'MOD', 'MRNS', 'MMM', 'MOBL', 'MRIN', 'MNGA', 'MNOV', 'MLNK', 'MOO', 'MLVF', 'MRC', 'MMD', 'MMP', 'MNRO', 'MLM', 'MM', 'MRVL', 'MMI', 'MMAC']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+96 Failed downloads:
+['MUS', 'MUSA', 'MSCC', 'MTRN', 'MWA', 'MX', 'MTRX', 'MTU', 'MYGN', 'MVNR', 'MYF', 'NBHC', 'MTUM', 'MTD', 'MSFG', 'MSEX', 'MTSL', 'MTDR', 'MTEX', 'MU', 'MVC', 'MTG', 'MSN', 'NAUH', 'MTGE', 'NAT', 'MTK', 'MTW', 'MT', 'MXIM', 'MXWL', 'MXL', 'MYCC', 'NAV', 'MTN', 'NBL', 'NBBC', 'NATL', 'MWV', 'MW', 'MZOR', 'MWIV', 'MTOR', 'NAO', 'NBN', 'NADL', 'MUB', 'NBR', 'MZF', 'MTR', 'NAME', 'MXC', 'NBG', 'MYI', 'MXI', 'MUA', 'MWE', 'NAN', 'NAK', 'MSCI', 'NAD', 'NANO', 'MVO', 'NAVB', 'MTBC', 'MTB', 'MYOS', 'MTSC', 'MVF', 'NATI', 'NAC', 'MYRG', 'MY', 'MSG', 'NBH', 'MYE', 'NAVI', 'MSI', 'NBS', 'MTH', 'NBIX', 'NAP', 'MVG', 'MSTR', 'MYJ', 'MYL', 'MVIS', 'NATH', 'MSO', 'MTSN', 'MSLI', 'MSON', 'NAZ', 'MSBF', 'MSC', 'MSTX']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+96 Failed downloads:
+['NCIT', 'NPD', 'NCMI', 'NFX', 'NNI', 'NERV', 'NIB', 'NMT', 'NDRO', 'NGLS', 'NOBL', 'NOA', 'NICE', 'NEWT', 'NHI', 'NEO', 'NM', 'NIM', 'NOC', 'NNC', 'NG', 'NE', 'NGD', 'NDSN', 'NEM', 'NMBL', 'NEE', 'NEWS', 'NCR', 'NES', 'NL', 'NCB', 'NGS', 'NKSH', 'NIO', 'NOV', 'NBY', 'NGG', 'NEU', 'NEWM', 'NCTY', 'NEP', 'NFG', 'NOW', 'NCLH', 'NOR', 'NDAQ', 'NCZ', 'NICK', 'NMIH', 'NEOG', 'NLNK', 'NDP', 'NILE', 'NI', 'NOG', 'NBTB', 'NC', 'NP', 'NFLX', 'NKX', 'NMY', 'NCI', 'NDLS', 'NORD', 'NEOT', 'NFEC', 'NETE', 'NMO', 'NLR', 'NEPT', 'NOK', 'NPBC', 'NJ', 'NORW', 'NNN', 'NGHC', 'NLY', 'NKA', 'NMRX', 'NFJ', 'NFBK', 'NLS', 'NLSN', 'NNVC', 'NNA', 'NMM', 'NOAH', 'NGVC', 'NCA', 'NLST', 'NEA', 'NEWP', 'NML', 'NGE', 'NHC']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+96 Failed downloads:
+['NRZ', 'NWPX', 'NWBO', 'NSH', 'NS', 'OCFC', 'NSTG', 'NVEE', 'NRK', 'NSM', 'NVDA', 'NSIT', 'OAKS', 'NWS', 'NSSC', 'NSC', 'NYMX', 'NYNY', 'NPK', 'NSPR', 'NXST', 'NTK', 'NRF', 'NWN', 'NVGS', 'NVR', 'OC', 'NWLI', 'NXJ', 'NWE', 'NR', 'NWY', 'NU', 'NPTN', 'NXTD', 'NUTR', 'NSR', 'NYMT', 'NRT', 'NVMI', 'O', 'NVFY', 'OBCI', 'NSP', 'NRIM', 'NXR', 'NTGR', 'OCIP', 'NYLD', 'NVCN', 'NVG', 'NZF', 'OAK', 'NXQ', 'NTIC', 'NVEC', 'NTES', 'NYT', 'NUVA', 'NPV', 'NYRT', 'NWHM', 'NVGN', 'NRG', 'NTIP', 'NXP', 'NYCB', 'NTLS', 'NTN', 'NUAN', 'NVRO', 'NWBI', 'NSAM', 'NTI', 'NSEC', 'OCC', 'NPSP', 'NTAP', 'NTRS', 'NRO', 'NVO', 'NPO', 'NTWK', 'OAS', 'NWFL', 'NXPI', 'NTP', 'NTT', 'NTG', 'NSPH', 'NXTM', 'NURO', 'OB', 'NVDQ', 'NRX', 'NWSA']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+98 Failed downloads:
+['OIIM', 'OFLX', 'OLN', 'ONTX', 'OMED', 'OHI', 'OPB', 'OLP', 'OTIV', 'OGE', 'OSUR', 'OCLR', 'ODP', 'OESX', 'ORI', 'ORBK', 'OKE', 'OKS', 'OFIX', 'OGS', 'ONB', 'OMER', 'OSBC', 'ORN', 'OFC', 'OCLS', 'OCIR', 'ORBC', 'ORAN', 'OMCL', 'OPY', 'OKSB', 'OUTR', 'OMI', 'OIH', 'ONCY', 'OSN', 'OREX', 'OTEL', 'OMAM', 'ORPN', 'ONVO', 'ONG', 'OTEX', 'OGXI', 'OHAI', 'OLO', 'OFS', 'ONP', 'ORIG', 'ORRF', 'OTIC', 'OPWR', 'OCRX', 'OSK', 'ONEK', 'ORLY', 'OIBR', 'ONVI', 'ONTY', 'OPTT', 'OSIS', 'OSIR', 'ONEF', 'OIS', 'OMN', 'OSHC', 'OCN', 'OME', 'ORIT', 'OLED', 'OPHC', 'OVTI', 'OMC', 'OEC', 'OPXA', 'OMAB', 'ONE', 'ODC', 'OGEN', 'OMG', 'OPOF', 'OHGI', 'OPK', 'OCUL', 'OCR', 'OSTK', 'OILT', 'OI', 'ONNN', 'OMEX', 'OVBC', 'ORM', 'OFG', 'ORCL', 'OHRP', 'ORB', 'OPHT']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+100 Failed downloads:
+['OWW', 'PARR', 'PB', 'OXM', 'PBF', 'PAA', 'PCTY', 'PED', 'PESI', 'PEIX', 'OXLC', 'PAAS', 'PBPB', 'PAM', 'PBI', 'PBS', 'PDCO', 'PAH', 'PERI', 'PCQ', 'OXBR', 'PCP', 'PCMI', 'PCLN', 'PDS', 'PAGP', 'PCYC', 'PDT', 'PENX', 'PANL', 'PDFS', 'PANW', 'PBH', 'PAYX', 'PER', 'PACB', 'PCOM', 'P', 'PEI', 'PCYO', 'PE', 'PAHC', 'PCH', 'PENN', 'OXFD', 'PEBK', 'PEGI', 'PBR', 'PES', 'PCL', 'PDCE', 'PEJ', 'PBIB', 'PBT', 'PCTI', 'OXY', 'PAI', 'PBY', 'PETM', 'OZRK', 'PAR', 'PAYC', 'PCYG', 'PEO', 'PBA', 'PBCT', 'PBR-A', 'PERY', 'PBFX', 'OZM', 'PACW', 'PAG', 'PERF', 'PACD', 'PAL', 'PEBO', 'PATK', 'PCY', 'PALL', 'PBMD', 'PAY', 'PEP', 'PBW', 'PDEX', 'PBD', 'PCEF', 'PDLI', 'PBIP', 'PETS', 'PEG', 'PBJ', 'PCRX', 'PEK', 'PCM', 'PCG', 'PBM', 'PBYI', 'PBHC', 'PDII', 'PDP']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+99 Failed downloads:
+['PHT', 'PF', 'PFPT', 'PID', 'PKB', 'PLNR', 'PLUG', 'PLW', 'PHM', 'PKX', 'PLTM', 'PFSI', 'PII', 'PKE', 'PIM', 'PHI', 'PFBC', 'PFL', 'PIP', 'PFD', 'PETX', 'PFO', 'PFS', 'PJP', 'PHIIK', 'PLM', 'PKY', 'PGJ', 'PKD', 'PLAB', 'PFBI', 'PLT', 'PHK', 'PHH', 'PMD', 'PGI', 'PGAL', 'PLUS', 'PFNX', 'PGEM', 'PGP', 'PLKI', 'PGZ', 'PLOW', 'PICO', 'PKG', 'PGHY', 'PGM', 'PMBC', 'PIE', 'PEY', 'PHII', 'PIH', 'PLPM', 'PFMT', 'PLCM', 'PHX', 'PFIE', 'PHO', 'PLCE', 'PKOH', 'PGF', 'PJC', 'PH', 'PFLT', 'PME', 'PMFG', 'PHF', 'PGN', 'PINC', 'PIR', 'PLAY', 'PMF', 'PHDG', 'PGD', 'PKW', 'PLPC', 'PLND', 'PGR', 'PGNX', 'PGX', 'PLX', 'PFI', 'PGTI', 'PKI', 'PLBC', 'PGC', 'PFE', 'PFF', 'PLXS', 'PHG', 'PHB', 'PKBK', 'PHMD', 'PMCS', 'PG', 'PGRE', 'PFSW', 'PMC']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+99 Failed downloads:
+['PPR', 'PSUN', 'PPH', 'PPS', 'PNRA', 'POL', 'PMR', 'PMO', 'PNX', 'PSA', 'PRTS', 'PML', 'PSR', 'PRF', 'PRCP', 'PNQI', 'PRMW', 'PSEM', 'PMX', 'PMM', 'POWI', 'PSAU', 'PSTI', 'PPO', 'PNM', 'PSCH', 'PPL', 'PNK', 'PNRG', 'PNR', 'PRIM', 'PSG', 'PRFT', 'PSIX', 'POST', 'PPBI', 'PRKR', 'PRGO', 'PPG', 'PSTB', 'PSEC', 'PNFP', 'PPSI', 'PSP', 'PRPH', 'POT', 'PSCI', 'PROV', 'PNC', 'PRO', 'PNBK', 'POR', 'PRB', 'PRTK', 'PRAN', 'PRTO', 'PRSC', 'PPP', 'PODD', 'PSCE', 'POM', 'PRU', 'PRGN', 'PRAA', 'PNTR', 'PSCC', 'PPHM', 'PSCF', 'PRGS', 'PPT', 'PRQR', 'PRXL', 'PNF', 'PSO', 'PSTR', 'POWL', 'PMT', 'PPLT', 'PPC', 'POPE', 'PSCU', 'PNNT', 'PRLS', 'POZN', 'PRK', 'PRXI', 'PQ', 'PSDV', 'PRGX', 'PSXP', 'PRE', 'PSLV', 'PRAH', 'PRLB', 'PRI', 'PNI', 'PPA', 'PRSS', 'POOL']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+100 Failed downloads:
+['QLTC', 'PVG', 'QCOM', 'RBC', 'QSR', 'R', 'QKOR', 'RAS', 'PWRD', 'QIWI', 'PTP', 'QTS', 'PWE', 'PXE', 'QBAK', 'PZC', 'QAT', 'PXJ', 'PTM', 'PT', 'QLYS', 'QUMU', 'QLD', 'PZG', 'RAI', 'RBA', 'QAUS', 'PWOD', 'QKLS', 'QAI', 'QEP', 'QTM', 'QLTI', 'PXQ', 'PTLA', 'QTWO', 'QLIK', 'PZN', 'PTR', 'QID', 'PVA', 'PVCT', 'QUNR', 'PTSI', 'QVCA', 'PTIE', 'QLTY', 'RAND', 'RADA', 'PTCT', 'PXD', 'RALY', 'PUK', 'QRHC', 'PWR', 'QDEU', 'QUIK', 'RAIL', 'PTN', 'Q', 'QEPM', 'PWV', 'RAVN', 'QIHU', 'PVH', 'QADA', 'PVTB', 'QVAL', 'RAD', 'PW', 'QGEN', 'PZE', 'PTEN', 'QTWW', 'QRVO', 'QUAL', 'PVI', 'PTNR', 'QUAD', 'PTX', 'PZA', 'QQQ', 'PTRY', 'RAX', 'PTC', 'QURE', 'QESP', 'RARE', 'PZZA', 'QCAN', 'QTNT', 'QJPN', 'QGBR', 'RATE', 'PTBI', 'QQXT', 'RAVE', 'QCLN', 'QSII', 'QLGC']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+$REPH: possibly delisted; no timezone found
+
+98 Failed downloads:
+['RGLS', 'RESI', 'REED', 'RGA', 'RFP', 'RIGL', 'REM', 'RGCO', 'RENT', 'RCON', 'RDUS', 'RIO', 'RH', 'RCMT', 'RIT', 'REV', 'RJF', 'REIS', 'RL', 'RDI', 'RF', 'RGP', 'RELL', 'RDC', 'REI', 'RDCM', 'RJI', 'RELV', 'REMY', 'REG', 'RCL', 'RCKY', 'RHI', 'RE', 'RIBT', 'RDN', 'RCI', 'RGSE', 'RES', 'REX', 'RGDO', 'RLGY', 'RBL', 'RIOM', 'RGI', 'RCPT', 'RDY', 'RKT', 'REXX', 'RDNT', 'RBS', 'RLD', 'RJA', 'RHS', 'RGEN', 'RJET', 'RICE', 'RCD', 'RCII', 'RJN', 'RGS', 'REXR', 'RGR', 'REMX', 'RIGP', 'RDS-A', 'RFIL', 'REET', 'RBCN', 'RDIV', 'RJZ', 'RGDX', 'RGLD', 'RENN', 'RCG', 'RKUS', 'REFR', 'RLGT', 'REXI', 'RBY', 'RESN', 'REW', 'RHT', 'REGN', 'REN', 'RIG', 'RIC', 'RCAP', 'REGI', 'RDEN', 'RDWR', 'REE', 'RDHL', 'RECN', 'RBCAA', 'RHP', 'RICK']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['REPH']: possibly delisted; no timezone found
+
+100 Failed downloads:
+['RNF', 'RSG', 'RWJ', 'RLH', 'RSPP', 'RVLT', 'RLOG', 'RLJE', 'RNN', 'RNG', 'RTIX', 'ROVI', 'RUBI', 'RYE', 'RTK', 'RXII', 'RPRX', 'RT', 'RUSL', 'RWW', 'RUK', 'RTI', 'RNWK', 'RMTI', 'RWV', 'RTRX', 'ROLL', 'RSH', 'RRC', 'RYAAY', 'RWC', 'RMP', 'RNA', 'RVNU', 'RXD', 'ROYL', 'ROL', 'RLOC', 'RVT', 'RRTS', 'RSYS', 'RNDY', 'RWT', 'RTEC', 'RYAM', 'RWR', 'RWM', 'RPAI', 'ROK', 'RNR', 'RSE', 'RLYP', 'RRD', 'RPM', 'RSO', 'ROSE', 'ROX', 'RODI', 'RUSHA', 'RSTI', 'RTH', 'ROOF', 'RNST', 'RUTH', 'RWLK', 'ROG', 'RUSHB', 'ROC', 'RLI', 'RVP', 'RUSS', 'RSP', 'RMGN', 'RRGB', 'ROIAK', 'RTM', 'RSXJ', 'RPTP', 'ROCK', 'RYI', 'RXDX', 'RWX', 'RMAX', 'ROP', 'RMCF', 'RMD', 'RSX', 'RM', 'RST', 'RRST', 'ROLA', 'RVBD', 'RP', 'RNET', 'RVNC', 'RXL', 'ROIC', 'RVSB', 'RMBS', 'RLJ']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+98 Failed downloads:
+['SAEX', 'SCL', 'SBUX', 'SCIF', 'SCO', 'SCVL', 'SALM', 'SAM', 'SBND', 'SF', 'SDPI', 'SFLA', 'SCTY', 'SCM', 'SCYX', 'SCSC', 'SCHC', 'SAL', 'SC', 'SBGI', 'SEM', 'SDRL', 'SEE', 'SCLN', 'SERV', 'SEED', 'SAR', 'SAIC', 'SAN', 'SBR', 'RYT', 'SCSS', 'SCAI', 'SAGE', 'SEIC', 'S', 'SFE', 'SCHB', 'SAPE', 'SBGL', 'SCHM', 'SCOK', 'SBI', 'SBW', 'SCS', 'SCHL', 'SBB', 'SBV', 'SEV', 'SCC', 'SCHN', 'SBNY', 'SEB', 'SFG', 'SALT', 'SDP', 'SCHP', 'SCHD', 'SBLK', 'SA', 'SDOG', 'SDR', 'SDLP', 'SCJ', 'RYU', 'SAGG', 'SBY', 'SEMG', 'SD', 'SFBS', 'SDOW', 'SFL', 'SEAC', 'SDY', 'RYL', 'SFBC', 'SAVE', 'SDYL', 'SAAS', 'SABR', 'SBBX', 'SAIA', 'SAFM', 'SDT', 'SCCO', 'SAMG', 'SBAC', 'SENEA', 'SBSA', 'SCHH', 'SANW', 'SCG', 'SATS', 'SB', 'SANM', 'SCPB', 'SCMP', 'SCHF']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+$SGAR: possibly delisted; no timezone found
+
+97 Failed downloads:
+['SLW', 'SGNT', 'SKY', 'SFXE', 'SGC', 'SGRP', 'SKF', 'SKOR', 'SJI', 'SJW', 'SIEN', 'SLCT', 'SGB', 'SLH', 'SHG', 'SLV', 'SGYP', 'SIFY', 'SLVP', 'SGMA', 'SHOR', 'SID', 'SHOS', 'SKIS', 'SKT', 'SGOC', 'SLXP', 'SKYS', 'SHLX', 'SKUL', 'SLB', 'SGOL', 'SIMO', 'SIGI', 'SKYW', 'SJR', 'SGMO', 'SM', 'SGU', 'SLTC', 'SIVR', 'SIVB', 'SGM', 'SIF', 'SGF', 'SGEN', 'SIJ', 'SGA', 'SFS', 'SGBK', 'SIAL', 'SIR', 'SFLY', 'SHW', 'SLX', 'SILC', 'SLF', 'SIMG', 'SIGM', 'SH', 'SINO', 'SFUN', 'SIX', 'SGNL', 'SGMS', 'SIFI', 'SLM', 'SHI', 'SHLO', 'SINA', 'SKBI', 'SLP', 'SIL', 'SHY', 'SLGN', 'SJT', 'SJM', 'SHOO', 'SKM', 'SIRO', 'SIG', 'SGY', 'SKX', 'SFNC', 'SFY', 'SHIP', 'SIRI', 'SJNK', 'SKH', 'SIEB', 'SHLD', 'SGG', 'SIM', 'SLCA', 'SHPG', 'SHO']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['SGAR']: possibly delisted; no timezone found
+
+99 Failed downloads:
+['SPP', 'SON', 'SPNC', 'SMPL', 'SNV', 'SMRT', 'SNY', 'SQNM', 'SNPS', 'SPNS', 'SOXS', 'SMFG', 'SOFO', 'SPRO', 'SNI', 'SPWR', 'SPWH', 'SOHO', 'SMTX', 'SNCR', 'SRDX', 'SPOK', 'SMTP', 'SNDK', 'SPKE', 'SPF', 'SPR', 'SMMF', 'SRC', 'SRCE', 'SOL', 'SN', 'SMG', 'SONC', 'SNTA', 'SNBC', 'SQNS', 'SODA', 'SPHB', 'SMLV', 'SORL', 'SMLL', 'SP', 'SPB', 'SOXX', 'SPIL', 'SPUU', 'SMLP', 'SO', 'SPAN', 'SPH', 'SPFF', 'SR', 'SQM', 'SQBK', 'SPPP', 'SPLX', 'SOR', 'SPPR', 'SPG', 'SMI', 'SPEX', 'SPW', 'SOXL', 'SQI', 'SQBG', 'SNN', 'SPCB', 'SMN', 'SNSS', 'SMH', 'SRE', 'SPHS', 'SPAR', 'SPA', 'SPTN', 'SNP', 'SNH', 'SPLP', 'SMP', 'SNAK', 'SRCL', 'SMBC', 'SNR', 'SMED', 'SNOW', 'SQQQ', 'SMSI', 'SNX', 'SPLS', 'SPLK', 'SPRT', 'SOHU', 'SMB', 'SOCL', 'SNFCA', 'SNLN', 'SMK', 'SPU']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+$STMP: possibly delisted; no timezone found
+
+99 Failed downloads:
+['SSFN', 'SSS', 'STML', 'STRA', 'STRZA', 'SRNE', 'STRM', 'SSNI', 'STX', 'SVU', 'SUTR', 'SSI', 'SYA', 'SUP', 'STPP', 'STAY', 'STXS', 'SSN', 'STR', 'STBZ', 'SWZ', 'STNR', 'STKL', 'SXE', 'STBA', 'SYE', 'SSTK', 'SWN', 'SXI', 'SSL', 'SXCP', 'SYBT', 'SVA', 'SSD', 'STC', 'STZ', 'STOR', 'SVXY', 'SUNE', 'STRS', 'SVVC', 'STE', 'SUNS', 'SSH', 'STCK', 'SYKE', 'SUSQ', 'STLD', 'SWK', 'SSP', 'SSB', 'SWY', 'SVLC', 'SURG', 'STON', 'SSY', 'STFC', 'SRT', 'STAR', 'SRTY', 'SWI', 'SUI', 'SYK', 'STL', 'SRS', 'SWX', 'SXC', 'SUBK', 'SWSH', 'SUPN', 'SUN', 'STAA', 'STO', 'STM', 'SWM', 'SWIR', 'STPZ', 'STAG', 'SRLP', 'STRT', 'SVM', 'SWHC', 'STEM', 'SSW', 'STJ', 'SU', 'STNG', 'SSE', 'ST', 'SSRI', 'SSYS', 'STRL', 'SREV', 'STWD', 'STS', 'SRI', 'STLY', 'STI']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['STMP']: possibly delisted; no timezone found
+$SYRG: possibly delisted; no timezone found
+
+99 Failed downloads:
+['SYNT', 'TAO', 'TAX', 'TCRD', 'TCX', 'TGP', 'TBF', 'SYNL', 'TBT', 'TGEN', 'SYNC', 'TBAR', 'TCBK', 'TFLO', 'TCP', 'TEAR', 'TAST', 'TAN', 'TERP', 'TC', 'TEX', 'TAXI', 'TACT', 'TECD', 'TD', 'TBZ', 'TEP', 'TEDU', 'TCS', 'TBK', 'TDY', 'TAGS', 'TDS', 'TEO', 'TCAP', 'TAC', 'TAP', 'SYUT', 'SYMC', 'TBBK', 'TDC', 'TASR', 'TAIT', 'SYPR', 'TDW', 'TDTF', 'SZK', 'TAL', 'TGD', 'SYRX', 'TCI', 'TEU', 'TFM', 'TFSL', 'SYNA', 'TAYD', 'TEG', 'TAHO', 'TEN', 'SYMX', 'TAT', 'SYLD', 'TCFC', 'TARO', 'TBIO', 'TDIV', 'TCO', 'TECL', 'SYTL', 'TENX', 'TBNK', 'TCPC', 'TEF', 'TGH', 'SZO', 'SYY', 'TESO', 'SZYM', 'TGC', 'TAI', 'TECH', 'TCK', 'TE', 'TGS', 'TAOM', 'TFX', 'TEL', 'TESS', 'SYT', 'TA', 'TCCO', 'TECS', 'TBPH', 'TENZ', 'TEVA', 'TGE', 'TDTT', 'SYX']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['SYRG']: possibly delisted; no timezone found
+Crumb fetch rate-limited (HTTP 429), continuing without crumb
+
+100 Failed downloads:
+['TPS', 'TMV', 'TRMB', 'THS', 'TMK', 'TGTX', 'TRLA', 'THFF', 'TIP', 'THM', 'TREC', 'TMHC', 'THHY', 'TI', 'TPRE', 'TICC', 'TINY', 'TGT', 'TRCB', 'TPVG', 'TNP', 'TRIP', 'TLOG', 'TLR', 'TRCO', 'TREX', 'TRF', 'TOL', 'TISA', 'TIPZ', 'TNET', 'TIK', 'TNA', 'TMO', 'THR', 'TLM', 'TPUB', 'TREE', 'TRC', 'TKR', 'TIF', 'TMUS', 'TNGO', 'TOUR', 'TRMK', 'TRK', 'THRX', 'TNH', 'TIPT', 'TORM', 'TPLM', 'TLYS', 'TRIV', 'TPX', 'TNDM', 'TIPX', 'TIME', 'TRIL', 'TLMR', 'TRGP', 'TR', 'TOO', 'TOF', 'THC', 'TNAV', 'TOPS', 'TJX', 'THRM', 'TOWR', 'TMH', 'TM', 'TNXP', 'TLF', 'TOT', 'TPH', 'TMF', 'TLT', 'TPL', 'TNC', 'TOWN', 'TKAI', 'TKC', 'TIGR', 'TMP', 'THOR', 'TRCH', 'TQQQ', 'TPC', 'TRI', 'TRAK', 'TLLP', 'TRGT', 'TITN', 'TISI', 'TIVO', 'TNK', 'TLK', 'THG', 'TKMR', 'TLP']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+98 Failed downloads:
+['TTP', 'TW', 'TSBK', 'UA', 'TRND', 'TTC', 'TRNX', 'TS', 'UBA', 'UACL', 'TRNS', 'TXT', 'TXTR', 'TSO', 'TTGT', 'TTMI', 'TRS', 'TUR', 'TTM', 'TXRH', 'TRUP', 'TWM', 'TSEM', 'TRP', 'TTEC', 'TWOU', 'TTOO', 'TWIN', 'TRNO', 'TRST', 'TXN', 'TRR', 'TYC', 'TSLX', 'TRV', 'TTT', 'TRX', 'UAN', 'TSRA', 'TRQ', 'TUES', 'TRXC', 'TWER', 'UBFO', 'TTHI', 'TROW', 'TVPT', 'TSQ', 'TSLF', 'TVIX', 'TST', 'TYG', 'TUZ', 'TRMR', 'TYBS', 'TYO', 'TSS', 'TSC', 'TSLA', 'TWMC', 'UAL', 'TRUE', 'TTEK', 'TYL', 'TVIZ', 'UAG', 'TSM', 'TXMD', 'TRT', 'TROV', 'TSU', 'TYNS', 'TTFS', 'TWO', 'UAM', 'UBCP', 'TSRE', 'TSYS', 'TU', 'TSRI', 'TRN', 'TUP', 'TSN', 'TRW', 'TTF', 'TWC', 'TTS', 'TTPH', 'TWX', 'TYPE', 'TUBE', 'TZA', 'TSL', 'TSCO', 'TSRO', 'TWOK', 'TZOO', 'TV']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+98 Failed downloads:
+['UPIP', 'USNA', 'UL', 'UFPI', 'UBN', 'UFI', 'UBS', 'UBG', 'USAK', 'URZ', 'UPL', 'UCBA', 'URI', 'UFCS', 'UTMD', 'URG', 'UDN', 'ULTA', 'UBIC', 'USB', 'UCTT', 'UNH', 'UBSH', 'USAT', 'UIS', 'UNM', 'USDP', 'UGAZ', 'UHN', 'UDR', 'USFR', 'UHT', 'UMPQ', 'UDOW', 'UGL', 'UNTY', 'UHS', 'UTIW', 'UMBF', 'UBNK', 'UGI', 'UBP', 'UEPS', 'UIHC', 'UCI', 'UCP', 'USL', 'USEG', 'UIL', 'UNB', 'UCO', 'UTSI', 'UCFC', 'URA', 'USD', 'USPH', 'UTI', 'UGP', 'UEC', 'UBSI', 'UFPT', 'UVSP', 'UVE', 'ULTR', 'USCI', 'ULBI', 'USAG', 'UTHR', 'UNAM', 'UCD', 'USDU', 'UPLD', 'UNFI', 'USAP', 'UEIC', 'USG', 'UDNT', 'URBN', 'USAC', 'UDF', 'UTEK', 'UJB', 'USM', 'UNIS', 'UNXL', 'USLM', 'UBT', 'UUPT', 'URR', 'UFS', 'UG', 'USCR', 'UCBI', 'ULTI', 'UTL', 'UUU', 'USTR', 'UNL']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+88 Failed downloads:
+['VLP', 'VCF', 'VOXX', 'VFL', 'VNQ', 'VIAS', 'VIS', 'VAR', 'VCYT', 'VOD', 'VMI', 'VGI', 'VRP', 'VGK', 'VB', 'VALE', 'VC', 'VII', 'VEEV', 'VGT', 'VG', 'VNM', 'VGIT', 'VNOM', 'UWM', 'VCEL', 'UYM', 'VIP', 'VMW', 'VOYA', 'VONG', 'VBLT', 'UWTI', 'VRNG', 'VDSI', 'VLTC', 'VPU', 'VIVO', 'VMC', 'VAW', 'VGM', 'VIAB', 'VMEM', 'VGR', 'VRML', 'VOO', 'VGZ', 'VJET', 'VAC', 'VRNT', 'VNDA', 'VNTV', 'VECO', 'VHT', 'VBF', 'VCRA', 'VDE', 'VBIV', 'VALU', 'VMO', 'VAL', 'VKQ', 'VLGEA', 'VEA', 'VIMC', 'VIIX', 'VLO', 'VFH', 'VICL', 'VLCCF', 'UYG', 'VHC', 'VEGI', 'VLY', 'VDC', 'VIA', 'UWN', 'VONV', 'VNO', 'VOLC', 'VISI', 'VONE', 'VIRC', 'VBTX', 'VNET', 'VA', 'VRA', 'VET']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+$WAC: possibly delisted; no timezone found
+
+98 Failed downloads:
+['WIBC', 'WFT', 'WLT', 'WGO', 'WAT', 'WM', 'VVI', 'WEET', 'VSH', 'VTAE', 'WAFD', 'WG', 'WGL', 'WGP', 'WBC', 'WAIR', 'WLDN', 'WHLR', 'WBK', 'WHR', 'WHLM', 'VTL', 'VSAR', 'VYM', 'WCG', 'VVC', 'VSTM', 'VTSS', 'VRTS', 'WLL', 'VSLR', 'WITE', 'WCN', 'WEBK', 'WDAY', 'WBS', 'WILN', 'WLB', 'WATT', 'WAL', 'VXZ', 'WDC', 'WILC', 'VRTU', 'VTV', 'VUG', 'VXX', 'WLFC', 'WEX', 'WAB', 'WEC', 'VTI', 'WBMD', 'VTWO', 'VTR', 'VRSN', 'VRSK', 'WDFC', 'WHF', 'WIX', 'VTTI', 'WCC', 'VRS', 'VSR', 'VTG', 'WDTI', 'WF', 'WERN', 'WGBS', 'WD', 'WBAI', 'WIFI', 'WFBI', 'WIRE', 'WLH', 'WDR', 'WB', 'WEYS', 'WBA', 'VSAT', 'VSEC', 'VVUS', 'VRTV', 'VRTX', 'WEN', 'WIN', 'VSI', 'WFC', 'WAGE', 'WLK', 'VWO', 'WFM', 'WFD', 'WAVX', 'WINA', 'WABC', 'WIT']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+['WAC']: possibly delisted; no timezone found
+
+100 Failed downloads:
+['WNS', 'WPPGY', 'XNCR', 'XLI', 'WSO', 'XIV', 'XCRA', 'XL', 'WPX', 'XLS', 'XONE', 'WSBF', 'XES', 'WSTC', 'XOOM', 'WRB', 'WTS', 'WMC', 'XLU', 'WTW', 'WOR', 'WSTG', 'XEC', 'X', 'XEL', 'WSBC', 'WNC', 'XLF', 'WNRL', 'WTR', 'WWW', 'WYY', 'XON', 'XHS', 'WSR', 'XOMA', 'WMB', 'WVVI', 'WPT', 'WTFC', 'WPG', 'WPP', 'XRS', 'XLV', 'XBI', 'WPC', 'WRES', 'XOP', 'XLG', 'XGTI', 'XLP', 'XRM', 'WSFS', 'XENT', 'WU', 'XRA', 'WPS', 'WTSL', 'WOOD', 'WYNN', 'WWD', 'XENE', 'XLE', 'WUBA', 'XLK', 'WSCI', 'XCO', 'XOXO', 'WTM', 'WPRT', 'WRLD', 'XMPT', 'WMAR', 'WMLP', 'WSTL', 'WST', 'XRT', 'XNY', 'WSM', 'XLY', 'XOVR', 'WPZ', 'WYN', 'WR', 'WPCS', 'WNR', 'WMS', 'XOM', 'WRE', 'XPLR', 'WSH', 'XPO', 'XPP', 'WWAV', 'XME', 'XLRN', 'XLB', 'XNET', 'WMK', 'WMGI']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+
+56 Failed downloads:
+['ZSPH', 'ZAGG', 'ZU', 'YUME', 'ZSL', 'ZAYO', 'ZEUS', 'ZAZA', 'XXV', 'ZION', 'XTLB', 'ZNGA', 'ZX', 'YHOO', 'ZUMZ', 'ZEN', 'YY', 'XSW', 'YDLE', 'YXI', 'YNDX', 'ZGNX', 'Y', 'ZIXI', 'YELP', 'YINN', 'YAO', 'ZBB', 'ZPIN', 'ZOES', 'ZTS', 'YUM', 'YZC', 'YOKU', 'ZBRA', 'YRCW', 'ZINC', 'XRX', 'ZLTQ', 'YGE', 'ZN', 'XVZ', 'XSD', 'XUE', 'YANG', 'XYL', 'ZMH', 'XVIX', 'XTN', 'YOD', 'ZIOP', 'YCS', 'YUMA', 'ZQK', 'XXII', 'ZFGN']: YFRateLimitError('Too Many Requests. Rate limited. Try after a while.')
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/headline_test.py:53: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  hit = title.str.contains(rx).to_numpy() & m
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/headline_test.py:53: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  hit = title.str.contains(rx).to_numpy() & m
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/headline_test.py:53: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  hit = title.str.contains(rx).to_numpy() & m
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/headline_test.py:53: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  hit = title.str.contains(rx).to_numpy() & m
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/headline_test.py:53: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  hit = title.str.contains(rx).to_numpy() & m
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/headline_test.py:53: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  hit = title.str.contains(rx).to_numpy() & m
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/headline_test.py:53: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  hit = title.str.contains(rx).to_numpy() & m
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/headline_test.py:53: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  hit = title.str.contains(rx).to_numpy() & m
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/headline_test.py:53: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  hit = title.str.contains(rx).to_numpy() & m
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/headline_test.py:53: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  hit = title.str.contains(rx).to_numpy() & m
+## Headline tests on companies outside the S&P 500, 2010-2019
+
+Tickers with at least 50 headlines: 5,356; with Yahoo prices: 670 (13%).
+Eligible company-days a year: about 92,365 (typical day: 392 companies; median dollar trading of those: $6.1m).
+456,546 headlines for these tickers. Share of eligible company-days with any headline: 17%.
+
+### A. News presence: sharp moves with and without news
+
+16,358 sharp moves; 52% had news that day.
+
+| Group | Moves | Continuation over 5 days, bps | t |
+|---|---|---|---|
+| With news | 8,487 | -2 | -0.22 |
+| Without news | 7,871 | -5 | -0.62 |
+| With minus without | 1,809 days | +4 | 0.32 |
+
+2010-14: -10 bps (t -0.52); 2015-19: +13 bps (t 0.83). Placebo: -4 bps (t -0.28). Test A: FAIL.
+
+### B. Under-reaction by type
+
+Share matched by each rule: earnings 21.1%, guidance 2.7%, analyst rating 7.1%, deal 2.3%, legal or regulatory 0.5%, management change 0.1%, payout raised 0.7%, payout cut 0.0%, debt raised 0.2%, shares issued 0.4%, rating cut 0.1%, rating raised 0.1%, finance chief leaving 0.0%.
+
+| Type | Events | News-day move, average size | Next 5 days | t | Next 20 days | t |
+|---|---|---|---|---|---|---|
+| earnings | 17,174 | 208 | -7 | -1.14 | -11 | -0.96 |
+| guidance | 4,899 | 281 | -1 | -0.14 | +17 | 0.95 |
+| analyst rating | 10,100 | 244 | +3 | 0.52 | +6 | 0.52 |
+| deal | 4,001 | 203 | +9 | 1.05 | +22 | 1.28 |
+| legal or regulatory | 1,001 | 216 | -16 | -0.93 | -54 | -2.04 |
+| management change | 162 | 221 | -94 | -3.06 | -190 | -3.36 |
+| payout raised | 1,299 | 173 | -23 | -1.88 | -43 | -1.69 |
+| payout cut | 57 | too few | | | | |
+| debt raised | 486 | 150 | +8 | 0.41 | -64 | -1.88 |
+| shares issued | 680 | 228 | -31 | -1.28 | -99 | -1.89 |
+| rating cut | 188 | 272 | -39 | -0.97 | -59 | -0.64 |
+| rating raised | 112 | 173 | -31 | -0.70 | +24 | 0.37 |
+| finance chief leaving | 114 | 197 | +50 | 1.11 | +80 | 1.03 |
+
+Surviving the luck check across types: management change.
+
+### C. Treasury hypotheses (direction set by the content)
+
+Return in the predicted direction, bps.
+
+| Hypothesis | Predicted | Events | News day | Next 5 days | t | Next 20 days | t | 2010-14 / 2015-19 (20 days) |
+|---|---|---|---|---|---|---|---|---|
+| payout cut | down | 57 | too few to test | | | | | |
+| shares issued | down | 680 | +49 | -35 | -1.28 | -107 | -2.08 | -27 / -96 |
+| rating cut | down | 188 | +73 | -65 | -2.10 | -39 | -0.56 | +26 / -162 |
+| finance chief leaving | down | 114 | +79 | +53 | 1.38 | +92 | 1.16 | +5 / +137 |
+| payout raised | up | 1,299 | +50 | +18 | 1.39 | +47 | 2.03 | +8 / +68 |
+| rating raised | up | 112 | +37 | +4 | 0.10 | +30 | 0.47 | -31 / +172 |
+
+Passing (t at or above 2.0, same sign in both halves, survives the luck check): none.
+
+### D. Tone (VADER)
+
+24,679 company-days with clearly positive or negative headlines. On the day: +21 bps in the direction of the tone. Next five days: +5 bps (t 1.36). FAIL.
+
+### Portfolios (each position at most 20% of capital)
+
+| Portfolio | Cost each way | Return a year | t | Sharpe (90% range) | Worst fall | Verdict |
+|---|---|---|---|---|---|---|
+| Fade moves without news | 30 bps | -35.4% | -10.31 | -3.26 (-3.78 to -2.74) | -97% | REJECT |
+| Fade moves without news | 10 bps | -10.8% | -3.18 | -1.01 (-1.53 to -0.49) | -71% | REJECT |
+| Follow moves with news | 30 bps | -33.4% | -8.40 | -2.66 (-3.18 to -2.14) | -97% | REJECT |
+| Follow moves with news | 10 bps | -8.9% | -2.26 | -0.72 (-1.24 to -0.20) | -64% | REJECT |
+| Follow tone | 30 bps | -33.0% | -18.81 | -5.95 (-6.47 to -5.43) | -96% | REJECT |
+| Follow tone | 10 bps | -9.3% | -5.28 | -1.67 (-2.19 to -1.15) | -61% | REJECT |
+| shares issued (sell) | 30 bps | -13.1% | -4.22 | -1.34 (-1.86 to -0.82) | -75% | REJECT |
+| shares issued (sell) | 10 bps | -7.6% | -2.48 | -0.78 (-1.30 to -0.26) | -57% | REJECT |
+| rating cut (sell) | 30 bps | -4.6% | -3.42 | -1.08 (-1.60 to -0.56) | -38% | REJECT |
+| rating cut (sell) | 10 bps | -3.2% | -2.35 | -0.74 (-1.27 to -0.22) | -29% | REJECT |
+| finance chief leaving (sell) | 30 bps | -0.6% | -0.50 | -0.16 (-0.68 to +0.36) | -16% | REJECT |
+| finance chief leaving (sell) | 10 bps | +0.4% | 0.32 | +0.10 (-0.42 to +0.62) | -12% | UNDETERMINED |
+| payout raised (buy) | 30 bps | -11.5% | -3.91 | -1.24 (-1.76 to -0.72) | -71% | REJECT |
+| payout raised (buy) | 10 bps | -1.3% | -0.44 | -0.14 (-0.66 to +0.38) | -31% | REJECT |
+| rating raised (buy) | 30 bps | -1.4% | -1.53 | -0.48 (-1.00 to +0.04) | -14% | REJECT |
+| rating raised (buy) | 10 bps | -0.5% | -0.52 | -0.17 (-0.69 to +0.36) | -8% | REJECT |
+
+Run time 4 minutes.
