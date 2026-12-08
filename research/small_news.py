@@ -43,7 +43,7 @@ def news_tickers(min_n=50):
     return sorted(k for k, v in cnt.items() if v >= min_n and k.replace(".", "").replace("-", "").isalnum() and len(k) <= 6)
 
 
-def prices(tickers):
+def prices(tickers, start="2009-01-01", end="2020-02-01"):
     """Batches of 25 with short pauses. Only tickers refused for rate limiting are retried (after a pause); tickers Yahoo reports as
     delisted or without data are not retried. Stops fetching after 100 minutes so the run cannot be killed mid-way."""
     import yfinance as yf
@@ -60,7 +60,7 @@ def prices(tickers):
         y = [t.replace(".", "-") for t in batch]
         ren = dict(zip(y, batch))
         try:
-            raw = yf.download(y, start="2009-01-01", end="2020-02-01", auto_adjust=True, progress=False, threads=True)
+            raw = yf.download(y, start=start, end=end, auto_adjust=True, progress=False, threads=True)
         except Exception:  # noqa: BLE001
             raw = None
         errs = dict(getattr(ysh, "_ERRORS", {}) or {})

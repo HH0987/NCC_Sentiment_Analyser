@@ -23,7 +23,10 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "smallnews" ]; then
+          if [ "$job" = "payoutholdout" ]; then
+            pip install -q huggingface_hub pyarrow
+            python research/payout_holdout.py 2>&1 | tee research/out/payout_holdout_log.txt
+          elif [ "$job" = "smallnews" ]; then
             pip install -q huggingface_hub pyarrow vaderSentiment
             python research/small_news.py 2>&1 | tee research/out/small_news_log.txt
           elif [ "$job" = "headlines" ]; then
