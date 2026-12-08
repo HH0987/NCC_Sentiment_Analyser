@@ -1,111 +1,117 @@
 """Describe the FNSPID news archive before any back-test (research/STOCKTAKE.md, first step). No data is stored in the repo.
+Full pass uses a Parquet copy of the headline file so that only the small columns are read; the original files are listed and sampled.
     python research/news_describe.py          (run on GitHub Actions)
 """
 import os
-import time
 
 import numpy as np
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out")
-REPO = "Zihan1004/FNSPID"
-BUDGET = 45 * 60
+REPO, MIRROR = "Zihan1004/FNSPID", "sabareesh88/FNSPID_external"
+L = []
+
+
+def save():
+    os.makedirs(OUT, exist_ok=True)
+    open(os.path.join(OUT, "news_archive.md"), "w").write("\n".join(L) + "\n")
 
 
 def find(cols, *names):
     low = {c.lower(): c for c in cols}
-    for n in names:
-        if n in low:
-            return low[n]
-    return None
+    return next((low[n] for n in names if n in low), None)
 
 
 def main():
-    from huggingface_hub import HfApi
-    t0 = time.time()
-    info = HfApi().dataset_info(REPO, files_metadata=True)
-    files = sorted(((s.rfilename, s.size or 0) for s in info.siblings), key=lambda x: x[0])
-    L = [f"## The FNSPID news archive ({REPO}), described {pd.Timestamp.now('UTC').date()}", "", "### Files", "", "| File | Size |", "|---|---|"]
+    from huggingface_hub import HfApi, hf_hub_download
+    import pyarrow.parquet as pq
+    api = HfApi()
+    L.extend([f"## The FNSPID news archive, described {pd.Timestamp.now('UTC').date()}", "", f"### Original files ({REPO})", "", "| File | Size |", "|---|---|"])
+    files = sorted(((s.rfilename, s.size or 0) for s in api.dataset_info(REPO, files_metadata=True).siblings))
     for f, sz in files:
         L.append(f"| {f} | {sz/1e9:.2f} GB |" if sz > 5e7 else f"| {f} | {sz/1e6:.1f} MB |")
-    os.makedirs(OUT, exist_ok=True)
-    open(os.path.join(OUT, "news_archive.md"), "w").write("\n".join(L) + "\n")
-    print("\n".join(L), flush=True)
+    save()
+    for f, sz in files:                                             # first rows of each original news file: columns and date format only
+        if not (f.lower().startswith("stock_news") and f.lower().endswith(".csv")):
+            continue
+        try:
+            h = pd.read_csv(f"https://huggingface.co/datasets/{REPO}/resolve/main/{f}", nrows=300, dtype=str, on_bad_lines="skip")
+            d = find(h.columns, "date", "datetime", "time")
+            x = find(h.columns, "article", "text", "content")
+            L.extend(["", f"{f}: columns {', '.join(h.columns)}. Date examples: {'; '.join(h[d].dropna().astype(str).head(3)) if d else 'none'}. "
+                      f"Rows with article text in the first 300: {h[x].notna().mean()*100:.0f}%." if x else f"{f}: columns {', '.join(h.columns)}."])
+        except Exception as e:  # noqa: BLE001
+            L.extend(["", f"{f}: could not read the first rows ({type(e).__name__})."])
+        save()
+    shards = sorted(s.rfilename for s in api.dataset_info(MIRROR).siblings if s.rfilename.endswith(".parquet"))
+    L.extend(["", f"### Full pass over the headline file (Parquet copy: {MIRROR}, {len(shards)} parts)", ""])
     sp = set(open(os.path.join(HERE, "spx_members_2010_on.txt")).read().split())
-    news = [(f, sz) for f, sz in files if f.lower().startswith("stock_news") and f.lower().endswith(".csv")]
-    for f, sz in sorted(news, key=lambda x: x[1]):
-        url = f"https://huggingface.co/datasets/{REPO}/resolve/main/{f}"
-        L += ["", f"### {f} ({sz/1e9:.2f} GB)", ""]
-        try:
-            head = pd.read_csv(url, nrows=2000, dtype=str, on_bad_lines="skip")
-        except Exception as e:  # noqa: BLE001
-            L.append(f"Could not read: {type(e).__name__}: {str(e)[:120]}")
-            continue
-        cols = list(head.columns)
-        dcol, tcol, hcol = find(cols, "date", "datetime", "time"), find(cols, "stock_symbol", "symbol", "ticker"), find(cols, "article_title", "title", "headline")
-        xcol, pcol, ucol = find(cols, "article", "text", "content"), find(cols, "publisher", "source"), find(cols, "url", "link")
-        L.append("Columns: " + ", ".join(cols))
-        L.append("Date examples: " + "; ".join(head[dcol].dropna().astype(str).head(3)) if dcol else "No date column found.")
-        if not (dcol and tcol and hcol):
-            continue
-        use = [c for c in (dcol, tcol, hcol, pcol, ucol) if c]
-        n = bad = dup = timed = dup_n = 0
-        has_text = head[xcol].notna().mean() if xcol else 0
-        per_year, tick_year, sp_days, pubs, seen, title_len = {}, {}, {}, {}, set(), []
-        complete = True
-        try:
-            for ch in pd.read_csv(url, chunksize=100_000, usecols=lambda c: c in use, dtype=str, on_bad_lines="skip"):   # article text is not read: too large
-                d = pd.to_datetime(ch[dcol], errors="coerce", utc=True)
-                bad += d.isna().sum()
-                ch = ch[d.notna()].assign(_d=d[d.notna()])
-                n += len(ch)
-                timed += ((ch._d.dt.hour != 0) | (ch._d.dt.minute != 0)).sum()
-                ch["_y"], ch["_day"] = ch._d.dt.year, ch._d.dt.strftime("%Y%m%d")
-                tk = ch[tcol].astype(str).str.upper()
-                key = pd.util.hash_pandas_object(tk + "|" + ch._day + "|" + ch[hcol].astype(str).str[:80], index=False)
-                key = key[key % 10 == 0]                               # a one-in-ten sample of items is enough to estimate repeats
-                isdup = key.isin(seen) | key.duplicated()
-                dup += isdup.sum()
-                dup_n += len(key)
-                seen.update(key[~isdup].tolist())
-                for y, g in ch.groupby("_y"):
-                    per_year[y] = per_year.get(y, 0) + len(g)
-                    tick_year.setdefault(y, set()).update(tk[g.index].unique())
-                    m = tk[g.index].isin(sp)
-                    sp_days.setdefault(y, set()).update((tk[g.index][m] + g._day[m]).unique())
-                if pcol:
-                    for k, v in ch[pcol].value_counts().head(30).items():
-                        pubs[k] = pubs.get(k, 0) + v
-                if len(title_len) < 20000:
-                    title_len += ch[hcol].astype(str).str.len().head(2000).tolist()
-                if time.time() - t0 > BUDGET:
-                    complete = False
-                    break
-        except Exception as e:  # noqa: BLE001
-            L.append(f"Stopped early: {type(e).__name__}: {str(e)[:120]}")
-            complete = False
-        if n == 0:
-            L.append("No dated rows read.")
-            continue
-        L += [f"Rows read: {n:,}{'' if complete else ' (partial: time budget reached, so yearly counts are incomplete)'}; rows with an unreadable date: {bad:,}.",
-              f"Items carrying a time of day: {timed/n*100:.0f}%. Repeats of the same ticker, day and headline: {dup/max(dup_n,1)*100:.0f}%.",
-              (f"Rows with article text (first 2,000 rows only): {has_text*100:.0f}%." if xcol else "No article-text column."),
-              f"Typical headline length: {int(np.median(title_len))} characters.", "",
-              "| Year | Items | Tickers | S&P members covered | Share of S&P member trading days with at least one item |", "|---|---|---|---|---|"]
-        for y in sorted(per_year):
-            spt = {k[:-8] for k in sp_days.get(y, ())}
-            share = len(sp_days.get(y, ())) / (max(len(spt), 1) * 252)
-            L.append(f"| {y} | {per_year[y]:,} | {len(tick_year[y]):,} | {len(spt)} | {min(share, 1)*100:.0f}% |")
-        if pubs:
-            L += ["", "Largest sources: " + ", ".join(f"{k} ({v:,})" for k, v in sorted(pubs.items(), key=lambda z: -z[1])[:8])]
-        open(os.path.join(OUT, "news_archive.md"), "w").write("\n".join(L) + "\n")
-        print("\n".join(L[-40:]), flush=True)
-    text = "\n".join(L)
-    os.makedirs(OUT, exist_ok=True)
-    open(os.path.join(OUT, "news_archive.md"), "w").write(text + "\n")
-    print(text)
+    n = bad = timed = 0
+    per_year, tick_year, days, nulls, rows_meta, tlen, dup, dupn, hours = {}, {}, [], {}, 0, [], 0, 0, {}
+    seen = set()
+    for sh in shards:
+        p = hf_hub_download(MIRROR, sh, repo_type="dataset")
+        pf = pq.ParquetFile(p)
+        cols = pf.schema_arrow.names
+        if not rows_meta:
+            L.append("Columns: " + ", ".join(cols))
+        for i in range(pf.metadata.num_row_groups):
+            rg = pf.metadata.row_group(i)
+            rows_meta += rg.num_rows
+            for j in range(rg.num_columns):
+                c = rg.column(j)
+                if c.statistics is not None and c.statistics.null_count is not None:
+                    nulls[c.path_in_schema] = nulls.get(c.path_in_schema, 0) + c.statistics.null_count
+        dcol, tcol, hcol = find(cols, "date"), find(cols, "stock_symbol", "symbol"), find(cols, "article_title", "title")
+        for b in pf.iter_batches(batch_size=500_000, columns=[dcol, tcol, hcol]):
+            ch = b.to_pandas()
+            if n == 0:
+                L.append("Date examples: " + "; ".join(ch[dcol].dropna().astype(str).head(3)))
+            d = pd.to_datetime(ch[dcol], errors="coerce", utc=True)
+            bad += int(d.isna().sum())
+            ch, d = ch[d.notna()], d[d.notna()]
+            n += len(ch)
+            has_time = (d.dt.hour != 0) | (d.dt.minute != 0)
+            timed += int(has_time.sum())
+            for hh, v in d[has_time].dt.hour.value_counts().items():
+                hours[hh] = hours.get(hh, 0) + int(v)
+            tk, day, yr = ch[tcol].astype(str).str.upper(), (d.dt.year * 10000 + d.dt.month * 100 + d.dt.day).astype("int32"), d.dt.year
+            key = pd.util.hash_pandas_object(tk + "|" + day.astype(str) + "|" + ch[hcol].astype(str).str[:80], index=False)
+            key = key[key % 10 == 0]
+            isdup = key.isin(seen) | key.duplicated()
+            dup, dupn = dup + int(isdup.sum()), dupn + len(key)
+            seen.update(key[~isdup].tolist())
+            for y, c in yr.value_counts().items():
+                per_year[y] = per_year.get(y, 0) + int(c)
+            for y, g in tk.groupby(yr):
+                tick_year.setdefault(y, set()).update(g.unique())
+            m = tk.isin(sp)
+            days.append(pd.DataFrame({"t": tk[m].to_numpy(), "d": day[m].to_numpy()}).drop_duplicates())
+            if len(tlen) < 20000:
+                tlen += ch[hcol].astype(str).str.len().head(3000).tolist()
+        os.remove(p)
+        L.append(f"(read {sh}: {n:,} rows so far)")
+        save()
+    D = pd.concat(days).drop_duplicates()
+    D["y"] = D.d // 10000
+    L[:] = [x for x in L if not x.startswith("(read ")]
+    L.extend([f"Rows: {rows_meta:,}; with a readable date: {n:,}; unreadable: {bad:,}.",
+              f"Items carrying a time of day: {timed/max(n,1)*100:.0f}%" + (" (most common hours, UTC: " + ", ".join(f"{h:02d}h {v/timed*100:.0f}%" for h, v in sorted(hours.items(), key=lambda z: -z[1])[:5]) + ")." if timed else "."),
+              f"Repeats of the same ticker, day and headline: {dup/max(dupn,1)*100:.0f}%. Typical headline length: {int(np.median(tlen))} characters.",
+              "Share of rows with a value, by column: " + ", ".join(f"{k} {100 - v/rows_meta*100:.0f}%" for k, v in nulls.items()), "",
+              "| Year | Items | Tickers | S&P members covered | Days with at least one item, per covered member | Share of their trading days |", "|---|---|---|---|---|---|"])
+    for y in sorted(per_year):
+        g = D[D.y == y]
+        k = g.t.nunique()
+        per = len(g) / max(k, 1)
+        L.append(f"| {y} | {per_year[y]:,} | {len(tick_year[y]):,} | {k} | {per:.0f} | {min(per/252, 1)*100:.0f}% |")
+    save()
+    print("\n".join(L))
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        save()
