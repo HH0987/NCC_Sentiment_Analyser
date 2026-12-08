@@ -68,3 +68,6 @@ UNDETERMINED with no data left is recorded as "not shown to work" and set aside.
 | Hidden assets (research capital) | 0.42 | 15 | +0.11 | -0.32 to +0.53 | UNDETERMINED |
 | Owner earnings | 0.24 | 15 | +0.06 | -0.36 to +0.49 | REJECT |
 | Borrowing with the direction of yields | -1.64 | 15 | -0.42 | -0.85 to +0.00 | REJECT |
+
+| Dislocation: fade no-news moves, 10 bps | -5.14 | 10 | -1.63 | -2.15 to -1.11 | REJECT |
+| Dislocation: follow news moves, 10 bps | -5.72 | 10 | -1.81 | -2.33 to -1.29 | REJECT |

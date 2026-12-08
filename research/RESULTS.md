@@ -773,3 +773,21 @@ Two news files: a headline file (5.7 GB, 13.1 million rows) and a larger file wi
 - A handful of rows have impossible dates (1914, 1969).
 Reading: usable for a headline-level test on 2010-2019 for large companies, with a time stamp on two thirds of items. Not usable before 2009. The larger file is needed for 2020-2023 and for anything that reads article text; it has not been described in full.
 Detail: research/out/news_archive.md.
+
+## The dislocation test with a news archive (PREREG33, run 8 Dec 2026)
+
+583 past or present S&P 500 members, 2010-2019, FNSPID headlines. 17,982 sharp moves (7.1 a trading day); 68% had news that day, against 28% of ordinary days.
+
+| Test | Result | Verdict |
+|---|---|---|
+| A. Continuation over five days, moves with news | -4 bps (t -0.94) | |
+| A. Continuation, moves without news | +3 bps (t 0.59) | |
+| A. With minus without | -12 bps (t -1.70); 2010-14 -12, 2015-19 -11 | FAIL (predicted positive) |
+| C. Placebo, news flags shuffled | -6 bps (t -0.89) | as expected |
+| B. Fade moves without news, 10 bps / 3 bps costs | -13.5% / -5.4% a year | REJECT |
+| B. Follow moves with news, 10 bps / 3 bps costs | -12.5% / -3.3% a year | REJECT |
+
+Reading: the news flag is informative about the move itself (sharp moves are 2.4 times as likely to have news), but not about what follows. After a sharp move in a large company there is neither continuation nor reversal, with or without news, at one day or five, for rises or falls, at thresholds of 2, 2.5 or 3. Both portfolios lose roughly what they pay in costs.
+One split (news counted only if timed) had too few cases to compute and is ignored.
+So the simplest form of the original design, whether there is news, does not work in large companies. What the text says is untested.
+Files: research/out/dislocation_news.md.
