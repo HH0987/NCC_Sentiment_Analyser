@@ -1,0 +1,1792 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+$AAWW: possibly delisted; no timezone found
+$ABIO: possibly delisted; no timezone found
+$AAN: possibly delisted; no timezone found
+$ABMD: possibly delisted; no timezone found
+$ABC: possibly delisted; no timezone found
+$ABB: possibly delisted; no timezone found
+$AAMC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['AAME', 'ABEV', 'ABBV', 'ABCB', 'AA', 'ABG', 'AAXJ', 'ABEO', 'AAT', 'AACG', 'AAP', 'A', 'AAOI', 'AAON', 'AB', 'ABM', 'AAL', 'AAPL']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['AAWW', 'ABIO', 'AAN', 'ABMD', 'ABC', 'ABB', 'AAMC']: possibly delisted; no timezone found
+$ACHN: possibly delisted; no timezone found
+$ACC: possibly delisted; no timezone found
+$AC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['ACA', 'ACN', 'ACM', 'ACGL', 'ACES', 'ACCO', 'ACHC', 'ACIU', 'ABUS', 'ACOR', 'ACAD', 'ACNB', 'ACI', 'ACEL', 'ACLS', 'ABT', 'ACGLO', 'ACB', 'ABR', 'ACMR', 'ACH', 'ACIW']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ACHN', 'ACC', 'AC']: possibly delisted; no timezone found
+$ADES: possibly delisted; no timezone found
+$ACY: possibly delisted; no timezone found
+$ADMS: possibly delisted; no timezone found
+$ADMP: possibly delisted; no timezone found
+$ACRX: possibly delisted; no timezone found
+$ACST: possibly delisted; no timezone found
+$ADS: possibly delisted; no timezone found
+
+25 Failed downloads:
+['ACRE', 'ACWI', 'ADBE', 'ADAP', 'ADNT', 'ADI', 'ADIL', 'ACT', 'ADCT', 'ADM', 'ACTG', 'ACWV', 'ACP', 'ADP', 'ADMA', 'ACWX', 'ADC', 'ADPT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ADES', 'ACY', 'ADMS', 'ADMP', 'ACRX', 'ACST', 'ADS']: possibly delisted; no timezone found
+$AEY: possibly delisted; no timezone found
+$AEL: possibly delisted; no timezone found
+$AEGN: possibly delisted; no timezone found
+$AERI: possibly delisted; no timezone found
+$AE: possibly delisted; no timezone found
+$ADXS: possibly delisted; no timezone found
+$ADVM: possibly delisted; no timezone found
+
+25 Failed downloads:
+['ADUS', 'ADTN', 'ADX', 'AEYE', 'AEO', 'AES', 'AEMD', 'AEIS', 'AER', 'AEM', 'ADTX', 'AEHR', 'AEG', 'ADSK', 'ADT', 'AEE', 'AEP', 'ADXN']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['AEY', 'AEL', 'AEGN', 'AERI', 'AE', 'ADXS', 'ADVM']: possibly delisted; no timezone found
+$AGRX: possibly delisted; no timezone found
+$AFT: possibly delisted; no timezone found
+$AEZS: possibly delisted; no timezone found
+$AGR: possibly delisted; no timezone found
+$AGN: possibly delisted; no timezone found
+$AFMD: possibly delisted; no timezone found
+$AFH: possibly delisted; no timezone found
+
+25 Failed downloads:
+['AFB', 'AGRO', 'AGCO', 'AGEN', 'AGIO', 'AFYA', 'AGO', 'AGM-A', 'AGD', 'AFL', 'AGNC', 'AGQ', 'AFG', 'AGI', 'AFGD', 'AG', 'AGG', 'AGM']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['AGRX', 'AFT', 'AEZS', 'AGR', 'AGN', 'AFMD', 'AFH']: possibly delisted; no timezone found
+$AINC: possibly delisted; no timezone found
+$AGS: possibly delisted; no timezone found
+$AIF: possibly delisted; no timezone found
+$AINV: possibly delisted; no timezone found
+$AHPI: possibly delisted; no timezone found
+$AGTC: possibly delisted; no timezone found
+$AIMC: possibly delisted; no timezone found
+$AHC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['AINC', 'AGS', 'AIF', 'AINV', 'AHPI', 'AGTC', 'AIMC', 'AHC']: possibly delisted; no timezone found
+['AIRG', 'AI', 'AIEQ', 'AIO', 'AIRR', 'AGX', 'AIN', 'AIQ', 'AIR', 'AGZ', 'AIM', 'AHCO', 'AHT', 'AIA', 'AGYS', 'AHH', 'AIG']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+$AKRX: possibly delisted; no timezone found
+$AJX: possibly delisted; no timezone found
+$AKRO: possibly delisted; no timezone found
+$AKER: possibly delisted; no timezone found
+$AKS: possibly delisted; no timezone found
+$AKG: possibly delisted; no timezone found
+
+25 Failed downloads:
+['AL', 'AKO-A', 'ALCO', 'ALEC', 'AIT', 'AKBA', 'ALB', 'AKTS', 'ALEX', 'AKAM', 'AKO-B', 'ALG', 'ALE', 'AKR', 'ALGN', 'AIZ', 'AIV', 'ALDX', 'AJG']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['AKRX', 'AJX', 'AKRO', 'AKER', 'AKS', 'AKG']: possibly delisted; no timezone found
+$ALPN: possibly delisted; no timezone found
+$ALXN: possibly delisted; no timezone found
+$ALRN: possibly delisted; no timezone found
+$ALTR: possibly delisted; no timezone found
+$ALIM: possibly delisted; no timezone found
+$AMAG: possibly delisted; no timezone found
+$ALLK: possibly delisted; no timezone found
+
+25 Failed downloads:
+['ALLT', 'ALRM', 'ALKS', 'ALSN', 'ALT', 'ALGT', 'ALV', 'ALL', 'AM', 'ALLO', 'ALRS', 'ALTG', 'ALLE', 'ALX', 'ALK', 'ALOT', 'ALNY', 'ALLY']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ALPN', 'ALXN', 'ALRN', 'ALTR', 'ALIM', 'AMAG', 'ALLK']: possibly delisted; no timezone found
+$AMNB: possibly delisted; no timezone found
+$AMJ: possibly delisted; no timezone found
+$AMOT: possibly delisted; no timezone found
+$AMEH: possibly delisted; no timezone found
+$AMED: possibly delisted; no timezone found
+
+25 Failed downloads:
+['AMPY', 'AMGN', 'AMP', 'AMN', 'AMPE', 'AMBO', 'AMPH', 'AMKR', 'AMD', 'AMC', 'AMG', 'AMBA', 'AMH', 'AMAL', 'AMAT', 'AMBC', 'AMLP', 'AMCX', 'AMOM', 'AME']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['AMNB', 'AMJ', 'AMOT', 'AMEH', 'AMED']: possibly delisted; no timezone found
+$AMRB: possibly delisted; no timezone found
+$ANAT: possibly delisted; no timezone found
+$AMSWA: possibly delisted; no timezone found
+$AMTI: possibly delisted; no timezone found
+$AMRS: possibly delisted; no timezone found
+
+25 Failed downloads:
+['AMZN', 'AMSF', 'ANF', 'AMT', 'ANET', 'AMTX', 'AMRK', 'AMTB', 'AMTD', 'AMRC', 'AMRN', 'ANGL', 'AMSC', 'ANGI', 'AMX', 'ANDE', 'AMZA', 'ANAB', 'AMWD', 'AN']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['AMRB', 'ANAT', 'AMSWA', 'AMTI', 'AMRS']: possibly delisted; no timezone found
+$ANH: possibly delisted; no timezone found
+$APDN: possibly delisted; no timezone found
+$ANTM: possibly delisted; no timezone found
+
+25 Failed downloads:
+['ANIP', 'ANIK', 'APA', 'AOSL', 'AON', 'AOM', 'APG', 'AOR', 'ANVS', 'AOD', 'APH', 'ANSS', 'ANY', 'AOS', 'APEI', 'APAM', 'AP', 'AOA', 'ANGO', 'APC', 'APD', 'AOK']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ANH', 'APDN', 'ANTM']: possibly delisted; no timezone found
+$APTO: possibly delisted; no timezone found
+$APLT: possibly delisted; no timezone found
+$ARAV: possibly delisted; no timezone found
+$ARC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['APT', 'ARCC', 'APOG', 'APPF', 'AQMS', 'ARCB', 'AQB', 'APTV', 'APLS', 'AQST', 'APRE', 'ARAY', 'API', 'APPS', 'APO', 'APYX', 'APPN', 'APLE', 'APVO', 'AR', 'APM']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['APTO', 'APLT', 'ARAV', 'ARC']: possibly delisted; no timezone found
+$ARCH: possibly delisted; no timezone found
+$ARGD: possibly delisted; no timezone found
+$ARNA: possibly delisted; no timezone found
+
+25 Failed downloads:
+['ARDX', 'AREC', 'ARKF', 'ARKR', 'ARKG', 'ARCO', 'ARMP', 'ARKK', 'AROC', 'ARKQ', 'ARL', 'ARCT', 'ARGT', 'ARI', 'ARKW', 'ARLP', 'ARLO', 'ARE', 'ARMK', 'ARDC', 'ARES', 'ARGX']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ARCH', 'ARGD', 'ARNA']: possibly delisted; no timezone found
+$ASNA: possibly delisted; no timezone found
+$ASLN: possibly delisted; no timezone found
+$ASET: possibly delisted; no timezone found
+$ARQL: possibly delisted; no timezone found
+
+25 Failed downloads:
+['ASIX', 'ARWR', 'ARTLW', 'ASB', 'ASH', 'ARQT', 'ARTL', 'ASGN', 'ASG', 'ASMB', 'ASML', 'ARTNA', 'AROW', 'ASM', 'ARW', 'ASHR', 'ARVN', 'ARR', 'ASA', 'ARTW', 'ASC']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ASNA', 'ASLN', 'ASET', 'ARQL']: possibly delisted; no timezone found
+
+25 Failed downloads:
+['ATHX', 'ATEX', 'ASTE', 'ASRT', 'AT', 'ASR', 'ATOM', 'ASPN', 'ATEN', 'ATHM', 'ATOS', 'ASUR', 'ASYS', 'ATO', 'ATNI', 'ATI', 'ATKR', 'ATHE', 'ASX', 'ATR', 'ASPS', 'ATNM', 'ASRV', 'ATEC', 'ASTC']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+$AUY: possibly delisted; no timezone found
+$ATVI: possibly delisted; no timezone found
+$AVGR: possibly delisted; no timezone found
+$ATUS: possibly delisted; no timezone found
+$ATRI: possibly delisted; no timezone found
+$ATRS: possibly delisted; no timezone found
+$AVEO: possibly delisted; no timezone found
+$ATSG: possibly delisted; no timezone found
+$ATV: possibly delisted; no timezone found
+
+25 Failed downloads:
+['ATRC', 'AVGO', 'AVAV', 'AUPH', 'AVD', 'ATRO', 'AUMN', 'ATXI', 'AUBN', 'AU', 'AUB', 'ATTO', 'AVA', 'AVB', 'AUDC', 'ATRA']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['AUY', 'ATVI', 'AVGR', 'ATUS', 'ATRI', 'ATRS', 'AVEO', 'ATSG', 'ATV']: possibly delisted; no timezone found
+$AVH: possibly delisted; no timezone found
+$AXU: possibly delisted; no timezone found
+$AXDX: possibly delisted; no timezone found
+$AVRO: possibly delisted; no timezone found
+$AXLA: possibly delisted; no timezone found
+$AVID: possibly delisted; no timezone found
+$AXE: possibly delisted; no timezone found
+$AXAS: possibly delisted; no timezone found
+
+25 Failed downloads:
+['AWI', 'AXS', 'AVY', 'AWR', 'AVX', 'AVNW', 'AXTI', 'AWK', 'AVK', 'AWP', 'AXGN', 'AVT', 'AXL', 'AWF', 'AWRE', 'AXP', 'AXTA']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['AVH', 'AXU', 'AXDX', 'AVRO', 'AXLA', 'AVID', 'AXE', 'AXAS']: possibly delisted; no timezone found
+$BAL: possibly delisted; no timezone found
+$AZPN: possibly delisted; no timezone found
+$AYR: possibly delisted; no timezone found
+$BASI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['BAM', 'BAP', 'BA', 'AZN', 'BANR', 'BAC', 'BAR', 'BAK', 'BAB', 'BABA', 'BANF', 'BATT', 'AZO', 'BAH', 'BANC', 'AZZ', 'BAX', 'BB', 'B', 'AYI', 'BAND']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['BAL', 'AZPN', 'AYR', 'BASI']: possibly delisted; no timezone found
+$BBL: possibly delisted; no timezone found
+$BBK: possibly delisted; no timezone found
+$BBX: possibly delisted; no timezone found
+$BBRY: possibly delisted; no timezone found
+
+25 Failed downloads:
+['BBC', 'BBJP', 'BBW', 'BBDC', 'BBDO', 'BBSI', 'BBU', 'BBH', 'BC', 'BBVA', 'BBBY', 'BBN', 'BBD', 'BBAX', 'BBGI', 'BBY', 'BBCP', 'BBIO', 'BBAR', 'BBEU', 'BBCA']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['BBL', 'BBK', 'BBX', 'BBRY']: possibly delisted; no timezone found
+$BCOV: possibly delisted; no timezone found
+$BDSI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['BCLI', 'BCOR', 'BCSF', 'BCO', 'BDC', 'BCE', 'BDJ', 'BCDAW', 'BDTX', 'BDX', 'BE', 'BCML', 'BCBP', 'BCYC', 'BDRY', 'BDN', 'BCOM', 'BCDA', 'BCH', 'BCPC', 'BCI', 'BCC', 'BCRX']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['BCOV', 'BDSI']: possibly delisted; no timezone found
+$BGFV: possibly delisted; no timezone found
+$BECN: possibly delisted; no timezone found
+$BEST: possibly delisted; no timezone found
+$BF: possibly delisted; no timezone found
+$BGCP: possibly delisted; no timezone found
+$BERY: possibly delisted; no timezone found
+$BGG: possibly delisted; no timezone found
+
+25 Failed downloads:
+['BFZ', 'BEP', 'BETZ', 'BEAT', 'BG', 'BFS', 'BEN', 'BFK', 'BELFA', 'BEDU', 'BFC', 'BF-A', 'BFAM', 'BFST', 'BFIN', 'BEAM', 'BFOR', 'BF-B']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['BGFV', 'BECN', 'BEST', 'BF', 'BGCP', 'BERY', 'BGG']: possibly delisted; no timezone found
+$BGNE: possibly delisted; no timezone found
+$BIG: possibly delisted; no timezone found
+$BHLB: possibly delisted; no timezone found
+
+25 Failed downloads:
+['BIMI', 'BHFAL', 'BH', 'BGT', 'BIDU', 'BHB', 'BGH', 'BHC', 'BILI', 'BGR', 'BILL', 'BIIB', 'BHVN', 'BHE', 'BH-A', 'BIL', 'BGSF', 'BGY', 'BHP', 'BHR', 'BHK', 'BGS']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['BGNE', 'BIG', 'BHLB']: possibly delisted; no timezone found
+$BKCC: possibly delisted; no timezone found
+$BIOL: possibly delisted; no timezone found
+$BIOC: possibly delisted; no timezone found
+$BKN: possibly delisted; no timezone found
+
+25 Failed downloads:
+['BKNG', 'BIZD', 'BKR', 'BJK', 'BKD', 'BKU', 'BKT', 'BJRI', 'BKH', 'BIP', 'BIPC', 'BIT', 'BIOX', 'BKLC', 'BK', 'BKTI', 'BKE', 'BIO', 'BITA', 'BKLN', 'BIV']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['BKCC', 'BIOL', 'BIOC', 'BKN']: possibly delisted; no timezone found
+$BLUE: possibly delisted; no timezone found
+$BLCN: possibly delisted; no timezone found
+$BLPH: possibly delisted; no timezone found
+$BLL: possibly delisted; no timezone found
+$BLCM: possibly delisted; no timezone found
+$BLD: possibly delisted; no timezone found
+
+25 Failed downloads:
+['BLBD', 'BKYI', 'BMA', 'BLIN', 'BLKB', 'BLE', 'BLMN', 'BLW', 'BLRX', 'BLNK', 'BME', 'BMRA', 'BLDP', 'BLFS', 'BMO', 'BLK', 'BLDR', 'BLX', 'BMI']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['BLUE', 'BLCN', 'BLPH', 'BLL', 'BLCM', 'BLD']: possibly delisted; no timezone found
+$BNFT: possibly delisted; no timezone found
+$BMTC: possibly delisted; no timezone found
+$BOCH: possibly delisted; no timezone found
+
+25 Failed downloads:
+['BMRN', 'BNGO', 'BND', 'BOKF', 'BOIL', 'BOSC', 'BOE', 'BNS', 'BNR', 'BNO', 'BNY', 'BOH', 'BOND', 'BOX', 'BNED', 'BNKD', 'BMRC', 'BMY', 'BNTX', 'BOOT', 'BNDX', 'BOTZ']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['BNFT', 'BMTC', 'BOCH']: possibly delisted; no timezone found
+$BRG: possibly delisted; no timezone found
+$BPT: possibly delisted; no timezone found
+$BPFH: possibly delisted; no timezone found
+$BPMC: possibly delisted; no timezone found
+$BRLIU: possibly delisted; no timezone found
+$BRKS: possibly delisted; no timezone found
+$BRFS: possibly delisted; no timezone found
+$BRK: possibly delisted; no timezone found
+$BQH: possibly delisted; no timezone found
+
+25 Failed downloads:
+['BRKL', 'BRKR', 'BRK-A', 'BRO', 'BP', 'BRBR', 'BPTH', 'BPOP', 'BPYPO', 'BRF', 'BRK-B', 'BPRN', 'BOXL', 'BRC', 'BR', 'BRN']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['BRG', 'BPT', 'BPFH', 'BPMC', 'BRLIU', 'BRKS', 'BRFS', 'BRK', 'BQH']: possibly delisted; no timezone found
+$BROG: possibly delisted; no timezone found
+$BSIG: possibly delisted; no timezone found
+$BSCK: possibly delisted; no timezone found
+$BSGM: possibly delisted; no timezone found
+$BSCM: possibly delisted; no timezone found
+$BSCO: possibly delisted; no timezone found
+$BRP: possibly delisted; no timezone found
+$BSMX: possibly delisted; no timezone found
+$BSJL: possibly delisted; no timezone found
+
+25 Failed downloads:
+['BRX', 'BSAC', 'BSET', 'BSBK', 'BSL', 'BSMQ', 'BSBR', 'BRY', 'BRT', 'BSMR', 'BSM', 'BROGW', 'BRZU', 'BSRR', 'BST', 'BSCL']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['BROG', 'BSIG', 'BSCK', 'BSGM', 'BSCM', 'BSCO', 'BRP', 'BSMX', 'BSJL']: possibly delisted; no timezone found
+$BVSN: possibly delisted; no timezone found
+$BSTC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['BWAY', 'BSX', 'BTU', 'BTAI', 'BTA', 'BURL', 'BTG', 'BSTZ', 'BTT', 'BSV', 'BTE', 'BWA', 'BW', 'BWEN', 'BTO', 'BTZ', 'BVN', 'BTI', 'BSVN', 'BUI', 'BUD', 'BUSE', 'BV']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['BVSN', 'BSTC']: possibly delisted; no timezone found
+$BXRX: possibly delisted; no timezone found
+$BXS: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CAAP', 'BZH', 'BWX', 'CAC', 'CACC', 'C', 'BYFC', 'BWFG', 'BYSI', 'BWXT', 'BXP', 'BX', 'BYD', 'BYM', 'BWMX', 'BY', 'BXC', 'BZUN', 'CABO', 'BYND', 'BWG', 'CAAS', 'BXMT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['BXRX', 'BXS']: possibly delisted; no timezone found
+$CARA: possibly delisted; no timezone found
+$CAJ: possibly delisted; no timezone found
+$CALB: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CAPL', 'CAH', 'CAN', 'CAE', 'CALX', 'CAMT', 'CANE', 'CAKE', 'CAPR', 'CANF', 'CALA', 'CALF', 'CAR', 'CAMP', 'CAG', 'CAL', 'CACI', 'CADE', 'CARG', 'CALM', 'CANG', 'CAF']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CARA', 'CAJ', 'CALB']: possibly delisted; no timezone found
+$CBLI: possibly delisted; no timezone found
+$CBB: possibly delisted; no timezone found
+$CBD: possibly delisted; no timezone found
+$CBPO: possibly delisted; no timezone found
+$CBAY: possibly delisted; no timezone found
+$CASA: possibly delisted; no timezone found
+$CARO: possibly delisted; no timezone found
+$CATM: possibly delisted; no timezone found
+$CATC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CARR', 'CBAT', 'CASH', 'CBOE', 'CARV', 'CASY', 'CBL', 'CAT', 'CARZ', 'CARS', 'CATO', 'CATY', 'CBNK', 'CASI', 'CASS', 'CBFV']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CBLI', 'CBB', 'CBD', 'CBPO', 'CBAY', 'CASA', 'CARO', 'CATM', 'CATC']: possibly delisted; no timezone found
+$CCMP: possibly delisted; no timezone found
+$CCCL: possibly delisted; no timezone found
+$CBPX: possibly delisted; no timezone found
+$CCRN: possibly delisted; no timezone found
+$CCLP: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CBT', 'CCD', 'CBRL', 'CBU', 'CCC', 'CCB', 'CBZ', 'CCM', 'CBSH', 'CCOI', 'CCNE', 'CCI', 'CCL', 'CCJ', 'CCAP', 'CCEP', 'CCK', 'CCO', 'CCBG', 'CC']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CCMP', 'CCCL', 'CBPX', 'CCRN', 'CCLP']: possibly delisted; no timezone found
+$CDR: possibly delisted; no timezone found
+$CEIX: possibly delisted; no timezone found
+$CEI: possibly delisted; no timezone found
+$CDMO: possibly delisted; no timezone found
+$CDAY: possibly delisted; no timezone found
+$CECE: possibly delisted; no timezone found
+$CEMI: possibly delisted; no timezone found
+$CEL: possibly delisted; no timezone found
+$CEM: possibly delisted; no timezone found
+$CEA: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CELC', 'CDNS', 'CDTX', 'CE', 'CDE', 'CDXS', 'CDW', 'CCXI', 'CDLX', 'CCU', 'CCS', 'CDZI', 'CDNA', 'CELH', 'CEFD']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CDR', 'CEIX', 'CEI', 'CDMO', 'CDAY', 'CECE', 'CEMI', 'CEL', 'CEM', 'CEA']: possibly delisted; no timezone found
+$CFB: possibly delisted; no timezone found
+$CETV: possibly delisted; no timezone found
+$CEQP: possibly delisted; no timezone found
+$CFX: possibly delisted; no timezone found
+$CEN: possibly delisted; no timezone found
+$CGIX: possibly delisted; no timezone found
+$CGA: possibly delisted; no timezone found
+$CEO: possibly delisted; no timezone found
+$CERN: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CGBD', 'CENTA', 'CFBK', 'CETX', 'CFFI', 'CET', 'CF', 'CERS', 'CENX', 'CGC', 'CEVA', 'CENT', 'CFR', 'CG', 'CGEN', 'CFG']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CFB', 'CETV', 'CEQP', 'CFX', 'CEN', 'CGIX', 'CGA', 'CEO', 'CERN']: possibly delisted; no timezone found
+$CHK: possibly delisted; no timezone found
+$CHL: possibly delisted; no timezone found
+$CHS: possibly delisted; no timezone found
+$CHU: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CGW', 'CHMG', 'CHEF', 'CHRS', 'CHRW', 'CHTR', 'CHCI', 'CHN', 'CHGG', 'CHT', 'CGRO', 'CHKP', 'CGNX', 'CHH', 'CHD', 'CHMI', 'CHDN', 'CHE', 'CHEK', 'CHI', 'CHCO']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CHK', 'CHL', 'CHS', 'CHU']: possibly delisted; no timezone found
+$CIDM: possibly delisted; no timezone found
+$CHX: possibly delisted; no timezone found
+$CHUY: possibly delisted; no timezone found
+$CJJD: possibly delisted; no timezone found
+$CKH: possibly delisted; no timezone found
+$CKPT: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CHWY', 'CHW', 'CIB', 'CI', 'CINF', 'CIR', 'CIG', 'CIBR', 'CIEN', 'CIO', 'CIVB', 'CIX', 'CIGI', 'CIG-C', 'CL', 'CHY', 'CIM', 'CII', 'CIA']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CIDM', 'CHX', 'CHUY', 'CJJD', 'CKH', 'CKPT']: possibly delisted; no timezone found
+$CLNY: possibly delisted; no timezone found
+$CLI: possibly delisted; no timezone found
+$CLCT: possibly delisted; no timezone found
+$CLGX: possibly delisted; no timezone found
+$CLSN: possibly delisted; no timezone found
+$CLR: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CLIR', 'CLSK', 'CLS', 'CLPT', 'CLSD', 'CLH', 'CLM', 'CLRO', 'CLDT', 'CLOU', 'CLF', 'CLGN', 'CLB', 'CLFD', 'CLUB', 'CLNE', 'CLMT', 'CLPR', 'CLRB']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CLNY', 'CLI', 'CLCT', 'CLGX', 'CLSN', 'CLR']: possibly delisted; no timezone found
+$CMRX: possibly delisted; no timezone found
+$CMD: possibly delisted; no timezone found
+$CMLS: possibly delisted; no timezone found
+$CLVS: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CMG', 'CM', 'CMCO', 'CMCSA', 'CMCL', 'CMCT', 'CMF', 'CME', 'CMP', 'CMCM', 'CLW', 'CNA', 'CLX', 'CMA', 'CMTL', 'CMRE', 'CMBM', 'CMC', 'CMPR', 'CMI', 'CMS']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CMRX', 'CMD', 'CMLS', 'CLVS']: possibly delisted; no timezone found
+$CNHI: possibly delisted; no timezone found
+$CNY: possibly delisted; no timezone found
+$CNFR: possibly delisted; no timezone found
+$CNCE: possibly delisted; no timezone found
+$CNSL: possibly delisted; no timezone found
+$CNTG: possibly delisted; no timezone found
+$CO: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CNBS', 'CNX', 'CNQ', 'CNET', 'CNDT', 'CNTY', 'CNO', 'COCP', 'CNI', 'CNP', 'CODA', 'CNNE', 'CNC', 'CNOB', 'CNF', 'CNK', 'CNMD', 'CNS']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CNHI', 'CNY', 'CNFR', 'CNCE', 'CNSL', 'CNTG', 'CO']: possibly delisted; no timezone found
+$CORE: possibly delisted; no timezone found
+$CONE: possibly delisted; no timezone found
+$COOP: possibly delisted; no timezone found
+$CONN: possibly delisted; no timezone found
+$COMM: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CORN', 'COLL', 'COMT', 'COHU', 'COLD', 'COHN', 'COPX', 'COMB', 'COF', 'COO', 'COM', 'CODI', 'COHR', 'COR', 'COLB', 'COLM', 'COFS', 'COP', 'COKE', 'COE']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CORE', 'CONE', 'COOP', 'CONN', 'COMM']: possibly delisted; no timezone found
+$COUP: possibly delisted; no timezone found
+$CPE: possibly delisted; no timezone found
+$COT: possibly delisted; no timezone found
+$COWN: possibly delisted; no timezone found
+$CPLP: possibly delisted; no timezone found
+$COW: possibly delisted; no timezone found
+$CPAH: possibly delisted; no timezone found
+$CPG: possibly delisted; no timezone found
+$CORR: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CPER', 'CORT', 'COTY', 'CP', 'CPB', 'CPS', 'CPHI', 'CPA', 'CPIX', 'COWZ', 'COST', 'CPRX', 'CPRI', 'CPF', 'CPRT', 'CPK']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['COUP', 'CPE', 'COT', 'COWN', 'CPLP', 'COW', 'CPAH', 'CPG', 'CORR']: possibly delisted; no timezone found
+$CREE: possibly delisted; no timezone found
+$CRCM: possibly delisted; no timezone found
+$CPTA: possibly delisted; no timezone found
+$CPSI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CRD', 'CPT', 'CR', 'CRI', 'CRAI', 'CRBP', 'CRBN', 'CRC', 'CRF', 'CPZ', 'CQP', 'CRH', 'CPST', 'CRD-A', 'CQQQ', 'CRESY', 'CREG', 'CPSS', 'CRDF', 'CREX', 'CPSH']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CREE', 'CRCM', 'CPTA', 'CPSI']: possibly delisted; no timezone found
+$CSFL: possibly delisted; no timezone found
+$CS: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CRSP', 'CRK', 'CRNT', 'CRUS', 'CRT', 'CRVL', 'CRS', 'CRTO', 'CSBR', 'CRY', 'CRON', 'CRIS', 'CRNX', 'CSCO', 'CRVS', 'CRWD', 'CROX', 'CRMD', 'CRNC', 'CRL', 'CRMT', 'CRM', 'CRWS']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CSFL', 'CS']: possibly delisted; no timezone found
+$CSLT: possibly delisted; no timezone found
+$CSSE: possibly delisted; no timezone found
+$CTG: possibly delisted; no timezone found
+$CSOD: possibly delisted; no timezone found
+$CTLT: possibly delisted; no timezone found
+$CSS: possibly delisted; no timezone found
+$CTL: possibly delisted; no timezone found
+$CTHR: possibly delisted; no timezone found
+$CSII: possibly delisted; no timezone found
+$CTR: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CSTL', 'CTBI', 'CSTE', 'CSGP', 'CTMX', 'CSL', 'CTAS', 'CSGS', 'CSIQ', 'CSM', 'CSV', 'CSPI', 'CSX', 'CTO', 'CTRA']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CSLT', 'CSSE', 'CTG', 'CSOD', 'CTLT', 'CSS', 'CTL', 'CTHR', 'CSII', 'CTR']: possibly delisted; no timezone found
+$CTXS: possibly delisted; no timezone found
+$CVCY: possibly delisted; no timezone found
+$CUTR: possibly delisted; no timezone found
+$CTV: possibly delisted; no timezone found
+$CTT: possibly delisted; no timezone found
+$CVA: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CTRM', 'CTSH', 'CVBF', 'CUZ', 'CTRE', 'CUK', 'CVE', 'CTS', 'CTVA', 'CUBE', 'CVCO', 'CUE', 'CUBI', 'CTXR', 'CULP', 'CUB', 'CTRN', 'CURE', 'CTSO']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CTXS', 'CVCY', 'CUTR', 'CTV', 'CTT', 'CVA']: possibly delisted; no timezone found
+$CVTI: possibly delisted; no timezone found
+$CVLY: possibly delisted; no timezone found
+$CXO: possibly delisted; no timezone found
+$CXDC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CVU', 'CXE', 'CWBC', 'CWT', 'CWST', 'CWH', 'CWB', 'CVEO', 'CW', 'CVGW', 'CX', 'CVS', 'CWCO', 'CWK', 'CVX', 'CXH', 'CVM', 'CVGI', 'CWI', 'CVNA', 'CVLT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CVTI', 'CVLY', 'CXO', 'CXDC']: possibly delisted; no timezone found
+$CYBE: possibly delisted; no timezone found
+$CYOU: possibly delisted; no timezone found
+$CY: possibly delisted; no timezone found
+$DADA: possibly delisted; no timezone found
+$CZZ: possibly delisted; no timezone found
+$CYB: possibly delisted; no timezone found
+$CYRN: possibly delisted; no timezone found
+$CXP: possibly delisted; no timezone found
+$CYCC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['CZR', 'CYTK', 'CYBR', 'DAKT', 'CZWI', 'CZA', 'CYCN', 'CYH', 'CXSE', 'CYAN', 'CXW', 'CYD', 'DAC', 'CZNC', 'D', 'DAL']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['CYBE', 'CYOU', 'CY', 'DADA', 'CZZ', 'CYB', 'CYRN', 'CXP', 'CYCC']: possibly delisted; no timezone found
+$DCIX: possibly delisted; no timezone found
+$DCPH: possibly delisted; no timezone found
+
+25 Failed downloads:
+['DBJP', 'DCTH', 'DB', 'DAVA', 'DCO', 'DCOMP', 'DBD', 'DARE', 'DBC', 'DDOG', 'DDD', 'DAX', 'DDS', 'DBMF', 'DCI', 'DBA', 'DAR', 'DD', 'DBVT', 'DBO', 'DAN', 'DCOM', 'DAO']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['DCIX', 'DCPH']: possibly delisted; no timezone found
+$DFS: possibly delisted; no timezone found
+$DESP: possibly delisted; no timezone found
+
+25 Failed downloads:
+['DENN', 'DGX', 'DGS', 'DHCNL', 'DHC', 'DGRO', 'DEM', 'DELL', 'DGLY', 'DGII', 'DE', 'DEA', 'DGRW', 'DFIN', 'DES', 'DECK', 'DFJ', 'DGRS', 'DEI', 'DGICA', 'DEO', 'DG', 'DFP']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['DFS', 'DESP']: possibly delisted; no timezone found
+$DISCA: possibly delisted; no timezone found
+$DISH: possibly delisted; no timezone found
+$DISCK: possibly delisted; no timezone found
+$DJCB: possibly delisted; no timezone found
+
+25 Failed downloads:
+['DK', 'DHR', 'DHF', 'DHIL', 'DIN', 'DHI', 'DIVB', 'DIV', 'DIA', 'DKNG', 'DIVO', 'DHT', 'DJD', 'DKL', 'DIAX', 'DHX', 'DIAL', 'DIOD', 'DIG', 'DIS', 'DJCO']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['DISCA', 'DISH', 'DISCK', 'DJCB']: possibly delisted; no timezone found
+$DMF: possibly delisted; no timezone found
+$DLPH: possibly delisted; no timezone found
+$DNKN: possibly delisted; no timezone found
+$DMTK: possibly delisted; no timezone found
+$DLA: possibly delisted; no timezone found
+
+25 Failed downloads:
+['DLTH', 'DLPN', 'DLTR', 'DLHC', 'DNL', 'DMB', 'DNOV', 'DLB', 'DNN', 'DMLP', 'DMRC', 'DLR', 'DNOW', 'DMO', 'DLS', 'DKS', 'DMAC', 'DLNG', 'DLX', 'DLN']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['DMF', 'DLPH', 'DNKN', 'DMTK', 'DLA']: possibly delisted; no timezone found
+$DNR: possibly delisted; no timezone found
+$DO: possibly delisted; no timezone found
+$DPW: possibly delisted; no timezone found
+$DRE: possibly delisted; no timezone found
+$DRAD: possibly delisted; no timezone found
+$DOOR: possibly delisted; no timezone found
+
+25 Failed downloads:
+['DOOO', 'DOX', 'DOC', 'DOYU', 'DQ', 'DOG', 'DOMO', 'DRH', 'DOCU', 'DRI', 'DPZ', 'DPST', 'DON', 'DRD', 'DOGZ', 'DRIO', 'DOW', 'DNP', 'DOV']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['DNR', 'DO', 'DPW', 'DRE', 'DRAD', 'DOOR']: possibly delisted; no timezone found
+$DRQ: possibly delisted; no timezone found
+$DSKE: possibly delisted; no timezone found
+$DUC: possibly delisted; no timezone found
+$DSE: possibly delisted; no timezone found
+$DRRX: possibly delisted; no timezone found
+$DRNA: possibly delisted; no timezone found
+
+25 Failed downloads:
+['DSL', 'DRIP', 'DTIL', 'DTEC', 'DRIV', 'DURA', 'DSX', 'DSS', 'DTD', 'DSM', 'DTH', 'DTE', 'DTSS', 'DUK', 'DT', 'DSGX', 'DSI', 'DRV', 'DSU']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['DRQ', 'DSKE', 'DUC', 'DSE', 'DRRX', 'DRNA']: possibly delisted; no timezone found
+$DZSI: possibly delisted; no timezone found
+$DVAX: possibly delisted; no timezone found
+$DYNT: possibly delisted; no timezone found
+$DXJS: possibly delisted; no timezone found
+
+25 Failed downloads:
+['DXD', 'DWAS', 'DVN', 'DVYE', 'DVY', 'DXLG', 'DXJ', 'DXR', 'DUST', 'DXC', 'DXCM', 'DXPE', 'DWSN', 'DVA', 'DWX', 'E', 'DY', 'DX', 'DYNF', 'EA', 'EAD']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['DZSI', 'DVAX', 'DYNT', 'DXJS']: possibly delisted; no timezone found
+$EBIX: possibly delisted; no timezone found
+$ECA: possibly delisted; no timezone found
+$EAST: possibly delisted; no timezone found
+$EBTC: possibly delisted; no timezone found
+$EBSB: possibly delisted; no timezone found
+
+25 Failed downloads:
+['EAOA', 'EBS', 'ECH', 'EBF', 'EBIZ', 'EAT', 'EARN', 'EB', 'EBR', 'EBON', 'ECL', 'EBR-B', 'EAOM', 'ECC', 'EBAY', 'EAOR', 'EAGG', 'EAF', 'EC', 'EBMT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['EBIX', 'ECA', 'EAST', 'EBTC', 'EBSB']: possibly delisted; no timezone found
+$ECOM: possibly delisted; no timezone found
+$ECOL: possibly delisted; no timezone found
+$EDI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['EDAP', 'EDSA', 'EDD', 'EDUC', 'EEFT', 'EDIT', 'EDRY', 'EDU', 'EDIV', 'EDF', 'EFA', 'EFAV', 'EEMV', 'EES', 'EEM', 'EE', 'EDV', 'ED', 'EEX', 'EELV', 'EDOG', 'ECPG']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ECOM', 'ECOL', 'EDI']: possibly delisted; no timezone found
+$EGOV: possibly delisted; no timezone found
+$EIGR: possibly delisted; no timezone found
+$EFF: possibly delisted; no timezone found
+$EIGI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['EGAN', 'EFV', 'EGHT', 'EH', 'EHI', 'EFT', 'EHTH', 'EGRX', 'EFSC', 'EFC', 'EFOI', 'EFR', 'EGLE', 'EGBN', 'EGP', 'EGO', 'EFG', 'EGY', 'EIG', 'EFX', 'EIM']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['EGOV', 'EIGR', 'EFF', 'EIGI']: possibly delisted; no timezone found
+$ELY: possibly delisted; no timezone found
+$EMKR: possibly delisted; no timezone found
+$EMAN: possibly delisted; no timezone found
+$EMCF: possibly delisted; no timezone found
+$ELGX: possibly delisted; no timezone found
+
+25 Failed downloads:
+['ELMD', 'EMD', 'EIX', 'EMLP', 'ELF', 'ELTK', 'ELA', 'EMDV', 'ELD', 'ELOX', 'EINC', 'EMN', 'EMB', 'EML', 'EMGF', 'EIS', 'ELP', 'EL', 'EME', 'ELS']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ELY', 'EMKR', 'EMAN', 'EMCF', 'ELGX']: possibly delisted; no timezone found
+$ENV: possibly delisted; no timezone found
+$ENLC: possibly delisted; no timezone found
+$ENDP: possibly delisted; no timezone found
+$ENBL: possibly delisted; no timezone found
+$ENTR: possibly delisted; no timezone found
+$ENT: possibly delisted; no timezone found
+$ENZ: possibly delisted; no timezone found
+
+25 Failed downloads:
+['ENVA', 'EMQQ', 'ENTG', 'EMXC', 'ENTX', 'EOG', 'ENPH', 'ENTA', 'ENSG', 'ENSV', 'EOD', 'ENLV', 'ENS', 'ENIC', 'ENR', 'EMR', 'ENB', 'EMO']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ENV', 'ENLC', 'ENDP', 'ENBL', 'ENTR', 'ENT', 'ENZ']: possibly delisted; no timezone found
+$EQC: possibly delisted; no timezone found
+$EQM: possibly delisted; no timezone found
+$EPZM: possibly delisted; no timezone found
+
+25 Failed downloads:
+['EQNR', 'EQH', 'EQT', 'EQ', 'EPRT', 'EQIX', 'EQWL', 'EPS', 'EQL', 'EQAL', 'EPAM', 'EOS', 'EPSN', 'EPD', 'EQR', 'EPR', 'EOT', 'EPI', 'EPM', 'EPAC', 'EPOL', 'EQBK']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['EQC', 'EQM', 'EPZM']: possibly delisted; no timezone found
+$ERSX: possibly delisted; no timezone found
+$EROS: possibly delisted; no timezone found
+$ERA: possibly delisted; no timezone found
+$ERF: possibly delisted; no timezone found
+$ESGR: possibly delisted; no timezone found
+$ESGRO: possibly delisted; no timezone found
+$ESEB: possibly delisted; no timezone found
+
+25 Failed downloads:
+['ESGE', 'ESGD', 'ERX', 'ESCA', 'ESI', 'ERIE', 'ESEA', 'ESGV', 'ESE', 'ERIC', 'ESG', 'ERY', 'ERJ', 'EQX', 'ESGG', 'ERII', 'ERC', 'ES']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ERSX', 'EROS', 'ERA', 'ERF', 'ESGR', 'ESGRO', 'ESEB']: possibly delisted; no timezone found
+$ETM: possibly delisted; no timezone found
+$ESSA: possibly delisted; no timezone found
+$ESTE: possibly delisted; no timezone found
+$ETFC: possibly delisted; no timezone found
+$ETRN: possibly delisted; no timezone found
+
+25 Failed downloads:
+['ETNB', 'ESQ', 'ETN', 'ETG', 'ESP', 'ESNT', 'ESS', 'ESTC', 'ESTA', 'ETB', 'ESPR', 'ETO', 'ETON', 'ESLT', 'ESRT', 'ESML', 'ESPO', 'ETJ', 'ETR', 'ETH']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ETM', 'ESSA', 'ETFC', 'ESTE', 'ETRN']: possibly delisted; no timezone found
+$EV: possibly delisted; no timezone found
+$EVRI: possibly delisted; no timezone found
+$EVBN: possibly delisted; no timezone found
+$EVA: possibly delisted; no timezone found
+$EURN: possibly delisted; no timezone found
+
+25 Failed downloads:
+['EVLO', 'EVOL', 'EVRG', 'EVT', 'EVC', 'EVG', 'ETV', 'EVI', 'EVF', 'EUSB', 'EVGN', 'EVOK', 'ETY', 'EUSA', 'ETW', 'EVN', 'EVFM', 'EVR', 'EVER', 'EUFN']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['EV', 'EVRI', 'EVBN', 'EVA', 'EURN']: possibly delisted; no timezone found
+$EXFO: possibly delisted; no timezone found
+
+25 Failed downloads:
+['EXK', 'EWG', 'EWBC', 'EWU', 'EXLS', 'EWJ', 'EWH', 'EXG', 'EXEL', 'EWW', 'EWQ', 'EWA', 'EWL', 'EXC', 'EWT', 'EXAS', 'EWI', 'EWY', 'EW', 'EWC', 'EWP', 'EVTC', 'EWZ', 'EVV']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['EXFO']: possibly delisted; no timezone found
+$FAM: possibly delisted; no timezone found
+$FANH: possibly delisted; no timezone found
+$EXPR: possibly delisted; no timezone found
+$FARO: possibly delisted; no timezone found
+$FARM: possibly delisted; no timezone found
+
+25 Failed downloads:
+['EYES', 'EZM', 'EYE', 'FAB', 'EZJ', 'FANG', 'EXPI', 'FAMI', 'EXPD', 'EYPT', 'FAF', 'FALN', 'EXPO', 'EZPW', 'EXP', 'EXTR', 'EZU', 'EXR', 'EXPE', 'F']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['FAM', 'FANH', 'EXPR', 'FARO', 'FARM']: possibly delisted; no timezone found
+$FCAU: possibly delisted; no timezone found
+$FBHS: possibly delisted; no timezone found
+$FAT: possibly delisted; no timezone found
+$FBMS: possibly delisted; no timezone found
+$FBC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['FAZ', 'FCAP', 'FAST', 'FBRX', 'FBT', 'FBNC', 'FAX', 'FBIZ', 'FBP', 'FBND', 'FBK', 'FBCG', 'FAS', 'FCCO', 'FCBC', 'FCEL', 'FC', 'FATE', 'FBIO', 'FB']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['FCAU', 'FBHS', 'FAT', 'FBMS', 'FBC']: possibly delisted; no timezone found
+$FCT: possibly delisted; no timezone found
+$FDEF: possibly delisted; no timezone found
+$FEI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['FCN', 'FDD', 'FDS', 'FDX', 'FCFS', 'FE', 'FCNCA', 'FDP', 'FCG', 'FCF', 'FCPT', 'FDVV', 'FCX', 'FCTR', 'FDIS', 'FDBC', 'FDN', 'FCOM', 'FDL', 'FCO', 'FDEV', 'FDUS']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['FCT', 'FDEF', 'FEI']: possibly delisted; no timezone found
+$FEYE: possibly delisted; no timezone found
+$FFWM: possibly delisted; no timezone found
+$FFNW: possibly delisted; no timezone found
+$FFG: possibly delisted; no timezone found
+$FFHL: possibly delisted; no timezone found
+
+25 Failed downloads:
+['FFIV', 'FFIU', 'FET', 'FFIC', 'FFBC', 'FENG', 'FFA', 'FGBI', 'FELE', 'FEX', 'FFEB', 'FFIN', 'FFC', 'FEIM', 'FENY', 'FENC', 'FEZ', 'FGEN', 'FGD', 'FF']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['FEYE', 'FFWM', 'FFNW', 'FFG', 'FFHL']: possibly delisted; no timezone found
+$FIVG: possibly delisted; no timezone found
+$FL: possibly delisted; no timezone found
+$FIF: possibly delisted; no timezone found
+
+25 Failed downloads:
+['FIVN', 'FIW', 'FICO', 'FITBO', 'FISI', 'FINV', 'FHI', 'FLC', 'FITB', 'FI', 'FISV', 'FIX', 'FIS', 'FIVE', 'FIDU', 'FHB', 'FIBK', 'FIZZ', 'FIXD', 'FINX', 'FHN', 'FHLC']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['FIVG', 'FL', 'FIF']: possibly delisted; no timezone found
+$FMBI: possibly delisted; no timezone found
+$FM: possibly delisted; no timezone found
+$FLT: possibly delisted; no timezone found
+$FLIR: possibly delisted; no timezone found
+$FLIC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['FLXN', 'FLTR', 'FLV', 'FLNG', 'FLNT', 'FMBH', 'FMNB', 'FLWS', 'FLOT', 'FLY', 'FLXS', 'FLQL', 'FMS', 'FLEX', 'FLO', 'FLS', 'FLR', 'FLL', 'FMC', 'FMN']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['FMBI', 'FM', 'FLT', 'FLIR', 'FLIC']: possibly delisted; no timezone found
+$FOE: possibly delisted; no timezone found
+$FNJN: possibly delisted; no timezone found
+$FNHC: possibly delisted; no timezone found
+$FNCB: possibly delisted; no timezone found
+
+25 Failed downloads:
+['FNDF', 'FNDX', 'FNLC', 'FNV', 'FNDE', 'FNGS', 'FOF', 'FNGD', 'FNGU', 'FN', 'FNDC', 'FNDA', 'FMX', 'FNX', 'FNCL', 'FNKO', 'FNB', 'FND', 'FNK', 'FNWB', 'FNF']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['FOE', 'FNJN', 'FNHC', 'FNCB']: possibly delisted; no timezone found
+$FRBK: possibly delisted; no timezone found
+$FRAN: possibly delisted; no timezone found
+$FPL: possibly delisted; no timezone found
+$FOMX: possibly delisted; no timezone found
+$FPAY: possibly delisted; no timezone found
+$FPRX: possibly delisted; no timezone found
+
+25 Failed downloads:
+['FORD', 'FOX', 'FRA', 'FORTY', 'FPX', 'FOXA', 'FONR', 'FOXF', 'FOLD', 'FR', 'FOSL', 'FPF', 'FORM', 'FRBA', 'FPE', 'FORR', 'FOR', 'FPI', 'FOUR']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['FRBK', 'FRAN', 'FPL', 'FOMX', 'FPAY', 'FPRX']: possibly delisted; no timezone found
+$FSD: possibly delisted; no timezone found
+$FRC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['FSM', 'FSTR', 'FRO', 'FSV', 'FT', 'FSLR', 'FSTA', 'FSI', 'FRHC', 'FRD', 'FSP', 'FRPH', 'FSBW', 'FRSX', 'FSFG', 'FSK', 'FRDM', 'FSLY', 'FSS', 'FRME', 'FRPT', 'FSMB', 'FRT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['FSD', 'FRC']: possibly delisted; no timezone found
+$FTR: possibly delisted; no timezone found
+
+25 Failed downloads:
+['FTAI', 'FTXO', 'FTA', 'FTV', 'FTK', 'FTCS', 'FUL', 'FTGC', 'FTXL', 'FTEK', 'FTC', 'FTDR', 'FTS', 'FTNT', 'FTHI', 'FTSM', 'FTEC', 'FTSL', 'FTXG', 'FTFT', 'FTI', 'FTXH', 'FTXN', 'FTXR']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['FTR']: possibly delisted; no timezone found
+$FVE: possibly delisted; no timezone found
+$FUSN: possibly delisted; no timezone found
+$FWP: possibly delisted; no timezone found
+$FUV: possibly delisted; no timezone found
+
+25 Failed downloads:
+['FV', 'FXNC', 'FXL', 'FVCB', 'FUTU', 'FUN', 'FULC', 'FXI', 'FXO', 'FXA', 'FUSB', 'FULT', 'FWRD', 'FVD', 'FUNC', 'FXG', 'FUTY', 'FXH', 'FXF', 'FWONK', 'FXD']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['FVE', 'FUSN', 'FWP', 'FUV']: possibly delisted; no timezone found
+$GBUY: possibly delisted; no timezone found
+$GBL: possibly delisted; no timezone found
+$GAN: possibly delisted; no timezone found
+
+25 Failed downloads:
+['G', 'FXY', 'GAU', 'GAIN', 'GBR', 'GAINL', 'GAM', 'FXR', 'GBAB', 'FYC', 'GATX', 'GALT', 'FXU', 'GAB', 'GBLI', 'GBCI', 'FYT', 'FYX', 'GBDC', 'GASS', 'GAIA', 'FXZ']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['GBUY', 'GBL', 'GAN']: possibly delisted; no timezone found
+$GECCM: possibly delisted; no timezone found
+$GDP: possibly delisted; no timezone found
+$GCAP: possibly delisted; no timezone found
+
+25 Failed downloads:
+['GDDY', 'GECC', 'GEL', 'GEN', 'GDS', 'GDX', 'GDOT', 'GCI', 'GCO', 'GDMA', 'GDEN', 'GDYN', 'GEF-B', 'GE', 'GD', 'GCC', 'GCBC', 'GDXJ', 'GBX', 'GEF', 'GENC', 'GDV']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['GECCM', 'GDP', 'GCAP']: possibly delisted; no timezone found
+$GHSI: possibly delisted; no timezone found
+$GHL: possibly delisted; no timezone found
+$GENE: possibly delisted; no timezone found
+$GER: possibly delisted; no timezone found
+$GFED: possibly delisted; no timezone found
+
+25 Failed downloads:
+['GHY', 'GFI', 'GHC', 'GGB', 'GHM', 'GERN', 'GFL', 'GEO', 'GHG', 'GIFI', 'GEOS', 'GES', 'GGG', 'GIGM', 'GGAL', 'GEVO', 'GGN', 'GF', 'GIB', 'GFF']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['GHSI', 'GHL', 'GENE', 'GER', 'GFED']: possibly delisted; no timezone found
+$GLOG: possibly delisted; no timezone found
+$GIM: possibly delisted; no timezone found
+$GLOP: possibly delisted; no timezone found
+
+25 Failed downloads:
+['GLIN', 'GLAD', 'GILD', 'GILT', 'GLNG', 'GIS', 'GKOS', 'GLBZ', 'GLOB', 'GIII', 'GLQ', 'GLBS', 'GLMD', 'GLP', 'GLD', 'GLPI', 'GIL', 'GLDD', 'GLDM', 'GL', 'GLRE', 'GLO']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['GLOG', 'GIM', 'GLOP']: possibly delisted; no timezone found
+$GMDA: possibly delisted; no timezone found
+$GMZ: possibly delisted; no timezone found
+$GNC: possibly delisted; no timezone found
+$GNMK: possibly delisted; no timezone found
+$GLYC: possibly delisted; no timezone found
+$GMLP: possibly delisted; no timezone found
+$GLT: possibly delisted; no timezone found
+$GMS: possibly delisted; no timezone found
+$GNCA: possibly delisted; no timezone found
+$GMO: possibly delisted; no timezone found
+$GLUU: possibly delisted; no timezone found
+
+25 Failed downloads:
+['GMED', 'GM', 'GNFT', 'GNL', 'GLW', 'GMRE', 'GNLN', 'GNPX', 'GLTR', 'GNE', 'GMBL', 'GNK', 'GMAB', 'GME']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['GMDA', 'GMZ', 'GNC', 'GNMK', 'GLYC', 'GMLP', 'GLT', 'GMS', 'GNCA', 'GMO', 'GLUU']: possibly delisted; no timezone found
+$GOL: possibly delisted; no timezone found
+$GPL: possibly delisted; no timezone found
+$GNTY: possibly delisted; no timezone found
+
+25 Failed downloads:
+['GNW', 'GOOG', 'GOGO', 'GNTX', 'GOLF', 'GOOGL', 'GPC', 'GNSS', 'GPMT', 'GNR', 'GOOD', 'GOF', 'GORO', 'GOAU', 'GPI', 'GPOR', 'GPN', 'GOLD', 'GOGL', 'GNRC', 'GPK', 'GNT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['GOL', 'GPL', 'GNTY']: possibly delisted; no timezone found
+$GPX: possibly delisted; no timezone found
+$GRP-U: possibly delisted; no timezone found
+$GPS: possibly delisted; no timezone found
+$GRUB: possibly delisted; no timezone found
+$GSB: possibly delisted; no timezone found
+$GRIF: possibly delisted; no timezone found
+
+25 Failed downloads:
+['GPRE', 'GPRK', 'GRFS', 'GREK', 'GPRO', 'GSBC', 'GSBD', 'GRC', 'GRPN', 'GRBK', 'GROW', 'GRIN', 'GSAT', 'GS', 'GRX', 'GRMN', 'GRVY', 'GRNQ', 'GRID']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['GPX', 'GRP-U', 'GPS', 'GRUB', 'GSB', 'GRIF']: possibly delisted; no timezone found
+$GTS: possibly delisted; no timezone found
+$GTT: possibly delisted; no timezone found
+$GTH: possibly delisted; no timezone found
+$GSH: possibly delisted; no timezone found
+$GSS: possibly delisted; no timezone found
+
+25 Failed downloads:
+['GSHD', 'GSY', 'GTEC', 'GTE', 'GSSC', 'GTY', 'GSID', 'GUT', 'GTIM', 'GUSH', 'GTLS', 'GSL', 'GTN', 'GURE', 'GUNR', 'GSK', 'GSIT', 'GTN-A', 'GSG', 'GSEE']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['GTS', 'GTT', 'GTH', 'GSH', 'GSS']: possibly delisted; no timezone found
+$HA: possibly delisted; no timezone found
+$HABT: possibly delisted; no timezone found
+$GWB: possibly delisted; no timezone found
+$HARP: possibly delisted; no timezone found
+$HAYN: possibly delisted; no timezone found
+$GWPH: possibly delisted; no timezone found
+$HALL: possibly delisted; no timezone found
+
+25 Failed downloads:
+['HACK', 'GVA', 'H', 'HBIO', 'HBI', 'GWW', 'HAL', 'GWRE', 'HALO', 'HBB', 'HAS', 'HAFC', 'HAIN', 'HBCP', 'HAE', 'GXC', 'HBAN', 'HASI']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['HA', 'HABT', 'GWB', 'HARP', 'HAYN', 'GWPH', 'HALL']: possibly delisted; no timezone found
+$HCHC: possibly delisted; no timezone found
+$HEES: possibly delisted; no timezone found
+$HDS: possibly delisted; no timezone found
+$HCCI: possibly delisted; no timezone found
+$HEAR: possibly delisted; no timezone found
+$HCAP: possibly delisted; no timezone found
+
+25 Failed downloads:
+['HDGE', 'HBT', 'HEFA', 'HCM', 'HBM', 'HDV', 'HCXY', 'HE', 'HD', 'HCA', 'HCKT', 'HDB', 'HEI', 'HDMV', 'HCSG', 'HBNC', 'HCRB', 'HCI', 'HCC']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['HCHC', 'HEES', 'HDS', 'HCCI', 'HEAR', 'HCAP']: possibly delisted; no timezone found
+$HIIQ: possibly delisted; no timezone found
+$HGSH: possibly delisted; no timezone found
+$HEP: possibly delisted; no timezone found
+$HIBB: possibly delisted; no timezone found
+$HES: possibly delisted; no timezone found
+$HHC: possibly delisted; no timezone found
+$HIE: possibly delisted; no timezone found
+$HIL: possibly delisted; no timezone found
+$HFC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['HIMX', 'HERO', 'HIFS', 'HEI-A', 'HFRO', 'HGV', 'HI', 'HIG', 'HELX', 'HHS', 'HGLB', 'HIBS', 'HIO', 'HELE', 'HESM', 'HFWA']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['HIIQ', 'HGSH', 'HEP', 'HIBB', 'HES', 'HHC', 'HIE', 'HIL', 'HFC']: possibly delisted; no timezone found
+$HOLX: possibly delisted; no timezone found
+$HOOK: possibly delisted; no timezone found
+$HOLI: possibly delisted; no timezone found
+$HNP: possibly delisted; no timezone found
+$HMSY: possibly delisted; no timezone found
+$HMLP: possibly delisted; no timezone found
+$HNW: possibly delisted; no timezone found
+
+25 Failed downloads:
+['HLT', 'HOFT', 'HMY', 'HOMB', 'HNI', 'HLIT', 'HIX', 'HLF', 'HNRG', 'HOMZ', 'HOG', 'HLX', 'HMC', 'HMN', 'HL', 'HNNA', 'HONE', 'HIW']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['HOLX', 'HOOK', 'HOLI', 'HNP', 'HMSY', 'HMLP', 'HNW']: possibly delisted; no timezone found
+$HSC: possibly delisted; no timezone found
+$HRC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['HROW', 'HSBC', 'HPS', 'HSDT', 'HPE', 'HRTG', 'HQY', 'HOV', 'HOPE', 'HPF', 'HPI', 'HRZN', 'HRL', 'HQI', 'HRB', 'HSIC', 'HRTX', 'HQH', 'HP', 'HPQ', 'HRI', 'HR', 'HPP']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['HSC', 'HRC']: possibly delisted; no timezone found
+$HTLFP: possibly delisted; no timezone found
+$HTBI: possibly delisted; no timezone found
+$HTA: possibly delisted; no timezone found
+$HTY: possibly delisted; no timezone found
+$HTLF: possibly delisted; no timezone found
+$HSKA: possibly delisted; no timezone found
+$HUGE: possibly delisted; no timezone found
+$HTBX: possibly delisted; no timezone found
+$HT: possibly delisted; no timezone found
+$HSON: possibly delisted; no timezone found
+
+25 Failed downloads:
+['HUBS', 'HUBG', 'HSMV', 'HTH', 'HTGC', 'HSII', 'HSTM', 'HTZ', 'HTBK', 'HTD', 'HUBB', 'HTHT', 'HST', 'HTLD', 'HSY']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['HTLFP', 'HTBI', 'HTA', 'HTY', 'HTLF', 'HSKA', 'HUGE', 'HTBX', 'HT', 'HSON']: possibly delisted; no timezone found
+$HZNP: possibly delisted; no timezone found
+
+25 Failed downloads:
+['HUIZ', 'HUN', 'IAI', 'HYT', 'IAG', 'IART', 'HXL', 'HURN', 'HUM', 'IBB', 'HYG', 'IAF', 'IAC', 'HUYA', 'HVT-A', 'IAK', 'HZO', 'IAU', 'HY', 'IAGG', 'HURC', 'HVT', 'HUSV', 'HUSA']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['HZNP']: possibly delisted; no timezone found
+$ICD: possibly delisted; no timezone found
+$ICAD: possibly delisted; no timezone found
+$ICPT: possibly delisted; no timezone found
+$IBKC: possibly delisted; no timezone found
+$IDRA: possibly delisted; no timezone found
+$IBTX: possibly delisted; no timezone found
+
+25 Failed downloads:
+['ICUI', 'ICLN', 'IBCP', 'IDT', 'IBIO', 'IDN', 'IBM', 'ICE', 'ICCC', 'ICON', 'IBKR', 'ICL', 'IBN', 'ICLR', 'IDV', 'IDA', 'IBP', 'ICFI', 'ICF']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ICD', 'ICAD', 'ICPT', 'IBKC', 'IDRA', 'IBTX']: possibly delisted; no timezone found
+$IGT: possibly delisted; no timezone found
+$IIN: possibly delisted; no timezone found
+$IIVI: possibly delisted; no timezone found
+$IHC: possibly delisted; no timezone found
+$IEC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['IESC', 'IEI', 'IFN', 'IJJ', 'IJH', 'IIIN', 'IGV', 'IEFA', 'IHI', 'IIM', 'IEX', 'IFF', 'IEP', 'IJK', 'IJR', 'III', 'IDXX', 'IEMG', 'IGR', 'IEUR']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['IGT', 'IIN', 'IIVI', 'IHC', 'IEC']: possibly delisted; no timezone found
+$INFI: possibly delisted; no timezone found
+$INFN: possibly delisted; no timezone found
+$INF: possibly delisted; no timezone found
+$IMMU: possibly delisted; no timezone found
+$INAP: possibly delisted; no timezone found
+
+25 Failed downloads:
+['IMAX', 'INDY', 'INDA', 'ING', 'IMO', 'ILMN', 'INCO', 'INFY', 'INDB', 'INGN', 'INFU', 'INCY', 'IMKTA', 'IJS', 'INBK', 'ILF', 'IJT', 'INGR', 'INDO', 'INBKZ']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['INFI', 'INFN', 'INF', 'IMMU', 'INAP']: possibly delisted; no timezone found
+$INWK: possibly delisted; no timezone found
+$INXN: possibly delisted; no timezone found
+$INPX: possibly delisted; no timezone found
+$IO: possibly delisted; no timezone found
+
+25 Failed downloads:
+['INVE', 'INSG', 'INUV', 'INN', 'INSW', 'INTU', 'IPO', 'INMB', 'IPAR', 'INSM', 'IPI', 'INMD', 'IP', 'INOD', 'IPG', 'INTC', 'IPGP', 'INTL', 'IPWR', 'INO', 'INR']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['INWK', 'INXN', 'INPX', 'IO']: possibly delisted; no timezone found
+$ISNS: possibly delisted; no timezone found
+$ISR: possibly delisted; no timezone found
+$IRET: possibly delisted; no timezone found
+$ITCI: possibly delisted; no timezone found
+$ISBC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['IRMD', 'IR', 'IRDM', 'ITOT', 'ITRI', 'ITB', 'ITRN', 'ITA', 'IUSG', 'IRBT', 'ITUB', 'IT', 'ISD', 'IRWD', 'ITT', 'IRT', 'ISTR', 'IRIX', 'ISTB', 'ITW']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ISNS', 'ISR', 'IRET', 'ITCI', 'ISBC']: possibly delisted; no timezone found
+$IVC: possibly delisted; no timezone found
+$IVAC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['IWD', 'IYE', 'IUSV', 'IWR', 'IYR', 'IX', 'IXC', 'IWN', 'JACK', 'IWS', 'JAKK', 'IVE', 'IVV', 'IWB', 'IWO', 'JAZZ', 'IVR', 'IWM', 'IWV', 'IYF', 'IXUS', 'IVW', 'IVZ']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['IVC', 'IVAC']: possibly delisted; no timezone found
+$JCOM: possibly delisted; no timezone found
+$JOBS: possibly delisted; no timezone found
+$JJC: possibly delisted; no timezone found
+$JNPR: possibly delisted; no timezone found
+$JMP: possibly delisted; no timezone found
+$JMEI: possibly delisted; no timezone found
+$JCS: possibly delisted; no timezone found
+$JBT: possibly delisted; no timezone found
+$JCP: possibly delisted; no timezone found
+
+25 Failed downloads:
+['JBL', 'JCI', 'JO', 'JNUG', 'JBHT', 'JFR', 'JJSF', 'JKS', 'JD', 'JOUT', 'JOE', 'JHI', 'JNK', 'JLL', 'JBLU', 'JNJ']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['JCOM', 'JOBS', 'JJC', 'JNPR', 'JMP', 'JMEI', 'JCS', 'JBT', 'JCP']: possibly delisted; no timezone found
+$KBAL: possibly delisted; no timezone found
+$JRO: possibly delisted; no timezone found
+$KEM: possibly delisted; no timezone found
+$JWN: possibly delisted; no timezone found
+
+25 Failed downloads:
+['KAR', 'JRVR', 'KC', 'KELYA', 'KBWP', 'KE', 'KBE', 'KAI', 'K', 'KBWB', 'KBWR', 'KEP', 'KB', 'KBH', 'KBR', 'JPM', 'KALA', 'JYNT', 'KALU', 'KBWY', 'KELYB']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['KBAL', 'JRO', 'KEM', 'JWN']: possibly delisted; no timezone found
+$KIRK: possibly delisted; no timezone found
+$KERNW: possibly delisted; no timezone found
+$KIN: possibly delisted; no timezone found
+$KMF: possibly delisted; no timezone found
+
+25 Failed downloads:
+['KLIC', 'KFY', 'KJUL', 'KIO', 'KHC', 'KINS', 'KMB', 'KIM', 'KEQU', 'KIE', 'KKR', 'KLXE', 'KFFB', 'KEYS', 'KFS', 'KMDA', 'KGC', 'KLAC', 'KEY', 'KGRN', 'KEX']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['KIRK', 'KERNW', 'KIN', 'KMF']: possibly delisted; no timezone found
+$KOL: possibly delisted; no timezone found
+$KNL: possibly delisted; no timezone found
+
+25 Failed downloads:
+['KNOP', 'KNX', 'KNDI', 'KMI', 'KOMP', 'KPTI', 'KMPR', 'KNSA', 'KRG', 'KR', 'KOPN', 'KMT', 'KOF', 'KRMD', 'KOS', 'KOP', 'KODK', 'KMX', 'KOSS', 'KRC', 'KOD', 'KRE', 'KO']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['KOL', 'KNL']: possibly delisted; no timezone found
+$KSU: possibly delisted; no timezone found
+
+25 Failed downloads:
+['KRUS', 'KROS', 'KRP', 'KRNT', 'KURE', 'KW', 'KTCC', 'KXI', 'KYN', 'KRNY', 'KSS', 'KT', 'KZIA', 'KTOS', 'LAD', 'KWEB', 'KVHI', 'KRO', 'KWR', 'KURA', 'KXIN', 'L', 'KRYS', 'KTB']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['KSU']: possibly delisted; no timezone found
+$LBY: possibly delisted; no timezone found
+$LCI: possibly delisted; no timezone found
+$LANC: possibly delisted; no timezone found
+$LCAHW: possibly delisted; no timezone found
+$LDL: possibly delisted; no timezone found
+$LAZY: possibly delisted; no timezone found
+$LBAI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['LEA', 'LAMR', 'LARK', 'LBTYK', 'LAND', 'LADR', 'LCTX', 'LBRDK', 'LBRDA', 'LAUR', 'LAZ', 'LCNB', 'LDOS', 'LDP', 'LE', 'LAKE', 'LBTYA', 'LCUT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['LBY', 'LCI', 'LANC', 'LCAHW', 'LDL', 'LAZY', 'LBAI']: possibly delisted; no timezone found
+$LEJU: possibly delisted; no timezone found
+$LHCG: possibly delisted; no timezone found
+$LFC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['LFVN', 'LEDS', 'LFUS', 'LEGN', 'LEU', 'LIT', 'LEG', 'LIQT', 'LEGH', 'LGND', 'LEVI', 'LEO', 'LHX', 'LITB', 'LGLV', 'LEE', 'LGHLW', 'LINC', 'LII', 'LH', 'LECO', 'LEN']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['LEJU', 'LHCG', 'LFC']: possibly delisted; no timezone found
+$LMRK: possibly delisted; no timezone found
+$LOGM: possibly delisted; no timezone found
+$LL: possibly delisted; no timezone found
+$LORL: possibly delisted; no timezone found
+$LM: possibly delisted; no timezone found
+$LLNW: possibly delisted; no timezone found
+$LLEX: possibly delisted; no timezone found
+$LJPC: possibly delisted; no timezone found
+$LNDC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['LOPE', 'LNG', 'LMBS', 'LKFN', 'LOAN', 'LLY', 'LMT', 'LMNX', 'LOCO', 'LNN', 'LMNR', 'LOGI', 'LNT', 'LNC', 'LMAT', 'LIVE']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['LMRK', 'LOGM', 'LL', 'LORL', 'LM', 'LLNW', 'LLEX', 'LJPC', 'LNDC']: possibly delisted; no timezone found
+$LPI: possibly delisted; no timezone found
+$LTRPB: possibly delisted; no timezone found
+$LPT: possibly delisted; no timezone found
+$LUB: possibly delisted; no timezone found
+$LTRPA: possibly delisted; no timezone found
+$LOV: possibly delisted; no timezone found
+
+25 Failed downloads:
+['LSCC', 'LSTR', 'LTBR', 'LTRX', 'LQD', 'LPCN', 'LOW', 'LULU', 'LPX', 'LTC', 'LPG', 'LPTH', 'LTM', 'LPSN', 'LUV', 'LRN', 'LRCX', 'LSBK', 'LPLA']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['LPI', 'LTRPB', 'LPT', 'LUB', 'LTRPA', 'LOV']: possibly delisted; no timezone found
+$MAG: possibly delisted; no timezone found
+$MACK: possibly delisted; no timezone found
+$MANT: possibly delisted; no timezone found
+
+25 Failed downloads:
+['MAGS', 'MA', 'LVS', 'MAIN', 'LYTS', 'LXFR', 'MANH', 'MAA', 'LXU', 'MAN', 'MARK', 'LYB', 'LZB', 'MAC', 'LYV', 'LXRX', 'MAR', 'M', 'LXP', 'MARA', 'LWAY', 'MANU']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['MAG', 'MACK', 'MANT']: possibly delisted; no timezone found
+$MCC: possibly delisted; no timezone found
+$MBII: possibly delisted; no timezone found
+$MCF: possibly delisted; no timezone found
+$MBT: possibly delisted; no timezone found
+
+25 Failed downloads:
+['MBCN', 'MC', 'MATX', 'MBUU', 'MCHX', 'MCHI', 'MCO', 'MBWM', 'MCK', 'MCS', 'MBIO', 'MATW', 'MCFT', 'MBB', 'MASI', 'MCRI', 'MBIN', 'MCR', 'MCHP', 'MAS', 'MCD']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['MCC', 'MBII', 'MCF', 'MBT']: possibly delisted; no timezone found
+$MDGS: possibly delisted; no timezone found
+$MELR: possibly delisted; no timezone found
+$MDCA: possibly delisted; no timezone found
+$MDCO: possibly delisted; no timezone found
+$MEIP: possibly delisted; no timezone found
+$MDP: possibly delisted; no timezone found
+$MDC: possibly delisted; no timezone found
+$MEET: possibly delisted; no timezone found
+
+25 Failed downloads:
+['MEDP', 'MDT', 'MDU', 'MDGL', 'MDLZ', 'MEI', 'MDRX', 'MDWD', 'MCY', 'MDIA', 'MESA', 'MDYG', 'MELI', 'MDY', 'MERC', 'MD', 'MDRR']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['MDGS', 'MELR', 'MDCA', 'MDCO', 'MEIP', 'MDP', 'MDC', 'MEET']: possibly delisted; no timezone found
+$MHI: possibly delisted; no timezone found
+$MGLN: possibly delisted; no timezone found
+$MGU: possibly delisted; no timezone found
+$MFSF: possibly delisted; no timezone found
+$MGIC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['MG', 'MGPI', 'MGM', 'MHK', 'MFIN', 'MFG', 'MGTX', 'MHH', 'MHD', 'MGNI', 'MGNX', 'MGV', 'MGA', 'MFA', 'MGRC', 'MEXX', 'MGEE', 'MGK', 'MFC', 'MET']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['MHI', 'MGLN', 'MGU', 'MFSF', 'MGIC']: possibly delisted; no timezone found
+$MINI: possibly delisted; no timezone found
+$MIXT: possibly delisted; no timezone found
+$MIK: possibly delisted; no timezone found
+$MLHR: possibly delisted; no timezone found
+$MLNX: possibly delisted; no timezone found
+
+25 Failed downloads:
+['MKL', 'MIND', 'MLM', 'MLPA', 'MITT', 'MKC', 'MLPX', 'MLP', 'MKTX', 'MIC', 'MLI', 'MLAB', 'MLR', 'MHO', 'MIST', 'MKSI', 'MIDD', 'MINT', 'MIN', 'MITK']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['MINI', 'MIXT', 'MIK', 'MLHR', 'MLNX']: possibly delisted; no timezone found
+$MMP: possibly delisted; no timezone found
+$MMC: possibly delisted; no timezone found
+$MNTA: possibly delisted; no timezone found
+$MNK: possibly delisted; no timezone found
+$MNTX: possibly delisted; no timezone found
+$MOBL: possibly delisted; no timezone found
+$MNI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['MMSI', 'MNRO', 'MNST', 'MMS', 'MNSB', 'MMI', 'MNKD', 'MMM', 'MMYT', 'MMU', 'MNA', 'MNOV', 'MOAT', 'MMLP', 'MMT', 'MNR', 'MMD', 'MO']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['MMP', 'MMC', 'MNTA', 'MNK', 'MNTX', 'MOBL', 'MNI']: possibly delisted; no timezone found
+$MORF: possibly delisted; no timezone found
+$MOG: possibly delisted; no timezone found
+$MOR: possibly delisted; no timezone found
+$MODN: possibly delisted; no timezone found
+
+25 Failed downloads:
+['MOMO', 'MORT', 'MOTI', 'MOS', 'MOGO', 'MPW', 'MOFG', 'MOD', 'MPWR', 'MOGU', 'MOTS', 'MORN', 'MPLX', 'MPX', 'MOO', 'MPC', 'MOH', 'MPB', 'MOV', 'MOG-B', 'MPAA']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['MORF', 'MOG', 'MOR', 'MODN']: possibly delisted; no timezone found
+$MRUS: possibly delisted; no timezone found
+$MRO: possibly delisted; no timezone found
+$MSBF: possibly delisted; no timezone found
+$MRTX: possibly delisted; no timezone found
+$MRNS: possibly delisted; no timezone found
+$MRCC: possibly delisted; no timezone found
+$MSG: possibly delisted; no timezone found
+
+25 Failed downloads:
+['MSBI', 'MSEX', 'MSB', 'MRC', 'MRCY', 'MRVL', 'MREO', 'MRTN', 'MRK', 'MRLN', 'MS', 'MRBK', 'MSC', 'MRAM', 'MSA', 'MRKR', 'MSCI', 'MSFT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['MRUS', 'MRO', 'MSBF', 'MRTX', 'MRNS', 'MRCC', 'MSG']: possibly delisted; no timezone found
+$MSON: possibly delisted; no timezone found
+$MTBC: possibly delisted; no timezone found
+$MTEM: possibly delisted; no timezone found
+$MTSC: possibly delisted; no timezone found
+$MTOR: possibly delisted; no timezone found
+
+25 Failed downloads:
+['MTDR', 'MTNB', 'MTB', 'MTG', 'MTD', 'MTR', 'MTEX', 'MTSI', 'MTLS', 'MSM', 'MSGS', 'MTRN', 'MTRX', 'MTC', 'MTN', 'MT', 'MSTR', 'MSI', 'MTH', 'MTCH']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['MSON', 'MTBC', 'MTEM', 'MTSC', 'MTOR']: possibly delisted; no timezone found
+$MVC: possibly delisted; no timezone found
+$MUI: possibly delisted; no timezone found
+$MXIM: possibly delisted; no timezone found
+$MYD: possibly delisted; no timezone found
+
+25 Failed downloads:
+['MVIS', 'MUX', 'MTW', 'MX', 'MVV', 'MTX', 'MXL', 'MUC', 'MUE', 'MXC', 'MTUM', 'MVBF', 'MUFG', 'MYE', 'MYFW', 'MXF', 'MTZ', 'MWA', 'MUB', 'MUSA', 'MU']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['MVC', 'MUI', 'MXIM', 'MYD']: possibly delisted; no timezone found
+$NBL: possibly delisted; no timezone found
+$MYOS: possibly delisted; no timezone found
+$MYL: possibly delisted; no timezone found
+$NAV: possibly delisted; no timezone found
+$NATI: possibly delisted; no timezone found
+$NARI: possibly delisted; no timezone found
+$NAVB: possibly delisted; no timezone found
+
+25 Failed downloads:
+['NBH', 'NAT', 'NAC', 'NBN', 'NAVI', 'NAD', 'NAOV', 'NAK', 'MYRG', 'MYGN', 'NBIX', 'MYO', 'NAIL', 'NBHC', 'NATH', 'NBR', 'MYI', 'NAN']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['NBL', 'MYOS', 'MYL', 'NAV', 'NATI', 'NARI', 'NAVB']: possibly delisted; no timezone found
+$NCR: possibly delisted; no timezone found
+$NEP: possibly delisted; no timezone found
+$NDP: possibly delisted; no timezone found
+$NEPT: possibly delisted; no timezone found
+$NBSE: possibly delisted; no timezone found
+
+25 Failed downloads:
+['NESR', 'NEOG', 'NCZ', 'NDLS', 'NCLH', 'NBTB', 'NEE', 'NCNA', 'NBY', 'NEM', 'NDAQ', 'NDSN', 'NC', 'NERV', 'NEA', 'NE', 'NEO', 'NEAR', 'NCMI', 'NEON']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['NCR', 'NEP', 'NDP', 'NEPT', 'NBSE']: possibly delisted; no timezone found
+$NGE: possibly delisted; no timezone found
+$NEWTL: possibly delisted; no timezone found
+$NGM: possibly delisted; no timezone found
+$NHF: possibly delisted; no timezone found
+$NETE: possibly delisted; no timezone found
+$NGHC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['NHC', 'NET', 'NGS', 'NFJ', 'NFLX', 'NGD', 'NGL', 'NEWT', 'NEWTI', 'NGG', 'NFG', 'NGVC', 'NG', 'NEXT', 'NFRA', 'NFE', 'NEXA', 'NFBK', 'NEU']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['NGE', 'NEWTL', 'NGM', 'NHF', 'NETE', 'NGHC']: possibly delisted; no timezone found
+$NLNK: possibly delisted; no timezone found
+$NKLA: possibly delisted; no timezone found
+$NLS: possibly delisted; no timezone found
+$NLSN: possibly delisted; no timezone found
+$NIB: possibly delisted; no timezone found
+
+25 Failed downloads:
+['NIO', 'NJR', 'NI', 'NKE', 'NHS', 'NKTR', 'NINE', 'NLY', 'NMFC', 'NMM', 'NLR', 'NHI', 'NIU', 'NL', 'NMIH', 'NKSH', 'NLST', 'NICE', 'NML', 'NKX']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['NLNK', 'NKLA', 'NLS', 'NLSN', 'NIB']: possibly delisted; no timezone found
+$NOVA: possibly delisted; no timezone found
+$NNA: possibly delisted; no timezone found
+
+25 Failed downloads:
+['NMRK', 'NOMD', 'NOBL', 'NOG', 'NP', 'NPK', 'NOW', 'NNBR', 'NMR', 'NMS', 'NOK', 'NORW', 'NNVC', 'NPO', 'NOA', 'NOAH', 'NMZ', 'NOVT', 'NOC', 'NMRD', 'NNI', 'NOV', 'NNN']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['NOVA', 'NNA']: possibly delisted; no timezone found
+$NR: possibly delisted; no timezone found
+$NPTN: possibly delisted; no timezone found
+$NRZ: possibly delisted; no timezone found
+$NS: possibly delisted; no timezone found
+$NSL: possibly delisted; no timezone found
+$NSTG: possibly delisted; no timezone found
+$NRBO: possibly delisted; no timezone found
+$NTCO: possibly delisted; no timezone found
+
+25 Failed downloads:
+['NSPR', 'NSP', 'NRO', 'NSSC', 'NTCT', 'NRIM', 'NSIT', 'NRGU', 'NRP', 'NSC', 'NTAP', 'NREF', 'NRG', 'NRK', 'NTB', 'NRGD', 'NRT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['NR', 'NPTN', 'NRZ', 'NS', 'NSL', 'NSTG', 'NRBO', 'NTCO']: possibly delisted; no timezone found
+$NTG: possibly delisted; no timezone found
+$NTN: possibly delisted; no timezone found
+$NUAN: possibly delisted; no timezone found
+$NURO: possibly delisted; no timezone found
+$NTP: possibly delisted; no timezone found
+$NUVA: possibly delisted; no timezone found
+$NUSI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['NTRS', 'NUE', 'NULG', 'NUV', 'NTES', 'NTR', 'NTLA', 'NTRA', 'NTGR', 'NULV', 'NTIP', 'NUW', 'NTIC', 'NUGT', 'NTWK', 'NTZ', 'NUSC', 'NUS']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['NTG', 'NTN', 'NUAN', 'NURO', 'NTP', 'NUVA', 'NUSI']: possibly delisted; no timezone found
+$NWLI: possibly delisted; no timezone found
+$NVRO: possibly delisted; no timezone found
+$NVEE: possibly delisted; no timezone found
+$NVCN: possibly delisted; no timezone found
+$NVTA: possibly delisted; no timezone found
+$NVIV: possibly delisted; no timezone found
+
+25 Failed downloads:
+['NVT', 'NWE', 'NVDA', 'NWBI', 'NVFY', 'NVAX', 'NVG', 'NVST', 'NVO', 'NVGS', 'NVS', 'NWFL', 'NVEC', 'NVMI', 'NWN', 'NWL', 'NWPX', 'NWS', 'NVR']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['NWLI', 'NVRO', 'NVEE', 'NVCN', 'NVTA', 'NVIV']: possibly delisted; no timezone found
+$OBLG: possibly delisted; no timezone found
+$OBCI: possibly delisted; no timezone found
+$NYCB: possibly delisted; no timezone found
+$NYMX: possibly delisted; no timezone found
+$OCFCP: possibly delisted; no timezone found
+$NYMTN: possibly delisted; no timezone found
+$NYMT: possibly delisted; no timezone found
+$NXJ: possibly delisted; no timezone found
+$OAS: possibly delisted; no timezone found
+
+25 Failed downloads:
+['NXST', 'O', 'NXRT', 'NXE', 'NWSA', 'NXTG', 'NX', 'NYT', 'NXP', 'OCGN', 'NXPI', 'OCFT', 'OCFC', 'NXTC', 'OC', 'NZF']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['OBLG', 'OBCI', 'NYCB', 'NYMX', 'OCFCP', 'NYMTN', 'NYMT', 'NXJ', 'OAS']: possibly delisted; no timezone found
+$OCN: possibly delisted; no timezone found
+$OCX: possibly delisted; no timezone found
+$OFC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['OCUL', 'ODC', 'ODFL', 'OFIX', 'ODP', 'OCSL', 'OI', 'OGE', 'OEC', 'OFED', 'OGS', 'OIH', 'OIS', 'OHI', 'OFLX', 'OGEN', 'OGI', 'OGIG', 'OFG', 'OII', 'OESX', 'OEF']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['OCN', 'OCX', 'OFC']: possibly delisted; no timezone found
+$ONE: possibly delisted; no timezone found
+$ONCT: possibly delisted; no timezone found
+
+25 Failed downloads:
+['OMCL', 'OMI', 'OLLI', 'OLED', 'OMEX', 'OMFS', 'ONEQ', 'OKE', 'ONCY', 'ONEW', 'OMF', 'OMAB', 'ONEY', 'OLN', 'OMFL', 'OKTA', 'ONEO', 'ONEV', 'OLP', 'ONB', 'OMC', 'OMER', 'ON']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ONE', 'ONCT']: possibly delisted; no timezone found
+$OPTN: possibly delisted; no timezone found
+$OPB: possibly delisted; no timezone found
+$OPGN: possibly delisted; no timezone found
+$ONVO: possibly delisted; no timezone found
+$ORAN: possibly delisted; no timezone found
+$OPINL: possibly delisted; no timezone found
+$ORBC: possibly delisted; no timezone found
+$OPOF: possibly delisted; no timezone found
+
+25 Failed downloads:
+['OPRT', 'ONTX', 'ORC', 'ONTO', 'OPY', 'OPRA', 'OPTT', 'OR', 'ORGO', 'OPI', 'OPCH', 'ORI', 'OOMA', 'OPRX', 'OPK', 'ORA', 'ORCL']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['OPTN', 'OPB', 'OPGN', 'ONVO', 'ORAN', 'OPINL', 'ORBC', 'OPOF']: possibly delisted; no timezone found
+$ORTX: possibly delisted; no timezone found
+$OTEL: possibly delisted; no timezone found
+$OSTK: possibly delisted; no timezone found
+$OTIC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['OSG', 'OUT', 'OUSA', 'OUNZ', 'ORMP', 'OVBC', 'OTTR', 'OSUR', 'OSIS', 'OTIS', 'OSBC', 'ORLY', 'OTLK', 'OSW', 'OSS', 'OSK', 'OUSM', 'ORN', 'ORIC', 'OSPN', 'OTEX']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ORTX', 'OTEL', 'OSTK', 'OTIC']: possibly delisted; no timezone found
+$PACW: possibly delisted; no timezone found
+$OXSQL: possibly delisted; no timezone found
+$OXFD: possibly delisted; no timezone found
+$PACD: possibly delisted; no timezone found
+
+25 Failed downloads:
+['OVID', 'OXLC', 'OZK', 'PACK', 'PAG', 'OVS', 'OVV', 'OXSQ', 'OXY', 'OXBR', 'OVLY', 'OXM', 'PAGP', 'PAHC', 'OXSQZ', 'PAGS', 'PAA', 'PACB', 'PALL', 'PAAS', 'OXLCM']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['PACW', 'OXSQL', 'OXFD', 'PACD']: possibly delisted; no timezone found
+$PBFX: possibly delisted; no timezone found
+$PBCT: possibly delisted; no timezone found
+
+25 Failed downloads:
+['PBH', 'PASG', 'PAWZ', 'PAM', 'PBE', 'PAVE', 'PBF', 'PAVMZ', 'PATK', 'PBHC', 'PBA', 'PBP', 'PAYX', 'PARR', 'PAYC', 'PANL', 'PBD', 'PAR', 'PB', 'PBI', 'PAVM', 'PANW', 'PBJ']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['PBFX', 'PBCT']: possibly delisted; no timezone found
+$PCOM: possibly delisted; no timezone found
+$PBPB: possibly delisted; no timezone found
+$PCK: possibly delisted; no timezone found
+$PCTI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['PBYI', 'PBR-A', 'PCAR', 'PCY', 'PCN', 'PCQ', 'PD', 'PCVX', 'PBR', 'PBW', 'PCRX', 'PCTY', 'PCEF', 'PBUS', 'PBT', 'PCF', 'PCYO', 'PCG', 'PCH', 'PCB', 'PCI']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['PCOM', 'PBPB', 'PCK', 'PCTI']: possibly delisted; no timezone found
+$PEGI: possibly delisted; no timezone found
+$PDCO: possibly delisted; no timezone found
+$PEI: possibly delisted; no timezone found
+$PDLI: possibly delisted; no timezone found
+$PEAK: possibly delisted; no timezone found
+$PEIX: possibly delisted; no timezone found
+$PE: possibly delisted; no timezone found
+$PDCE: possibly delisted; no timezone found
+
+25 Failed downloads:
+['PEN', 'PEG', 'PDBC', 'PDEX', 'PDS', 'PDD', 'PDI', 'PEBO', 'PEO', 'PED', 'PDFS', 'PEGA', 'PENN', 'PDLB', 'PDT', 'PEJ', 'PDM']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['PEGI', 'PDCO', 'PEI', 'PDLI', 'PEAK', 'PEIX', 'PE', 'PDCE']: possibly delisted; no timezone found
+$PFIE: possibly delisted; no timezone found
+$PFSW: possibly delisted; no timezone found
+$PFMT: possibly delisted; no timezone found
+$PFC: possibly delisted; no timezone found
+$PFPT: possibly delisted; no timezone found
+$PFNX: possibly delisted; no timezone found
+$PETQ: possibly delisted; no timezone found
+
+25 Failed downloads:
+['PFSI', 'PERI', 'PFF', 'PFFL', 'PETS', 'PFG', 'PFFD', 'PETZ', 'PFE', 'PEP', 'PFM', 'PESI', 'PFS', 'PFLT', 'PFXF', 'PFBC', 'PFL', 'PEY']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['PFIE', 'PFSW', 'PFMT', 'PFC', 'PFPT', 'PFNX', 'PETQ']: possibly delisted; no timezone found
+$PHD: possibly delisted; no timezone found
+$PGTI: possibly delisted; no timezone found
+$PGNX: possibly delisted; no timezone found
+
+25 Failed downloads:
+['PHAT', 'PHK', 'PGNY', 'PHIO', 'PHDG', 'PHM', 'PGZ', 'PHGE', 'PGR', 'PGX', 'PGJ', 'PGF', 'PG', 'PHO', 'PHI', 'PGEN', 'PGC', 'PHG', 'PHB', 'PH', 'PGP', 'PGRE']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['PHD', 'PGTI', 'PGNX']: possibly delisted; no timezone found
+$PKI: possibly delisted; no timezone found
+$PIRS: possibly delisted; no timezone found
+$PHX: possibly delisted; no timezone found
+$PHT: possibly delisted; no timezone found
+$PIR: possibly delisted; no timezone found
+$PIXY: possibly delisted; no timezone found
+
+25 Failed downloads:
+['PHUN', 'PICK', 'PK', 'PII', 'PINC', 'PI', 'PKW', 'PIO', 'PKG', 'PKOH', 'PHYS', 'PINE', 'PKB', 'PJT', 'PKE', 'PINS', 'PKX', 'PJP', 'PID']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['PKI', 'PIRS', 'PHX', 'PHT', 'PIR', 'PIXY']: possibly delisted; no timezone found
+$PLL: possibly delisted; no timezone found
+$PLYA: possibly delisted; no timezone found
+$PLM: possibly delisted; no timezone found
+$PMF: possibly delisted; no timezone found
+$PMBC: possibly delisted; no timezone found
+$PMD: possibly delisted; no timezone found
+$PLXP: possibly delisted; no timezone found
+
+25 Failed downloads:
+['PLSE', 'PLXS', 'PLUG', 'PLUS', 'PM', 'PLRX', 'PLMR', 'PLBC', 'PLX', 'PLD', 'PMAY', 'PLPC', 'PLT', 'PLCE', 'PLAB', 'PLG', 'PLOW', 'PLAY']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['PLL', 'PLYA', 'PLM', 'PMF', 'PMBC', 'PMD', 'PLXP']: possibly delisted; no timezone found
+$PMX: possibly delisted; no timezone found
+$POTX: possibly delisted; no timezone found
+$POPE: possibly delisted; no timezone found
+$POL: possibly delisted; no timezone found
+$PNM: possibly delisted; no timezone found
+$PNF: possibly delisted; no timezone found
+
+25 Failed downloads:
+['POOL', 'PMO', 'PNNT', 'PNI', 'POWL', 'POWI', 'PNTG', 'PNQI', 'PNR', 'POLA', 'POAI', 'PNFP', 'PODD', 'POST', 'PNW', 'PMT', 'PML', 'PNC', 'POR']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['PMX', 'POTX', 'POPE', 'POL', 'PNM', 'PNF']: possibly delisted; no timezone found
+$PRFT: possibly delisted; no timezone found
+$PRCP: possibly delisted; no timezone found
+$PPR: possibly delisted; no timezone found
+$PRAH: possibly delisted; no timezone found
+$PPBI: possibly delisted; no timezone found
+$PRGX: possibly delisted; no timezone found
+
+25 Failed downloads:
+['PRLB', 'PRA', 'PPHI', 'PPL', 'PPH', 'PPT', 'PRFZ', 'PPG', 'PPC', 'PPA', 'PRI', 'PRGO', 'PRIM', 'PRK', 'PRDO', 'PPLT', 'PRF', 'PRAA', 'PRGS']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['PRFT', 'PRCP', 'PPR', 'PRAH', 'PPBI', 'PRGX']: possibly delisted; no timezone found
+$PRSC: possibly delisted; no timezone found
+$PRMW: possibly delisted; no timezone found
+$PRTK: possibly delisted; no timezone found
+
+25 Failed downloads:
+['PRTS', 'PRPH', 'PSCD', 'PSCE', 'PSCT', 'PSI', 'PRPL', 'PSF', 'PRQR', 'PRNT', 'PSA', 'PRPO', 'PRTH', 'PSEC', 'PROF', 'PSK', 'PRU', 'PRO', 'PRT', 'PRTA', 'PSHG', 'PROV']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['PRSC', 'PRMW', 'PRTK']: possibly delisted; no timezone found
+$PSTI: possibly delisted; no timezone found
+$PSXP: possibly delisted; no timezone found
+$PTLA: possibly delisted; no timezone found
+$PTMN: possibly delisted; no timezone found
+
+25 Failed downloads:
+['PT', 'PSTL', 'PSX', 'PSQ', 'PTCT', 'PTLC', 'PSMT', 'PTGX', 'PTN', 'PSL', 'PSR', 'PTC', 'PTH', 'PTF', 'PSNL', 'PTEN', 'PSN', 'PSTV', 'PSTG', 'PSO', 'PST']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['PSTI', 'PSXP', 'PTLA', 'PTMN']: possibly delisted; no timezone found
+$PTSI: possibly delisted; no timezone found
+$PTNR: possibly delisted; no timezone found
+$PWFL: possibly delisted; no timezone found
+$PVG: possibly delisted; no timezone found
+$PWOD: possibly delisted; no timezone found
+$PTR: possibly delisted; no timezone found
+$PXD: possibly delisted; no timezone found
+
+25 Failed downloads:
+['PUMP', 'PXH', 'PUK', 'PXS', 'PULM', 'PTON', 'PULS', 'PWR', 'PXJ', 'PW', 'PXF', 'PVL', 'PVH', 'PVBC', 'PWV', 'PXI', 'PXLW', 'PTY']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['PTSI', 'PTNR', 'PWFL', 'PVG', 'PWOD', 'PTR', 'PXD']: possibly delisted; no timezone found
+$QIWI: possibly delisted; no timezone found
+$QEP: possibly delisted; no timezone found
+$QADA: possibly delisted; no timezone found
+$PZN: possibly delisted; no timezone found
+$PZC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['QDEL', 'PZA', 'QCOM', 'QCLN', 'QLV', 'QD', 'QAI', 'PZZA', 'QCRH', 'PYPL', 'QFIN', 'QGEN', 'QLD', 'QLYS', 'QGRO', 'QID', 'QDEF', 'QBAK', 'QLVD', 'QMCO']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['QIWI', 'QEP', 'QADA', 'PZN', 'PZC']: possibly delisted; no timezone found
+$QRTEA: possibly delisted; no timezone found
+$QUMU: possibly delisted; no timezone found
+$QTS: possibly delisted; no timezone found
+$QTNT: possibly delisted; no timezone found
+
+25 Failed downloads:
+['QYLD', 'QQEW', 'QTEC', 'QVCD', 'QTWO', 'QNST', 'QTUM', 'R', 'QURE', 'QTRX', 'QQQ', 'QUIK', 'RA', 'QRVO', 'QQQX', 'QUAL', 'QSR', 'QUS', 'QUAD', 'QRHC', 'QQQE']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['QRTEA', 'QUMU', 'QTS', 'QTNT']: possibly delisted; no timezone found
+$RADA: possibly delisted; no timezone found
+$RCII: possibly delisted; no timezone found
+$RBS: possibly delisted; no timezone found
+$RAD: possibly delisted; no timezone found
+$RCM: possibly delisted; no timezone found
+$RAPT: possibly delisted; no timezone found
+
+25 Failed downloads:
+['RCMT', 'RCKY', 'RCEL', 'RCL', 'RAMP', 'RAVE', 'RBB', 'RAND', 'RAAX', 'RBCAA', 'RAIL', 'RBC', 'RARE', 'RACE', 'RBBN', 'RCI', 'RBA', 'RCON', 'RCKT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['RADA', 'RCII', 'RBS', 'RAD', 'RCM', 'RAPT']: possibly delisted; no timezone found
+$RDFN: possibly delisted; no timezone found
+$RDS-A: possibly delisted; no timezone found
+$RE: possibly delisted; no timezone found
+$RDUS: possibly delisted; no timezone found
+$RECN: possibly delisted; no timezone found
+$REGI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['RDI', 'REGL', 'RDN', 'REKR', 'RDCM', 'RCUS', 'RDHL', 'RDVY', 'REI', 'RDWR', 'REGN', 'RDNT', 'REED', 'REFR', 'REG', 'RDOG', 'RDY', 'REAL', 'RDIV']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['RDFN', 'RDS-A', 'RE', 'RDUS', 'RECN', 'REGI']: possibly delisted; no timezone found
+$REV: possibly delisted; no timezone found
+$REPH: possibly delisted; no timezone found
+$RESN: possibly delisted; no timezone found
+$RESI: possibly delisted; no timezone found
+$RENN: possibly delisted; no timezone found
+$RFP: possibly delisted; no timezone found
+
+25 Failed downloads:
+['REPL', 'REZI', 'RGA', 'RETL', 'REYN', 'REM', 'RES', 'REX', 'REZ', 'REXR', 'RELX', 'RGEN', 'RELL', 'RGCO', 'RFIL', 'RGLD', 'RF', 'REMX', 'REVG']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['REV', 'REPH', 'RESN', 'RESI', 'RENN', 'RFP']: possibly delisted; no timezone found
+$RGLS: possibly delisted; no timezone found
+$RILYO: possibly delisted; no timezone found
+$RILYM: possibly delisted; no timezone found
+
+25 Failed downloads:
+['RGT', 'RGP', 'RJF', 'RGR', 'RGS', 'RILYZ', 'RIGL', 'RICK', 'RIV', 'RKDA', 'RILYN', 'RILYP', 'RING', 'RIG', 'RL', 'RHP', 'RH', 'RIO', 'RILYG', 'RIBT', 'RILY', 'RHI']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['RGLS', 'RILYO', 'RILYM']: possibly delisted; no timezone found
+$RNET: possibly delisted; no timezone found
+$RLGY: possibly delisted; no timezone found
+$RMBL: possibly delisted; no timezone found
+$RLH: possibly delisted; no timezone found
+$RNWK: possibly delisted; no timezone found
+
+25 Failed downloads:
+['RNGR', 'RMR', 'RMAX', 'RMCF', 'RLI', 'ROAD', 'RLMD', 'RNG', 'RMD', 'RNR', 'RMTI', 'RMBS', 'ROBO', 'RNST', 'RM', 'RMNI', 'RNA', 'RLJ', 'RNP', 'RLGT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['RNET', 'RLGY', 'RMBL', 'RLH', 'RNWK']: possibly delisted; no timezone found
+$RPAI: possibly delisted; no timezone found
+$ROIC: possibly delisted; no timezone found
+$ROLL: possibly delisted; no timezone found
+$RP: possibly delisted; no timezone found
+$ROSE: possibly delisted; no timezone found
+
+25 Failed downloads:
+['RPAY', 'RODM', 'RPV', 'ROL', 'ROKU', 'ROCK', 'RQI', 'ROP', 'ROUS', 'RPRX', 'RPM', 'RPG', 'RPD', 'ROBT', 'RRBI', 'RPTX', 'ROG', 'ROST', 'RPT', 'ROK']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['RPAI', 'ROIC', 'ROLL', 'RP', 'ROSE']: possibly delisted; no timezone found
+$RUTH: possibly delisted; no timezone found
+$RST: possibly delisted; no timezone found
+$RRD: possibly delisted; no timezone found
+$RTRX: possibly delisted; no timezone found
+$RUBY: possibly delisted; no timezone found
+$RSX: possibly delisted; no timezone found
+$RTIX: possibly delisted; no timezone found
+$RVNC: possibly delisted; no timezone found
+
+25 Failed downloads:
+['RVP', 'RRR', 'RUSHA', 'RSSS', 'RSF', 'RSP', 'RVLV', 'RUSHB', 'RTH', 'RSG', 'RRC', 'RUN', 'RUBI', 'RVMD', 'RRTS', 'RS', 'RRGB']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['RUTH', 'RST', 'RRD', 'RTRX', 'RUBY', 'RSX', 'RTIX', 'RVNC']: possibly delisted; no timezone found
+$RWLK: possibly delisted; no timezone found
+$SAFM: possibly delisted; no timezone found
+$SAGE: possibly delisted; no timezone found
+$SAEX: possibly delisted; no timezone found
+
+25 Failed downloads:
+['RZV', 'RYAM', 'S', 'SAFT', 'RWL', 'RYAAY', 'RYTM', 'SAH', 'SABR', 'RXL', 'RWT', 'RWO', 'RY', 'RWJ', 'RWK', 'RYI', 'SAIA', 'SAIC', 'RWR', 'SA', 'RVT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['RWLK', 'SAFM', 'SAGE', 'SAEX']: possibly delisted; no timezone found
+$SBT: possibly delisted; no timezone found
+$SBGL: possibly delisted; no timezone found
+$SAVA: possibly delisted; no timezone found
+$SBBX: possibly delisted; no timezone found
+$SASR: possibly delisted; no timezone found
+$SBBA: possibly delisted; no timezone found
+$SAND: possibly delisted; no timezone found
+$SAVE: possibly delisted; no timezone found
+$SALT: possibly delisted; no timezone found
+
+25 Failed downloads:
+['SB', 'SBSI', 'SAR', 'SBCF', 'SBNY', 'SBS', 'SANM', 'SBFG', 'SATS', 'SBAC', 'SBGI', 'SAN', 'SBI', 'SAM', 'SBR', 'SBLK']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['SBT', 'SBGL', 'SAVA', 'SBBX', 'SASR', 'SBBA', 'SAND', 'SAVE', 'SALT']: possibly delisted; no timezone found
+$SC: possibly delisted; no timezone found
+$SCHN: possibly delisted; no timezone found
+$SCS: possibly delisted; no timezone found
+
+25 Failed downloads:
+['SCHE', 'SCHH', 'SCHP', 'SCHL', 'SCM', 'SCHA', 'SCL', 'SCCO', 'SCHM', 'SCO', 'SCHF', 'SBUX', 'SCHG', 'SCHZ', 'SCHV', 'SCHB', 'SCHR', 'SCHX', 'SCHW', 'SCI', 'SCHC', 'SCHD']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['SC', 'SCHN', 'SCS']: possibly delisted; no timezone found
+$SCU: possibly delisted; no timezone found
+$SEM: possibly delisted; no timezone found
+$SEAS: possibly delisted; no timezone found
+$SECO: possibly delisted; no timezone found
+$SCX: possibly delisted; no timezone found
+
+25 Failed downloads:
+['SDRL', 'SDGR', 'SE', 'SCZ', 'SEED', 'SDP', 'SEB', 'SEAC', 'SEE', 'SD', 'SDOG', 'SDS', 'SEIC', 'SCVL', 'SCYX', 'SCSC', 'SDY', 'SENEA', 'SDVY', 'SDOW']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['SCU', 'SEM', 'SEAS', 'SECO', 'SCX']: possibly delisted; no timezone found
+$SGEN: possibly delisted; no timezone found
+$SFUN: possibly delisted; no timezone found
+$SGMS: possibly delisted; no timezone found
+$SFE: possibly delisted; no timezone found
+$SHLO: possibly delisted; no timezone found
+$SGG: possibly delisted; no timezone found
+$SHI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['SFBS', 'SG', 'SFBC', 'SF', 'SFM', 'SGRY', 'SHIP', 'SGU', 'SHEN', 'SERV', 'SGMO', 'SGC', 'SFL', 'SENS', 'SH', 'SHG', 'SGOL', 'SFNC']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['SGEN', 'SFUN', 'SGMS', 'SFE', 'SHLO', 'SGG', 'SHI']: possibly delisted; no timezone found
+$SILK: possibly delisted; no timezone found
+$SINA: possibly delisted; no timezone found
+$SHLX: possibly delisted; no timezone found
+$SIEN: possibly delisted; no timezone found
+
+25 Failed downloads:
+['SIMO', 'SII', 'SILJ', 'SHYG', 'SHY', 'SHOP', 'SIL', 'SIGI', 'SHOO', 'SILC', 'SIF', 'SID', 'SIG', 'SHW', 'SHM', 'SIFY', 'SIBN', 'SIGA', 'SHO', 'SIM', 'SHV']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['SILK', 'SINA', 'SHLX', 'SIEN']: possibly delisted; no timezone found
+$SJR: possibly delisted; no timezone found
+$SJI: possibly delisted; no timezone found
+$SJW: possibly delisted; no timezone found
+$SKX: possibly delisted; no timezone found
+$SIVB: possibly delisted; no timezone found
+$SLCA: possibly delisted; no timezone found
+
+25 Failed downloads:
+['SITE', 'SJT', 'SKT', 'SKY', 'SKF', 'SITC', 'SJM', 'SINT', 'SLB', 'SJ', 'SKM', 'SIVR', 'SITM', 'SKYW', 'SIRI', 'SKYY', 'SIX', 'SJNK', 'SIZE']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['SJR', 'SJI', 'SJW', 'SKX', 'SIVB', 'SLCA']: possibly delisted; no timezone found
+$SLY: possibly delisted; no timezone found
+$SMAR: possibly delisted; no timezone found
+$SMED: possibly delisted; no timezone found
+
+25 Failed downloads:
+['SMCI', 'SMH', 'SLF', 'SLRC', 'SLNO', 'SLG', 'SMDV', 'SMG', 'SLGL', 'SLM', 'SLV', 'SLX', 'SM', 'SMIN', 'SMBC', 'SLDB', 'SLGN', 'SLYG', 'SLYV', 'SMFG', 'SLS', 'SLP']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['SLY', 'SMAR', 'SMED']: possibly delisted; no timezone found
+$SMMF: possibly delisted; no timezone found
+$SNP: possibly delisted; no timezone found
+$SMTX: possibly delisted; no timezone found
+$SMLP: possibly delisted; no timezone found
+$SMM: possibly delisted; no timezone found
+
+25 Failed downloads:
+['SMMT', 'SMLF', 'SMP', 'SNDX', 'SMIT', 'SNCR', 'SMSI', 'SMTC', 'SNPS', 'SNOA', 'SMPL', 'SNPE', 'SNDL', 'SMOG', 'SNAP', 'SND', 'SNA', 'SMRT', 'SNN', 'SNDR']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['SMMF', 'SNP', 'SMTX', 'SMLP', 'SMM']: possibly delisted; no timezone found
+$SP: possibly delisted; no timezone found
+$SNR: possibly delisted; no timezone found
+$SPAR: possibly delisted; no timezone found
+$SOLO: possibly delisted; no timezone found
+$SOHO: possibly delisted; no timezone found
+$SOI: possibly delisted; no timezone found
+$SORL: possibly delisted; no timezone found
+$SNSS: possibly delisted; no timezone found
+
+25 Failed downloads:
+['SONN', 'SOHOO', 'SOHOB', 'SONO', 'SNV', 'SOYB', 'SNSR', 'SOXX', 'SO', 'SOL', 'SPAB', 'SOFO', 'SNY', 'SON', 'SNX', 'SOHU', 'SOXS']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['SP', 'SNR', 'SPAR', 'SOLO', 'SOHO', 'SOI', 'SORL', 'SNSS']: possibly delisted; no timezone found
+$SPI: possibly delisted; no timezone found
+$SPEX: possibly delisted; no timezone found
+$SPHS: possibly delisted; no timezone found
+$SPLP: possibly delisted; no timezone found
+$SPKE: possibly delisted; no timezone found
+$SPLK: possibly delisted; no timezone found
+
+25 Failed downloads:
+['SPCB', 'SPFI', 'SPH', 'SPB', 'SPMO', 'SPMD', 'SPCE', 'SPHQ', 'SPG', 'SPHB', 'SPIB', 'SPHD', 'SPLG', 'SPEM', 'SPDN', 'SPHY', 'SPIP', 'SPDW', 'SPMB']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['SPI', 'SPEX', 'SPHS', 'SPLP', 'SPKE', 'SPLK']: possibly delisted; no timezone found
+$SPTN: possibly delisted; no timezone found
+
+25 Failed downloads:
+['SPT', 'SPXS', 'SPTS', 'SPTI', 'SPWH', 'SPYV', 'SPY', 'SPSM', 'SPSC', 'SPWR', 'SPNS', 'SPOT', 'SPTM', 'SPXT', 'SPXL', 'SPXE', 'SPXV', 'SPYG', 'SPVM', 'SPXU', 'SPRO', 'SPOK', 'SPR', 'SPXC']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['SPTN']: possibly delisted; no timezone found
+$SRCL: possibly delisted; no timezone found
+$SSI: possibly delisted; no timezone found
+$SRLP: possibly delisted; no timezone found
+$SSW: possibly delisted; no timezone found
+$SRT: possibly delisted; no timezone found
+$SRC: possibly delisted; no timezone found
+$SQBG: possibly delisted; no timezone found
+$SREV: possibly delisted; no timezone found
+
+25 Failed downloads:
+['SQNS', 'SSO', 'SSL', 'SRCE', 'SRI', 'SSP', 'SRNE', 'SRE', 'SRDX', 'SQM', 'SSB', 'SQQQ', 'SRV', 'SRLN', 'SR', 'SSD', 'SSTK']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['SRCL', 'SSI', 'SRLP', 'SSW', 'SRT', 'SRC', 'SQBG', 'SREV']: possibly delisted; no timezone found
+$STAR: possibly delisted; no timezone found
+$STOR: possibly delisted; no timezone found
+$STFC: possibly delisted; no timezone found
+$STL: possibly delisted; no timezone found
+$STAY: possibly delisted; no timezone found
+$STRM: possibly delisted; no timezone found
+$STON: possibly delisted; no timezone found
+$STMP: possibly delisted; no timezone found
+$STML: possibly delisted; no timezone found
+
+25 Failed downloads:
+['STAG', 'STLD', 'STIP', 'STKL', 'STI', 'STBA', 'STRL', 'SSYS', 'STAA', 'STE', 'STRA', 'STM', 'STNG', 'STWD', 'ST', 'STC']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['STAR', 'STOR', 'STFC', 'STL', 'STAY', 'STRM', 'STON', 'STMP', 'STML']: possibly delisted; no timezone found
+$SUM: possibly delisted; no timezone found
+$SUP: possibly delisted; no timezone found
+$SUNW: possibly delisted; no timezone found
+$SWI: possibly delisted; no timezone found
+$SVT: possibly delisted; no timezone found
+$SWIR: possibly delisted; no timezone found
+
+25 Failed downloads:
+['SUB', 'SWK', 'STZ', 'SVM', 'SUSA', 'SU', 'SUPV', 'SUI', 'SUNS', 'SVRA', 'SVXY', 'SUPN', 'SWBI', 'STXS', 'SVA', 'SUN', 'SUSL', 'SWKS', 'STX']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['SUM', 'SUP', 'SUNW', 'SWI', 'SVT', 'SWIR']: possibly delisted; no timezone found
+$SWN: possibly delisted; no timezone found
+$SWTX: possibly delisted; no timezone found
+$SYNC: possibly delisted; no timezone found
+$SYX: possibly delisted; no timezone found
+$SWM: possibly delisted; no timezone found
+$TA: possibly delisted; no timezone found
+$SYNL: possibly delisted; no timezone found
+$SYKE: possibly delisted; no timezone found
+
+25 Failed downloads:
+['SYBX', 'TAGS', 'TACT', 'TAIT', 'SYK', 'SYPR', 'SWZ', 'SY', 'SXI', 'T', 'SWX', 'TAC', 'SXC', 'TAK', 'SYY', 'SYBT', 'SYNA']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['SWN', 'SWTX', 'SYNC', 'SYX', 'SWM', 'TA', 'SYNL', 'SYKE']: possibly delisted; no timezone found
+$TCO: possibly delisted; no timezone found
+$TARO: possibly delisted; no timezone found
+$TAST: possibly delisted; no timezone found
+$TBK: possibly delisted; no timezone found
+$TBLT: possibly delisted; no timezone found
+$TCON: possibly delisted; no timezone found
+$TCP: possibly delisted; no timezone found
+$TBNK: possibly delisted; no timezone found
+
+25 Failed downloads:
+['TBIO', 'TCCO', 'TAN', 'TBPH', 'TCBK', 'TAOP', 'TATT', 'TAYD', 'TBBK', 'TC', 'TALO', 'TAXF', 'TARA', 'TAP', 'TBT', 'TAL', 'TCOM']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['TCO', 'TARO', 'TAST', 'TBK', 'TBLT', 'TCON', 'TCP', 'TBNK']: possibly delisted; no timezone found
+$TEDU: possibly delisted; no timezone found
+$TCRD: possibly delisted; no timezone found
+$TCS: possibly delisted; no timezone found
+$TELL: possibly delisted; no timezone found
+$TECD: possibly delisted; no timezone found
+
+25 Failed downloads:
+['TELA', 'TECL', 'TDW', 'TEF', 'TDOC', 'TCX', 'TDIV', 'TDS', 'TECH', 'TDV', 'TEL', 'TEN', 'TDC', 'TECS', 'TECK', 'TEAM', 'TDY', 'TENB', 'TCPC', 'TD']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['TEDU', 'TCRD', 'TCS', 'TELL', 'TECD']: possibly delisted; no timezone found
+$TESS: possibly delisted; no timezone found
+$TERP: possibly delisted; no timezone found
+$TGP: possibly delisted; no timezone found
+$TGH: possibly delisted; no timezone found
+$TGI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['TH', 'TFLO', 'TEO', 'TGT', 'TGTX', 'TER', 'TG', 'TEX', 'TGE', 'TEVA', 'TENX', 'TGEN', 'TFI', 'TGB', 'TGNA', 'TFX', 'TGLS', 'TFII', 'TGS', 'TFC']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['TESS', 'TERP', 'TGP', 'TGH', 'TGI']: possibly delisted; no timezone found
+$THS: possibly delisted; no timezone found
+$THTX: possibly delisted; no timezone found
+$TIF: possibly delisted; no timezone found
+$TIVO: possibly delisted; no timezone found
+
+25 Failed downloads:
+['THY', 'THW', 'THQ', 'TITN', 'THC', 'THR', 'TILE', 'TK', 'THNQ', 'THFF', 'THO', 'TIP', 'TJX', 'TKR', 'TISI', 'TKC', 'THG', 'THRM', 'TIGR', 'TIGO', 'TIPT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['THS', 'THTX', 'TIF', 'TIVO']: possibly delisted; no timezone found
+$TMST: possibly delisted; no timezone found
+$TNAV: possibly delisted; no timezone found
+$TNP: possibly delisted; no timezone found
+$TLI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['TMHC', 'TLYS', 'TMP', 'TNC', 'TNK', 'TMDX', 'TMO', 'TLT', 'TNXP', 'TLK', 'TNET', 'TNA', 'TMF', 'TMV', 'TLSA', 'TNDM', 'TME', 'TMUS', 'TLTE', 'TLH', 'TM']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['TMST', 'TNAV', 'TNP', 'TLI']: possibly delisted; no timezone found
+$TPX: possibly delisted; no timezone found
+$TREC: possibly delisted; no timezone found
+$TPRE: possibly delisted; no timezone found
+$TRCH: possibly delisted; no timezone found
+
+25 Failed downloads:
+['TOLZ', 'TRC', 'TPVG', 'TPH', 'TRGP', 'TPR', 'TREE', 'TOT', 'TRI', 'TPL', 'TOWN', 'TQQQ', 'TOPS', 'TREX', 'TOUR', 'TPZ', 'TOL', 'TPB', 'TOTL', 'TR', 'TPC']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['TPX', 'TREC', 'TPRE', 'TRCH']: possibly delisted; no timezone found
+$TRNX: possibly delisted; no timezone found
+$TRUE: possibly delisted; no timezone found
+$TROV: possibly delisted; no timezone found
+$TRQ: possibly delisted; no timezone found
+
+25 Failed downloads:
+['TRU', 'TRX', 'TRIL', 'TRS', 'TRN', 'TRNS', 'TRUP', 'TROW', 'TRVN', 'TRVG', 'TROX', 'TRST', 'TRMD', 'TRIP', 'TRNO', 'TRV', 'TRMB', 'TRTX', 'TRMK', 'TRVI', 'TRP']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['TRNX', 'TRUE', 'TROV', 'TRQ']: possibly delisted; no timezone found
+$TSLF: possibly delisted; no timezone found
+$TTAI: possibly delisted; no timezone found
+$TRXC: possibly delisted; no timezone found
+$TSC: possibly delisted; no timezone found
+$TSRI: possibly delisted; no timezone found
+$TSU: possibly delisted; no timezone found
+$TTAC: possibly delisted; no timezone found
+$TTM: possibly delisted; no timezone found
+
+25 Failed downloads:
+['TSEM', 'TTEK', 'TT', 'TSN', 'TSBK', 'TS', 'TSLX', 'TTC', 'TTI', 'TSLA', 'TSI', 'TSE', 'TTGT', 'TSM', 'TSQ', 'TTEC', 'TSCO']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['TSLF', 'TTAI', 'TRXC', 'TSC', 'TSRI', 'TSU', 'TTAC', 'TTM']: possibly delisted; no timezone found
+$TWTR: possibly delisted; no timezone found
+$TUES: possibly delisted; no timezone found
+$TTPH: possibly delisted; no timezone found
+$TUP: possibly delisted; no timezone found
+$TWMC: possibly delisted; no timezone found
+$TTP: possibly delisted; no timezone found
+$TTNP: possibly delisted; no timezone found
+$TWOU: possibly delisted; no timezone found
+
+25 Failed downloads:
+['TTOO', 'TWI', 'TTWO', 'TUSK', 'TWO', 'TW', 'TX', 'TTMI', 'TWST', 'TXG', 'TWLO', 'TV', 'TXMD', 'TU', 'TUR', 'TWIN', 'TTT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['TWTR', 'TUES', 'TTPH', 'TUP', 'TWMC', 'TTP', 'TTNP', 'TWOU']: possibly delisted; no timezone found
+$UCBIO: possibly delisted; no timezone found
+$UBX: possibly delisted; no timezone found
+$UBA: possibly delisted; no timezone found
+$UCBI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['UAL', 'TYD', 'TY', 'TYL', 'UBSI', 'UAA', 'UAN', 'TXRH', 'UBS', 'UCO', 'TZOO', 'UAE', 'TYG', 'TXT', 'UCIB', 'UBER', 'TZA', 'TYO', 'UAVS', 'UA', 'TXN']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['UCBIO', 'UBX', 'UBA', 'UCBI']: possibly delisted; no timezone found
+$UEPS: possibly delisted; no timezone found
+$UFS: possibly delisted; no timezone found
+
+25 Failed downloads:
+['UFPT', 'UFEB', 'UI', 'UHT', 'UDN', 'UEC', 'UG', 'UDR', 'UHS', 'UEIC', 'UFCS', 'UIS', 'UEVM', 'UE', 'UCTT', 'UDOW', 'UL', 'UHAL', 'UFPI', 'UGP', 'UFI', 'UGA', 'UGI']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['UEPS', 'UFS']: possibly delisted; no timezone found
+$UNT: possibly delisted; no timezone found
+$UMPQ: possibly delisted; no timezone found
+
+25 Failed downloads:
+['UNG', 'UNB', 'UNM', 'URA', 'UMH', 'ULTA', 'ULH', 'UNF', 'UPWK', 'UN', 'UONEK', 'UMC', 'UNTY', 'UNIT', 'UPS', 'UPRO', 'URBN', 'UNFI', 'UMBF', 'UOCT', 'UNH', 'UPLD', 'UNP']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['UNT', 'UMPQ']: possibly delisted; no timezone found
+$USM: possibly delisted; no timezone found
+$USAK: possibly delisted; no timezone found
+$USAP: possibly delisted; no timezone found
+$USCR: possibly delisted; no timezone found
+
+25 Failed downloads:
+['USNA', 'URG', 'USIG', 'USLM', 'USMC', 'USFD', 'USFR', 'USB', 'USD', 'USA', 'USAS', 'USMF', 'USDU', 'URTH', 'USDP', 'URI', 'USL', 'USAC', 'USMV', 'USEG', 'USHY']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['USM', 'USAK', 'USAP', 'USCR']: possibly delisted; no timezone found
+
+25 Failed downloads:
+['UST', 'UUP', 'USPH', 'USRT', 'VALE', 'UVV', 'UTHR', 'UVXY', 'USO', 'VAL', 'V', 'UTF', 'UTI', 'UTSL', 'UUU', 'UXIN', 'VALU', 'UTL', 'UTSI', 'VAC', 'UVSP', 'VALQ', 'UTG', 'UVE', 'UUUU']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+$VBTX: possibly delisted; no timezone found
+$VAR: possibly delisted; no timezone found
+$VBLT: possibly delisted; no timezone found
+$VCRA: possibly delisted; no timezone found
+$VBIV: possibly delisted; no timezone found
+$VAPO: possibly delisted; no timezone found
+
+25 Failed downloads:
+['VCIT', 'VBF', 'VCR', 'VC', 'VCSH', 'VB', 'VDC', 'VEGI', 'VCYT', 'VCLT', 'VCNX', 'VEA', 'VBR', 'VEEV', 'VDE', 'VCEL', 'VECO', 'VAW', 'VBK']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['VBTX', 'VAR', 'VBLT', 'VCRA', 'VBIV', 'VAPO']: possibly delisted; no timezone found
+$VERB: possibly delisted; no timezone found
+$VGR: possibly delisted; no timezone found
+
+25 Failed downloads:
+['VIAV', 'VHT', 'VGSH', 'VEU', 'VERBW', 'VFH', 'VGI', 'VGT', 'VGIT', 'VEL', 'VFC', 'VERU', 'VET', 'VGZ', 'VFF', 'VHI', 'VERO', 'VGLT', 'VEON', 'VGK', 'VHC', 'VERI', 'VG']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['VERB', 'VGR']: possibly delisted; no timezone found
+
+25 Failed downloads:
+['VIOT', 'VICI', 'VIG', 'VIGI', 'VJET', 'VIVO', 'VLT', 'VIOV', 'VIRT', 'VLRS', 'VIOO', 'VLY', 'VIPS', 'VICR', 'VLGEA', 'VIST', 'VIS', 'VKTX', 'VIRC', 'VIOG', 'VIXY', 'VIR', 'VIV', 'VLUE', 'VLO']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+$VOXX: possibly delisted; no timezone found
+$VMW: possibly delisted; no timezone found
+
+25 Failed downloads:
+['VOOV', 'VOX', 'VNO', 'VO', 'VNDA', 'VNRX', 'VMI', 'VNQI', 'VOE', 'VMC', 'VONG', 'VOD', 'VNM', 'VMBS', 'VNET', 'VOT', 'VOYA', 'VOOG', 'VNOM', 'VOC', 'VNQ', 'VOO', 'VONV']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['VOXX', 'VMW']: possibly delisted; no timezone found
+$VRML: possibly delisted; no timezone found
+$VRTV: possibly delisted; no timezone found
+$VRNA: possibly delisted; no timezone found
+$VRTU: possibly delisted; no timezone found
+$VRS: possibly delisted; no timezone found
+$VSLR: possibly delisted; no timezone found
+
+25 Failed downloads:
+['VRCA', 'VRTS', 'VRSK', 'VSAT', 'VRNS', 'VREX', 'VRRM', 'VRTX', 'VPL', 'VRNT', 'VRA', 'VSS', 'VRM', 'VSH', 'VPU', 'VSEC', 'VPG', 'VRSN', 'VRT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['VRML', 'VRTV', 'VRNA', 'VRTU', 'VRS', 'VSLR']: possibly delisted; no timezone found
+$VVUS: possibly delisted; no timezone found
+$VTNR: possibly delisted; no timezone found
+$VVI: possibly delisted; no timezone found
+$VSTO: possibly delisted; no timezone found
+
+25 Failed downloads:
+['VWO', 'VTV', 'VTR', 'VUZI', 'VTSI', 'VXF', 'VST', 'VVV', 'VTIP', 'VTWO', 'VTOL', 'VTVT', 'VT', 'VV', 'VWOB', 'VSTM', 'VUG', 'VTWV', 'VTEB', 'VTC', 'VTI']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['VVUS', 'VTNR', 'VVI', 'VSTO']: possibly delisted; no timezone found
+$WCG: possibly delisted; no timezone found
+$WBK: possibly delisted; no timezone found
+$WBAI: possibly delisted; no timezone found
+$WBC: possibly delisted; no timezone found
+$WBA: possibly delisted; no timezone found
+
+25 Failed downloads:
+['WB', 'WAFD', 'VXX', 'VYMI', 'WASH', 'VYM', 'WBS', 'VYGR', 'WABC', 'VXUS', 'W', 'WAL', 'WAT', 'WAFU', 'WCC', 'WAB', 'VZ', 'WANT', 'WATT', 'VXRT']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['WCG', 'WBK', 'WBAI', 'WBC', 'WBA']: possibly delisted; no timezone found
+$WFH: possibly delisted; no timezone found
+$WDR: possibly delisted; no timezone found
+
+25 Failed downloads:
+['WD', 'WEA', 'WDFC', 'WH', 'WDC', 'WEBS', 'WELL', 'WEC', 'WDAY', 'WEAT', 'WF', 'WEYS', 'WHF', 'WHD', 'WGO', 'WCLD', 'WES', 'WEN', 'WERN', 'WEBL', 'WCN', 'WEX', 'WFC']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['WFH', 'WDR']: possibly delisted; no timezone found
+$WISA: possibly delisted; no timezone found
+$WLH: possibly delisted; no timezone found
+$WIFI: possibly delisted; no timezone found
+$WLL: possibly delisted; no timezone found
+$WMC: possibly delisted; no timezone found
+$WIRE: possibly delisted; no timezone found
+
+25 Failed downloads:
+['WIX', 'WM', 'WIT', 'WLDN', 'WIMI', 'WKEY', 'WKHS', 'WIA', 'WHR', 'WIW', 'WLFC', 'WINA', 'WMB', 'WK', 'WINC', 'WHLM', 'WLK', 'WING', 'WLDR']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['WISA', 'WLH', 'WIFI', 'WLL', 'WMC', 'WIRE']: possibly delisted; no timezone found
+$WNS: possibly delisted; no timezone found
+$WPG: possibly delisted; no timezone found
+$WRE: possibly delisted; no timezone found
+$WPX: possibly delisted; no timezone found
+$WRK: possibly delisted; no timezone found
+$WMGI: possibly delisted; no timezone found
+
+25 Failed downloads:
+['WRLD', 'WSC', 'WSM', 'WPRT', 'WPP', 'WSO-B', 'WRB', 'WSBC', 'WMT', 'WMS', 'WNEB', 'WPC', 'WOR', 'WMK', 'WSBF', 'WSO', 'WOOD', 'WNC', 'WSFS']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['WNS', 'WPG', 'WRE', 'WPX', 'WRK', 'WMGI']: possibly delisted; no timezone found
+$WTR: possibly delisted; no timezone found
+$WUBA: possibly delisted; no timezone found
+$X: possibly delisted; no timezone found
+$WSTG: possibly delisted; no timezone found
+
+25 Failed downloads:
+['WTRG', 'WYNN', 'WTFC', 'WVVI', 'WTRE', 'WYY', 'WWW', 'WW', 'WTS', 'WST', 'WVE', 'XAIR', 'WSR', 'WWR', 'WWD', 'WTM', 'WY', 'WUGI', 'WTI', 'WTBA', 'WU']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['WTR', 'WUBA', 'X', 'WSTG']: possibly delisted; no timezone found
+$XENT: possibly delisted; no timezone found
+$XEC: possibly delisted; no timezone found
+$XIN: possibly delisted; no timezone found
+
+25 Failed downloads:
+['XBIO', 'XAR', 'XHE', 'XITK', 'XLG', 'XLI', 'XBI', 'XELB', 'XLE', 'XEL', 'XES', 'XBIT', 'XHB', 'XCUR', 'XENE', 'XLF', 'XERS', 'XLC', 'XHR', 'XLK', 'XGN', 'XLB']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['XENT', 'XEC', 'XIN']: possibly delisted; no timezone found
+$XOMA: possibly delisted; no timezone found
+$XLRN: possibly delisted; no timezone found
+
+25 Failed downloads:
+['XNCR', 'XNTK', 'XLU', 'XP', 'XMMO', 'XPER', 'XRAY', 'XLRE', 'XLY', 'XMLV', 'XOM', 'XLV', 'XOP', 'XLP', 'XME', 'XPO', 'XSD', 'XNET', 'XRT', 'XRX', 'XMHQ', 'XONE', 'XMVM']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['XOMA', 'XLRN']: possibly delisted; no timezone found
+$Y: possibly delisted; no timezone found
+$YNDX: possibly delisted; no timezone found
+$YMAB: possibly delisted; no timezone found
+$YGYIP: possibly delisted; no timezone found
+$YTEN: possibly delisted; no timezone found
+$YRCW: possibly delisted; no timezone found
+
+25 Failed downloads:
+['XSVM', 'XXII', 'XYF', 'XYL', 'XTNT', 'YETI', 'YANG', 'YORW', 'YOLO', 'XSOE', 'XSW', 'XT', 'YJ', 'XSLV', 'XTLB', 'YRD', 'YELP', 'YI', 'YCBD']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['Y', 'YNDX', 'YMAB', 'YGYIP', 'YTEN', 'YRCW']: possibly delisted; no timezone found
+$ZAGG: possibly delisted; no timezone found
+$ZNGA: possibly delisted; no timezone found
+$ZGNX: possibly delisted; no timezone found
+$ZEN: possibly delisted; no timezone found
+$ZI: possibly delisted; no timezone found
+$YY: possibly delisted; no timezone found
+$YUMA: possibly delisted; no timezone found
+$ZIOP: possibly delisted; no timezone found
+$ZFGN: possibly delisted; no timezone found
+$ZAYO: possibly delisted; no timezone found
+$ZIXI: possibly delisted; no timezone found
+$ZIONL: possibly delisted; no timezone found
+$ZN: possibly delisted; no timezone found
+
+25 Failed downloads:
+['Z', 'ZBH', 'ZEUS', 'YUMC', 'ZNTL', 'ZION', 'ZBRA', 'YYY', 'ZLAB', 'ZG', 'ZM', 'YUM']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ZAGG', 'ZNGA', 'ZGNX', 'ZEN', 'ZI', 'YY', 'YUMA', 'ZIOP', 'ZFGN', 'ZAYO', 'ZIXI', 'ZIONL', 'ZN']: possibly delisted; no timezone found
+$ZUO: possibly delisted; no timezone found
+$ZOM: possibly delisted; no timezone found
+
+10 Failed downloads:
+['ZYME', 'ZTO', 'IWM', 'ZTS', 'ZTR', 'ZS', 'ZUMZ', 'ZYXI']: ValueError("Unable to parse input dt 1796772005.576564 of type <class 'float'>")
+['ZUO', 'ZOM']: possibly delisted; no timezone found
+Traceback (most recent call last):
+  File "/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/payout_holdout.py", line 236, in <module>
+    main()
+  File "/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/payout_holdout.py", line 164, in main
+    O, C, V = (prices_fn or sn.prices)(tickers + ["IWM"], start="2019-06-01", end="2024-06-30")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/small_news.py", line 81, in prices
+    O, C, V = cat(got["Open"]), cat(got["Close"]), cat(got["Volume"])
+              ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/small_news.py", line 80, in <lambda>
+    cat = lambda b: pd.concat(b, axis=1).loc[:, lambda x: ~x.columns.duplicated()]
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/concat.py", line 426, in concat
+    objs, keys, ndims = _clean_keys_and_objs(objs, keys)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/concat.py", line 842, in _clean_keys_and_objs
+    raise ValueError("No objects to concatenate")
+ValueError: No objects to concatenate
