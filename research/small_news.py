@@ -44,40 +44,39 @@ def news_tickers(min_n=50):
 
 
 def prices(tickers):
-    """Yahoo rate-limits large requests, so: batches of 40 with pauses, then two slower passes over the tickers that came back empty."""
+    """Batches of 25 with short pauses. Only tickers refused for rate limiting are retried (after a pause); tickers Yahoo reports as
+    delisted or without data are not retried. Stops fetching after 100 minutes so the run cannot be killed mid-way."""
     import yfinance as yf
+    import yfinance.shared as ysh
     got = {"Open": [], "Close": [], "Volume": []}
-    have = set()
-
-    def fetch(batch):
+    have, status = set(), {"rate limited": 0, "no data": 0}
+    queue, start = list(tickers), time.time()
+    retry = []
+    while (queue or retry) and time.time() - start < 100 * 60:
+        if not queue:
+            time.sleep(90)
+            queue, retry = retry, []
+        batch, queue = queue[:25], queue[25:]
         y = [t.replace(".", "-") for t in batch]
-        try:
-            raw = yf.download(y, start="2009-01-01", end="2020-02-01", auto_adjust=True, progress=False, threads=False)
-        except Exception:  # noqa: BLE001
-            return 0
-        if raw is None or raw.empty:
-            return 0
         ren = dict(zip(y, batch))
-        cl = raw["Close"].rename(columns=ren)
-        ok = [c for c in cl.columns if cl[c].notna().sum() > 250 and c not in have]
-        for k in got:
-            got[k].append(raw[k].rename(columns=ren)[ok])
-        have.update(ok)
-        return len(ok)
-
-    passes = []
-    todo = list(tickers)
-    for size, pause, wait in ((40, 4, 0), (20, 10, 180), (10, 15, 300)):
-        time.sleep(wait)
-        n0 = len(have)
-        for i in range(0, len(todo), size):
-            fetch(todo[i:i + size])
-            time.sleep(pause)
-        passes.append(len(have) - n0)
-        todo = [t for t in todo if t not in have]
-        if not todo:
-            break
-    prices.passes = passes
+        try:
+            raw = yf.download(y, start="2009-01-01", end="2020-02-01", auto_adjust=True, progress=False, threads=True)
+        except Exception:  # noqa: BLE001
+            raw = None
+        errs = dict(getattr(ysh, "_ERRORS", {}) or {})
+        limited = [ren[t] for t, m in errs.items() if t in ren and ("rate" in str(m).lower() or "too many" in str(m).lower())]
+        if raw is not None and not raw.empty:
+            cl = raw["Close"].rename(columns=ren)
+            ok = [c for c in cl.columns if cl[c].notna().sum() > 250 and c not in have]
+            for k in got:
+                got[k].append(raw[k].rename(columns=ren)[ok])
+            have.update(ok)
+        limited = [t for t in limited if t not in have]
+        status["rate limited"] += len(limited)
+        status["no data"] += len([t for t in batch if t not in have and t not in limited])
+        retry += limited
+        time.sleep(30 if limited else 2)
+    prices.passes = [len(have), status, len(queue) + len(retry)]
     cat = lambda b: pd.concat(b, axis=1).loc[:, lambda x: ~x.columns.duplicated()]
     O, C, V = cat(got["Open"]), cat(got["Close"]), cat(got["Volume"])
     for x in (O, C, V):
@@ -110,7 +109,7 @@ def main(prices_fn=None, news_fn=None, tickers=None):
     sp_list = set(open(os.path.join(HERE, "spx_members_2010_on.txt")).read().split())
     L.extend([f"## Headline tests on companies outside the S&P 500, {LO[:4]}-{HI[:4]}", "",
               f"Tickers with at least 50 headlines: {len(tickers):,}; with Yahoo prices: {C.shape[1]:,} ({C.shape[1]/max(len(tickers),1)*100:.0f}%). "
-              f"Found per pass: {getattr(prices, 'passes', [])}. Of these tickers, past or present S&P members found: "
+              f"Download: found, refusals and no-data counts, tickers left unfetched: {getattr(prices, 'passes', [])}. Of these tickers, past or present S&P members found: "
               f"{len(set(C.columns) & sp_list)} of {len(set(tickers) & sp_list)} (a check on how much is missing for reasons other than delisting)."])
     save()
     member = membership(C.index, C.columns)

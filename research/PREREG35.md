@@ -21,3 +21,4 @@ News flags shuffled in time within each company, for test A.
 
 ## Amendment 1 (8 Dec 2026): first run incomplete, rerun with the same rules
 The first run obtained prices for only 670 of 5,356 tickers (13%). The log shows 43 rate-limit refusals from Yahoo, so most were lost to the data source refusing requests, not to delisting, and the 670 are not a fair sample. Its results are kept in the history but not used. The price download now goes in small batches with pauses and two slower retry passes. Nothing else changes. The rerun is the test.
+Amendment 1b: the slowed download was on course to exceed the job's time limit (about 3.5 hours estimated), so it was cancelled before producing any output. It now retries only tickers that Yahoo refused for rate limiting, and stops fetching after 100 minutes. Rules unchanged.
