@@ -1,110 +1,59 @@
 # NCC Sentiment Analyser
 
-Scrape financial text (news + Reddit), score its sentiment, and use machine
-learning to predict whether a stock's price will rise or fall the next day.
+A research system for finding, and honestly testing, systematic trading ideas built on public data: prices, company filings, news text and market calendars.
 
-Started in 2023 by Jasper Meyer and Harry Holt; rebuilt in 2026.
+It began in 2023 as a news and Reddit sentiment model (Jasper Meyer and Harry Holt) and was rebuilt in 2026 into a test harness and a research programme. The programme's question: is there a repeatable edge in public data that draws on corporate treasury and settlement knowledge?
 
-## What it does
+## Headline result
 
-```
-prices (yfinance) ─┐
-                   ├─> feature table ─> next-day direction model ─> report
-news + Reddit ─> sentiment ─┘
-```
+About 2,000 strategy and feature tests, organised as 36 pre-registered studies (2005 to 2026, US shares, bonds, currencies and news text):
 
-1. **Prices** — daily OHLCV per ticker, turned into lagged, leak-free features
-   (returns, RSI, momentum vs moving averages, realised volatility).
-2. **Text** — headlines from free news RSS feeds (no API key) and, optionally,
-   Reddit posts mentioning each ticker (needs Reddit API credentials).
-3. **Sentiment** — VADER scores every item; scores are aggregated to one row
-   per ticker per day (mean, positive/negative share, volume).
-4. **Model** — a binary classifier predicts whether the next day closes up,
-   evaluated on a **chronological** split with walk-forward cross-validation
-   and compared against a majority-class baseline.
+- **No confirmed tradable edge.** Every candidate that passed a first test failed on data it had not seen, or was too small to survive trading costs.
+- **What is consistent across the work:** large-company prices absorb public, computable information (accounts, headlines, tone, dated cash flows) by the close of the day it appears. The forced-flow effects that do exist (month-end rebalancing, auctions, index changes) are real but small, have faded since about 2018, and pay mainly in stressed markets.
+- **Where under-reaction did appear:** only in smaller, less-watched companies (drift after payout rises, headline tone), and it did not carry into 2020 to 2023.
+- **The method held up:** written rules before each run, placebos, hold-out periods and a three-way decision standard caught every false positive, including two that first looked like passes.
 
-## Setup
+Read [docs/FINDINGS.md](docs/FINDINGS.md) for the summary and [research/README.md](research/README.md) for the index of all 36 studies.
+
+## Repository map
+
+| Path | What it is |
+|---|---|
+| [`docs/FINDINGS.md`](docs/FINDINGS.md) | What was found, what connects, what is still open |
+| [`docs/METHOD.md`](docs/METHOD.md) | The testing protocol and decision standard |
+| [`docs/DESIGN.md`](docs/DESIGN.md) | Design of the research database (`ncc/db`, `ncc/research`, `ncc/lab.py`) |
+| [`research/`](research/README.md) | The research programme: studies, pre-registrations, results, reference data |
+| `ncc/` | The Python package: sentiment pipeline, cost model, research database and lab |
+| `main.py` | Command line for the sentiment pipeline |
+| `tests/` | Offline tests (no network needed) |
+| `tools/` | One-off helpers: write a local `.env`, check credentials |
+| `legacy/` | The original 2023 prototypes, kept for reference |
+| `.github/workflows/` | `tests.yml` runs the tests on every push; `research.yml` runs a study on GitHub's machines when `research/run_request.txt` changes |
+
+## Quick start
 
 ```bash
 python -m venv .venv
-.venv\Scripts\activate        # Windows;  source .venv/bin/activate on macOS/Linux
+source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-copy .env.example .env         # cp on macOS/Linux; fill in Reddit creds if using --reddit
+python -m pytest -q tests            # offline tests, about 10 seconds
 ```
 
-## Run
+Sentiment pipeline (no keys needed for news; Reddit needs API credentials in `.env`, see `.env.example` and `tools/setup_env.py`):
 
 ```bash
-# News sentiment + prices (no keys needed):
 python main.py --tickers AAPL MSFT NVDA --start 2023-01-01
-
-# Add Reddit (needs API creds in .env):
-python main.py --tickers TSLA --start 2024-01-01 --reddit
-
-# Linear model instead of random forest:
-python main.py --tickers AAPL --start 2023-01-01 --model logistic
-
-# Run the dislocation detector too:
 python main.py --tickers AAPL NVDA --start 2023-01-01 --dislocations
 ```
 
-## Dislocation detection
+Re-running a study: each script in `research/studies/` names its pre-registration and usage in its first lines. Most fetch public data themselves; some need the SEC bulk file (`companyfacts.zip`) downloaded by hand. On GitHub, write the study's job name into `research/run_request.txt` and push; the workflow runs it and commits the output to `research/out/`.
 
-`ncc/dislocation.py` finds days where the price move is large and poorly
-explained by sentiment and recent behaviour — candidate over-reactions.
+## Data
 
-- **Unsupervised (noise/anomaly):** features are robust-scaled; **DBSCAN** flags
-  days it can't fit into any cluster (noise points), and a residual score flags
-  days whose return sits far from what a sentiment + momentum fit predicts.
-- **Supervised (reversion):** for flagged days, a **decision-tree / gradient-boosted**
-  classifier estimates whether the move mean-reverts over the next few days,
-  evaluated chronologically against the base reversion rate.
+All data is public: Yahoo Finance prices, SEC XBRL company facts, the FNSPID news archive (Hugging Face), New York Fed rates, US Treasury auction results, public S&P 500 membership history and Kaggle price sets. Only small reference files are stored here (`research/data/`); everything else is fetched at run time and is subject to its provider's terms. No client or confidential data is used anywhere in this repository.
 
-Validated offline by injecting known shocks into synthetic series and checking
-recall (`tests/test_dislocation.py`).
+Known limits, stated in each study: price histories are mostly survivors only (companies that later delisted are missing), and sector labels are current, not historical.
 
-### What "good" looks like (and what it doesn't)
+## Disclaimer
 
-Daily direction/reversion from public sentiment is near the limit of what's
-predictable. A few points above the base rate, holding up out-of-sample, is a
-real result. Any model here reporting ~98% accuracy is leaking the future into
-its features — treat that as a bug to find, not a win.
-
-Run the offline tests with `python tests/test_pipeline.py`.
-
-## A realistic expectation
-
-Predicting daily direction from public sentiment is genuinely hard. A holdout
-accuracy in the low-to-mid 50s% is a normal result — always read it against the
-baseline the model prints, not in isolation. News RSS only serves *recent*
-headlines, so sentiment history builds up as you run the collector over time
-(e.g. a daily scheduled job); prices back-fill fully from day one.
-
-## Layout
-
-| Path | Purpose |
-|---|---|
-| `ncc/prices.py`, `ncc/indicators.py` | Price download + technical features + target |
-| `ncc/news_source.py` | Free RSS news collector (replaces the old Twitter scraper) |
-| `ncc/reddit_source.py` | Reddit posts per ticker (API key) |
-| `ncc/sentiment.py` | VADER scoring + daily aggregation |
-| `ncc/features.py` | Join prices + sentiment into the model table |
-| `ncc/model.py` | Direction classifier, time-aware evaluation |
-| `ncc/pipeline.py`, `main.py` | Orchestration + CLI |
-| `reddit_scraper.py`, `retrieve_option_dat.py` | Original prototypes (karma ranking, options data) kept for reference |
-| `legacy/` | Superseded 2023 experiments |
-
-## Security
-
-Credentials load from `.env` (git-ignored) via `ncc/config.py`. Never commit real
-keys. `python test_credentials.py` checks whether the keys in your `.env`
-authenticate.
-
-## Trade cost model
-
-`ncc/costs.py` prices a trade's gross gap net of everything that eats it:
-spread (Abdi–Ranaldo estimate from daily H/L/C), square-root market impact,
-short borrow fees, SOFR-based financing, and Micro Russell 2000 (M2K) hedge
-costs + margin. It flags trades above 10% of ADV as unexecutable and gives the
-break-even gap (`breakeven_gap_bps`). Refresh margin, SOFR (100 − futures price)
-and per-name borrow rates from live sources before trusting outputs.
+Research code and results only. Nothing here is investment advice or a recommendation to trade.

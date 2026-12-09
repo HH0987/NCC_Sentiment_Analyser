@@ -25,64 +25,64 @@ jobs:
           job=$(cut -d' ' -f1 research/run_request.txt)
           if [ "$job" = "payoutholdout" ]; then
             pip install -q huggingface_hub pyarrow
-            python research/payout_holdout.py 2>&1 | tee research/out/payout_holdout_log.txt
+            python research/studies/payout_holdout.py 2>&1 | tee research/out/payout_holdout_log.txt
           elif [ "$job" = "smallnews" ]; then
             pip install -q huggingface_hub pyarrow vaderSentiment
-            python research/small_news.py 2>&1 | tee research/out/small_news_log.txt
+            python research/studies/small_news.py 2>&1 | tee research/out/small_news_log.txt
           elif [ "$job" = "headlines" ]; then
             pip install -q huggingface_hub pyarrow vaderSentiment
-            python research/headline_test.py 2>&1 | tee research/out/headline_test_log.txt
+            python research/studies/headline_test.py 2>&1 | tee research/out/headline_test_log.txt
           elif [ "$job" = "dislocation" ]; then
             pip install -q huggingface_hub pyarrow
-            python research/dislocation_news.py 2>&1 | tee research/out/dislocation_news_log.txt
+            python research/studies/dislocation_news.py 2>&1 | tee research/out/dislocation_news_log.txt
           elif [ "$job" = "newsdesc" ]; then
             pip install -q huggingface_hub pyarrow
-            python research/news_describe.py 2>&1 | tee research/out/news_describe_log.txt
+            python research/studies/news_describe.py 2>&1 | tee research/out/news_describe_log.txt
           elif [ "$job" = "treescheck2" ]; then
-            python research/trees_check2.py 2>&1 | tee research/out/trees_check2_log.txt
+            python research/studies/trees_check2.py 2>&1 | tee research/out/trees_check2_log.txt
           elif [ "$job" = "treescheck" ]; then
-            python research/trees_check.py 2>&1 | tee research/out/trees_check_log.txt
+            python research/studies/trees_check.py 2>&1 | tee research/out/trees_check_log.txt
           elif [ "$job" = "trees" ]; then
-            python research/trees.py 2>&1 | tee research/out/trees_log.txt
+            python research/studies/trees.py 2>&1 | tee research/out/trees_log.txt
           elif [ "$job" = "reversal" ]; then
-            python research/reversal_costs.py fetch 2>&1 | tee research/out/reversal_fetch_log.txt
+            python research/studies/reversal_costs.py fetch 2>&1 | tee research/out/reversal_fetch_log.txt
           elif [ "$job" = "scarcity" ]; then
             stage=$(cut -d' ' -f2 research/run_request.txt)
-            python research/scarcity.py "$stage" 2>&1 | tee "research/out/scarcity_${stage}_log.txt"
+            python research/studies/scarcity.py "$stage" 2>&1 | tee "research/out/scarcity_${stage}_log.txt"
           elif [ "$job" = "auction" ]; then
             stage=$(cut -d' ' -f2 research/run_request.txt)
-            python research/auction_flow.py "$stage" 2>&1 | tee "research/out/auction_flow_${stage}_log.txt"
+            python research/studies/auction_flow.py "$stage" 2>&1 | tee "research/out/auction_flow_${stage}_log.txt"
           elif [ "$job" = "divflow" ]; then
             stage=$(cut -d' ' -f2 research/run_request.txt)
-            python research/dividend_flow.py "$stage" 2>&1 | tee "research/out/dividend_flow_${stage}_log.txt"
+            python research/studies/dividend_flow.py "$stage" 2>&1 | tee "research/out/dividend_flow_${stage}_log.txt"
           elif [ "$job" = "randflow" ]; then
             stage=$(cut -d' ' -f2 research/run_request.txt)
-            python research/rand_flow.py "$stage" 2>&1 | tee "research/out/rand_flow_${stage}_log.txt"
+            python research/studies/rand_flow.py "$stage" 2>&1 | tee "research/out/rand_flow_${stage}_log.txt"
           elif [ "$job" = "trend" ]; then
             stage=$(cut -d' ' -f2 research/run_request.txt)
-            python research/trend.py "$stage" 2>&1 | tee "research/out/trend_${stage}_log.txt"
+            python research/studies/trend.py "$stage" 2>&1 | tee "research/out/trend_${stage}_log.txt"
           elif [ "$job" = "indexadd" ]; then
-            python research/index_flow.py fetch 2>&1 | tee research/out/index_flow_confirm_log.txt
+            python research/studies/index_flow.py fetch 2>&1 | tee research/out/index_flow_confirm_log.txt
           elif [ "$job" = "monthend" ]; then
-            python research/month_end_flow.py fetch 2>&1 | tee research/out/month_end_confirm_log.txt
+            python research/studies/month_end_flow.py fetch 2>&1 | tee research/out/month_end_confirm_log.txt
           elif [ "$job" = "secprobe" ]; then
-            python research/sec_probe.py 2>&1 | tee research/out/sec_probe.txt
+            python research/studies/sec_probe.py 2>&1 | tee research/out/sec_probe.txt
           elif [ "$job" = "fund" ]; then
-            python research/battery_fund.py 2>&1 | tee research/out/battery_fund.txt
+            python research/studies/battery_fund.py 2>&1 | tee research/out/battery_fund.txt
           elif [ "$job" = "riskon" ]; then
-            python research/risk_on.py fresh 2>&1 | tee research/out/risk_on_fresh.txt
+            python research/studies/risk_on.py fresh 2>&1 | tee research/out/risk_on_fresh.txt
           elif [ "$job" = "battery100" ]; then
-            python research/battery100_fresh.py 2>&1 | tee research/out/battery100_fresh.txt
+            python research/studies/battery100_fresh.py 2>&1 | tee research/out/battery100_fresh.txt
           elif [ "$job" = "battery" ]; then
-            python research/battery_fresh.py 2>&1 | tee research/out/battery_fresh.txt
+            python research/studies/battery_fresh.py 2>&1 | tee research/out/battery_fresh.txt
           else
-            python research/funding_tests.py --fetch --out research/out 2>&1 | tee research/out/run_log.txt
+            python research/studies/funding_tests.py --fetch --out research/out 2>&1 | tee research/out/run_log.txt
           fi
       - name: Save results to the repo
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research/out research/public_data research/attempts.csv || true
+          git add research/out research/data/public_data research/reports/attempts.csv || true
           git commit -m "Research run results (automated)" || echo "nothing to commit"
           git push

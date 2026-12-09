@@ -2,7 +2,7 @@
 
 Needs Reddit API credentials in .env (see .env.example). This supersedes the
 old karma-ranking scraper for the modelling pipeline, though that logic still
-lives in the repo's reddit_scraper.py if you want influential-author weighting
+lives in legacy/reddit_scraper.py if you want influential-author weighting
 later.
 """
 from __future__ import annotations
