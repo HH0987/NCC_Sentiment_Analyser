@@ -23,7 +23,10 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "dataprobe" ]; then
+          if [ "$job" = "filingevents" ]; then
+            pip install -q huggingface_hub pyarrow
+            python research/studies/filing_events.py 2>&1 | tee research/out/filing_events_log.txt
+          elif [ "$job" = "dataprobe" ]; then
             pip install -q huggingface_hub pyarrow fsspec
             python research/studies/data_probe.py 2>&1 | tee research/out/data_probe_log.txt
           elif [ "$job" = "payoutholdout" ]; then
@@ -86,6 +89,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research/out research/data/public_data research/reports/attempts.csv || true
+          git add research/out research/data research/reports/attempts.csv || true
           git commit -m "Research run results (automated)" || echo "nothing to commit"
           git push
