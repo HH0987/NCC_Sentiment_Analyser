@@ -84,3 +84,4 @@ UNDETERMINED with no data left is recorded as "not shown to work" and set aside.
 
 - 2026-12-10, PREREG37: the crowding clock MATTERS. A strategy's first publication year is a required component in the strategy library, and any candidate already published is presumed to have lost most of its edge unless shown otherwise on post-publication data.
 - 2026-12-10, PREREG38: a calendar of scheduled events does NOT explain factor or trend P&L. Explaining P&L needs an unscheduled information diary (news, filings, macro surprises) and/or market state; the calendar diary is kept as a control layer.
+- 2026-12-10, PREREG39: market-wide information does not explain long-short or trend P&L, because those strategies' exposures move with their holdings. P&L attribution must be done at the level of holdings: tag the events hitting each position, then sum.

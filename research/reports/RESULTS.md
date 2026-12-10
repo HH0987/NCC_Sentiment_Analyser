@@ -857,3 +857,9 @@ Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.
 - Tagged days are 47-48% of days and carry 39-54% of the variance, so concentration is 0.83-1.14. The verdict is NO for all 9 strategies in both halves.
 - No scheduled tag is a driver in both halves.
 - Only the shock layer matters: VIX +20% days are 2% of days with 2-11x normal variance. That layer is read from the market itself.
+
+## 39. Information diary vs strategy P&L (PREREG39, 2026-12-10)
+- Deviation: Treasury files for 2004-05 have no 30-year column and were dropped whole, so the fit effectively runs 2006-2015, not 2005-2015.
+- Diary (calendar, event-day yield surprises, market-wide 8-K flow by item, prior-day market state): out-of-sample R² between −4.5% and 0% for all 9 strategies. The verdict is NO everywhere.
+- Adding same-day moves in other markets (VIX, credit, yields, dollar, oil): the market gets 61% (LARGELY). The factors get between −18% and +6%.
+- For trend and the factors, exposures change as positions rotate, so a fixed regression cannot attribute their P&L. The predictive (one-day-lagged) R² is ≤ 0.1% everywhere.
