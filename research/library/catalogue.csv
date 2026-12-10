@@ -1,0 +1,63 @@
+id,family,name,mechanism,signal,instrument,construction,holding,first_published,first_source,year_checked,data,our_status
+F01,Equity factors,Size,risk or neglect,market value,US shares,cross-section,month,1981,Banz,memory,French factor (1926-),Not tested here
+F02,Equity factors,Value (book to market),risk or over-extrapolation,book / market value,US shares,cross-section,month,1985,"Rosenberg, Reid & Lanstein",memory,French factor (1926-),Theme 'value' lost 2015-19 (13)
+F03,Equity factors,Earnings yield,over-extrapolation,earnings / price,US shares,cross-section,month,1977,Basu,memory,French sorts (1951-),In ML features (12)
+F04,Equity factors,Cash-flow yield,over-extrapolation,cash flow / price,US shares,cross-section,month,1994,"Lakonishok, Shleifer & Vishny",memory,French sorts (1951-),Battery (06)
+F05,Equity factors,Momentum (12-1 months),"under-reaction, herding",past 12-month return,US shares,cross-section,month,1993,Jegadeesh & Titman,memory,French factor (1927-),"Battery (03, 04)"
+F06,Equity factors,Short-term reversal,liquidity provision,last month's return,US shares,cross-section,week to month,1990,Jegadeesh; Lehmann,memory,French factor (1926-),Rejected on unseen years (23)
+F07,Equity factors,Long-term reversal,over-reaction,past 3-5 year return,US shares,cross-section,year,1985,De Bondt & Thaler,memory,French factor (1931-),Not tested
+F08,Equity factors,Profitability,quality mispriced,gross or operating profit / assets,US shares,cross-section,month,2013,Novy-Marx,memory,French factor (1963-),Theme lost 2015-19 (13)
+F09,Equity factors,Investment / asset growth,"empire building, risk",asset growth,US shares,cross-section,month,2004,"Titman, Wei & Xie",memory,French factor (1963-),Theme lost 2015-19 (13)
+F10,Equity factors,Accruals,earnings fixation,profit minus cash flow,US shares,cross-section,month,1996,Sloan,memory,French sorts (1963-),Failed on 2023-26 (06)
+F11,Equity factors,Net share issuance,managers time the market,change in shares outstanding,US shares,cross-section,month,2008,Pontiff & Woodgate,memory,French sorts (1963-),Theme (13)
+F12,Equity factors,Low volatility,"lottery preference, leverage limits",past volatility,US shares,cross-section,month,2006,"Ang, Hodrick, Xing & Zhang",memory,French sorts (1963-),Theme (13)
+F13,Equity factors,Low beta,leverage constraints,market beta,US shares,cross-section,month,1972,"Black, Jensen & Scholes",memory,French sorts (1963-),Theme (13)
+F14,Equity factors,Quality minus junk,quality mispriced,"profitability, growth, safety, payout",US shares,cross-section,month,2019,"Asness, Frazzini & Pedersen",memory,AQR data (not held),Not tested
+F15,Equity factors,52-week high,anchoring,price / 52-week high,US shares,cross-section,month,2004,George & Hwang,memory,Prices (held),In ML features (12)
+F16,Equity factors,Lottery (max daily return),lottery preference,largest daily return last month,US shares,cross-section,month,2011,"Bali, Cakici & Whitelaw",memory,Prices (held),Not tested
+F17,Equity factors,Industry momentum,slow diffusion,industry past return,US industries,cross-section,month,1999,Moskowitz & Grinblatt,memory,French industry portfolios,Not tested
+F18,Equity factors,Same-month seasonality,recurring flows,same calendar month's past returns,US shares,cross-section,month,2008,Heston & Sadka,memory,Prices (held),Not tested
+F19,Equity factors,F-score,under-reaction to fundamentals,nine accounting checks,US shares,cross-section,year,2000,Piotroski,memory,SEC company facts (held),Parts in batteries (06)
+F20,Equity factors,Distress risk,mispriced failure risk,failure probability,US shares,cross-section,month,2008,"Campbell, Hilscher & Szilagyi",memory,Needs delisted prices,Not tested
+F21,Equity factors,R&D intensity,intangibles undervalued,R&D capital / market value,US shares,cross-section,year,2001,"Chan, Lakonishok & Sougiannis",memory,SEC company facts (held),Undetermined (27)
+F22,Equity factors,Short interest,informed shorts,shares shorted / float,US shares,cross-section,month,2005,"Asquith, Pathak & Ritter",memory,"FINRA (partial, free)",Not tested
+F23,Equity factors,Customer-supplier links,limited attention,major customers' returns,US shares,cross-section,month,2008,Cohen & Frazzini,memory,Needs customer links from filings,Not tested
+I01,Information and text,Earnings drift,under-reaction,earnings surprise,US shares,event,60 days,1989,Bernard & Thomas,memory,Needs earnings surprises,Not tested
+I02,Information and text,Analyst revisions,slow updating,forecast revisions,US shares,cross-section,month,1979,Givoly & Lakonishok,memory,Paid data,Not tested
+I03,Information and text,News tone,under-reaction,headline sentiment,US shares,event,days,2007,Tetlock,memory,FNSPID (held),"Too small to trade (34, 35)"
+I04,Information and text,No-news reversal,liquidity vs information,sharp move with or without news,US shares,event,days,2007,Chan; Tetlock,memory,FNSPID (held),Rejected (33)
+I05,Information and text,Annual-report changes,inattention to filings,year-on-year change in 10-K text,US shares,cross-section,month,2020,"Cohen, Malloy & Nguyen",memory,Annual-report language (built),Not tested
+I06,Information and text,Insider buying,insiders know more,open-market insider purchases,US shares,event,months,1986,Seyhun,memory,SEC Form 4 in filings archive,Not tested
+E01,Corporate events,Index additions and deletions,forced index buying,index change,US shares,event,days,1986,Shleifer; Harris & Gurel,memory,Membership (held); needs announcement dates,"Run-up open lead (11, 24)"
+E02,Corporate events,Merger arbitrage,risk transfer,announced deal spread,US shares,event,months,2001,Mitchell & Pulvino,memory,8-K items (built); deal terms not,Not tested
+E03,Corporate events,Spin-offs,forced selling by index holders,spin-off,US shares,event,months,1993,"Cusatis, Miles & Woolridge",memory,8-K items (built),Not tested
+E04,Corporate events,Share issues,managers time the market,equity offering,US shares,event,months,1995,Loughran & Ritter,memory,8-K items (built),"Headlines: no effect (34, 35)"
+E05,Corporate events,Buybacks and dividend rises,signalling,payout announcement,US shares,event,days to months,1995,"Ikenberry, Lakonishok & Vermaelen; Michaely, Thaler & Womack",memory,Headlines (held),"Did not carry into 2020-23 (35, 36)"
+E06,Corporate events,Credit rating changes,slow diffusion of credit news,rating change,US shares,event,months,2001,Dichev & Piotroski,memory,Headlines (held),"No effect (34, 35)"
+E07,Corporate events,Finance-function breakdown,control failure precedes trouble,"CFO exit, auditor change, restatement, late filing",US shares,event,months,2004,"Palmrose, Richardson & Scholz (restatements)",memory,8-K items (built),Data built; not tested
+C01,Calendar and flows,Month-end rebalancing,forced pension rebalancing,month's stock-bond gap,SPY / AGG,calendar,3 days,2025,"Harvey, Mazzoleni & Melone",checked,ETFs (held),Faded after 2018 (10)
+C02,Calendar and flows,Turn of the month,salary and pension inflows,last and first days of month,S&P 500,calendar,4 days,1987,Ariel,memory,"Index (Yahoo, 1950-)",Not tested
+C03,Calendar and flows,January (small caps),tax-loss selling,January,small caps,calendar,1 month,1976,Rozeff & Kinney,memory,French size factor,Not tested
+C04,Calendar and flows,Weekend effect,information timing,Mondays,S&P 500,calendar,1 day,1980,French,memory,"Index (Yahoo, 1950-)",Not tested
+C05,Calendar and flows,Pre-holiday,"mood, short covering",day before a market holiday,S&P 500,calendar,1 day,1990,Ariel,memory,"Index (Yahoo, 1950-)",Not tested
+C06,Calendar and flows,Halloween (sell in May),seasonal risk appetite,November to April,S&P 500,calendar,6 months,2002,Bouman & Jacobsen,memory,"Index (Yahoo, 1950-)",Not tested
+C07,Calendar and flows,Pre-FOMC drift,risk premium before policy news,day before Fed decisions,S&P 500,calendar,1 day,2015,Lucca & Moench,memory,Needs FOMC date history,Not tested
+C08,Calendar and flows,Treasury auction cycle,dealer balance-sheet limits,auction dates,Treasury ETFs,calendar,10 days,2011,"Lou, Yan & Zhang",checked,Treasury auction data (free),"Negative after 2018 (20, 22)"
+C09,Calendar and flows,Dividend capture,tax clienteles,ex-dividend dates,US shares,event,days,1970,Elton & Gruber,memory,Prices with dividends (held),No effect (19)
+C10,Calendar and flows,Currency flows around dividends and coupons,forced conversion,payment and fixing dates,"USD/ZAR, GBP/ZAR",calendar,3 days,,(our idea),,Yahoo FX (held),Coupon story rejected (15-18)
+M01,Cross-asset,Trend (time-series momentum),"slow adjustment, hedging demand",own past 12-month return,"futures, ETFs",time series,month,2012,"Moskowitz, Ooi & Pedersen",memory,ETFs (held),"No better than holding (14, 24)"
+M02,Cross-asset,Currency carry,crash-risk premium,interest-rate gap,currencies,cross-section,month,1984,Fama,memory,Needs short rates per currency,Not tested
+M03,Cross-asset,Currency value,slow reversion to fair value,real exchange rate,currencies,cross-section,quarter,1996,Rogoff (PPP survey),memory,Needs price indices,Not tested
+M04,Cross-asset,Bond carry and curve,term premium,yield-curve slope,government bonds,time series,month,1987,Fama & Bliss,memory,Treasury yields (free),Not tested
+M05,Cross-asset,Commodity carry,hedging pressure,futures curve shape,commodities,cross-section,month,2006,Gorton & Rouwenhorst; Erb & Harvey,memory,Needs futures curves,Not tested
+M06,Cross-asset,Volatility risk premium,insurance selling,implied minus realised volatility,"VIX futures, options",time series,month,2003,Bakshi & Kapadia,memory,VIX (held); options not,Not tested
+M07,Cross-asset,Risk parity,leverage aversion,inverse volatility weights,multi-asset,allocation,month,2012,"Asness, Frazzini & Pedersen",memory,ETFs (held),Used as sizing in trend (14)
+M08,Cross-asset,Market-regime timing,stress changes who can bear risk,"volatility, funding, dealer drawdown",multi-asset,regime,month,,(our framing),,Free,Scarcity model rejected on 2018-26 (22)
+R01,Relative value,Pairs trading,temporary divergence,spread between similar shares,US shares,relative value,weeks,2006,"Gatev, Goetzmann & Rouwenhorst",memory,Prices (held),Not tested
+R02,Relative value,Dual listings,segmented holders,price gap between listings,dual-listed shares,relative value,weeks,1999,Froot & Dabora,memory,Prices (Yahoo),Not tested
+R03,Relative value,Closed-end fund discounts,investor sentiment,discount to NAV,closed-end funds,relative value,months,1991,"Lee, Shleifer & Thaler",memory,Needs NAV history,Not tested
+R04,Relative value,Snap-back after liquidity shocks,liquidity provision,sharp fall in liquid shares,US shares,event,days,1990,(reversal literature),memory,Prices (held),"Crisis-only (01, 02)"
+T01,Treasury (ours),Refinancing wall,repricing of cheap debt,"debt due in 1-5 years, low rate paid",US shares,cross-section,1-3 years,,(our idea),,SEC company facts (held),Business link holds; no profit (27-30)
+T02,Treasury (ours),Supplier-finance reliance,hidden borrowing,supplier finance / payables,US shares,cross-section,year,,(our idea),,SEC company facts 2022- (held),Described; gate 1 pending
+T03,Treasury (ours),Treasury event chain,CFO playbook is sequential,filed events and annual-report language,US shares,hidden Markov states,months,,(our idea),,8-K items and 10-K language (built),Data built; tests 1-4 planned
+T04,Treasury (ours),Profit backed by cash,accrual variant,cash flow / profit,US shares,cross-section,month,,(variant of F10),,SEC company facts (held),Failed on 2023-26 (06)
