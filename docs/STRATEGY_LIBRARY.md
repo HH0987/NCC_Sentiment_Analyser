@@ -17,25 +17,27 @@
 | Costs and capacity | What does it cost, and how big can it get? | Spread, impact, borrow; break-even cost |
 | Crowding clock | How long has it been public? | Year first published; returns typically fall after publication |
 
+Study 37 (research/out/publication_split.md): across 16 strategies that worked before publication, returns after publication were 74% lower on average (gross, US data to 2026); a placebo split 10 years earlier shows no comparable fall. Publication date is therefore a real input when choosing strategies.
+
 Publication years are from memory unless the `year_checked` column says `checked`; they will be verified before any study relies on them.
 
 ## Equity factors
 
 | ID | Strategy | Why it should pay | Signal | Built as | First published | Our status |
 |---|---|---|---|---|---|---|
-| F01 | Size | risk or neglect | market value | cross-section, month | 1981 (Banz) | Not tested here |
-| F02 | Value (book to market) | risk or over-extrapolation | book / market value | cross-section, month | 1985 (Rosenberg, Reid & Lanstein) | Theme 'value' lost 2015-19 (13) |
-| F03 | Earnings yield | over-extrapolation | earnings / price | cross-section, month | 1977 (Basu) | In ML features (12) |
-| F04 | Cash-flow yield | over-extrapolation | cash flow / price | cross-section, month | 1994 (Lakonishok, Shleifer & Vishny) | Battery (06) |
-| F05 | Momentum (12-1 months) | under-reaction, herding | past 12-month return | cross-section, month | 1993 (Jegadeesh & Titman) | Battery (03, 04) |
-| F06 | Short-term reversal | liquidity provision | last month's return | cross-section, week to month | 1990 (Jegadeesh; Lehmann) | Rejected on unseen years (23) |
-| F07 | Long-term reversal | over-reaction | past 3-5 year return | cross-section, year | 1985 (De Bondt & Thaler) | Not tested |
-| F08 | Profitability | quality mispriced | gross or operating profit / assets | cross-section, month | 2013 (Novy-Marx) | Theme lost 2015-19 (13) |
-| F09 | Investment / asset growth | empire building, risk | asset growth | cross-section, month | 2004 (Titman, Wei & Xie) | Theme lost 2015-19 (13) |
-| F10 | Accruals | earnings fixation | profit minus cash flow | cross-section, month | 1996 (Sloan) | Failed on 2023-26 (06) |
-| F11 | Net share issuance | managers time the market | change in shares outstanding | cross-section, month | 2008 (Pontiff & Woodgate) | Theme (13) |
-| F12 | Low volatility | lottery preference, leverage limits | past volatility | cross-section, month | 2006 (Ang, Hodrick, Xing & Zhang) | Theme (13) |
-| F13 | Low beta | leverage constraints | market beta | cross-section, month | 1972 (Black, Jensen & Scholes) | Theme (13) |
+| F01 | Size | risk or neglect | market value | cross-section, month | 1981 (Banz) | After publication: REJECT (37) |
+| F02 | Value (book to market) | risk or over-extrapolation | book / market value | cross-section, month | 1985 (Rosenberg, Reid & Lanstein) | After publication: REJECT (37); theme lost 2015-19 (13) |
+| F03 | Earnings yield | over-extrapolation | earnings / price | cross-section, month | 1977 (Basu) | After publication: REJECT (37) |
+| F04 | Cash-flow yield | over-extrapolation | cash flow / price | cross-section, month | 1994 (Lakonishok, Shleifer & Vishny) | After publication: REJECT (37) |
+| F05 | Momentum (12-1 months) | under-reaction, herding | past 12-month return | cross-section, month | 1993 (Jegadeesh & Titman) | After publication: UNDETERMINED (37) |
+| F06 | Short-term reversal | liquidity provision | last month's return | cross-section, week to month | 1990 (Jegadeesh; Lehmann) | After publication: REJECT (37); rejected unseen (23) |
+| F07 | Long-term reversal | over-reaction | past 3-5 year return | cross-section, year | 1985 (De Bondt & Thaler) | After publication: REJECT (37) |
+| F08 | Profitability | quality mispriced | gross or operating profit / assets | cross-section, month | 2013 (Novy-Marx) | After publication: UNDETERMINED (37) |
+| F09 | Investment / asset growth | empire building, risk | asset growth | cross-section, month | 2004 (Titman, Wei & Xie) | After publication: REJECT (37) |
+| F10 | Accruals | earnings fixation | profit minus cash flow | cross-section, month | 1996 (Sloan) | After publication: REJECT (37) |
+| F11 | Net share issuance | managers time the market | change in shares outstanding | cross-section, month | 2008 (Pontiff & Woodgate) | After publication: REJECT (37) |
+| F12 | Low volatility | lottery preference, leverage limits | past volatility | cross-section, month | 2006 (Ang, Hodrick, Xing & Zhang) | After publication: REJECT (37) |
+| F13 | Low beta | leverage constraints | market beta | cross-section, month | 1972 (Black, Jensen & Scholes) | After publication: REJECT (37) |
 | F14 | Quality minus junk | quality mispriced | profitability, growth, safety, payout | cross-section, month | 2019 (Asness, Frazzini & Pedersen) | Not tested |
 | F15 | 52-week high | anchoring | price / 52-week high | cross-section, month | 2004 (George & Hwang) | In ML features (12) |
 | F16 | Lottery (max daily return) | lottery preference | largest daily return last month | cross-section, month | 2011 (Bali, Cakici & Whitelaw) | Not tested |
@@ -75,13 +77,13 @@ Publication years are from memory unless the `year_checked` column says `checked
 | ID | Strategy | Why it should pay | Signal | Built as | First published | Our status |
 |---|---|---|---|---|---|---|
 | C01 | Month-end rebalancing | forced pension rebalancing | month's stock-bond gap | calendar, 3 days | 2025 (Harvey, Mazzoleni & Melone) | Faded after 2018 (10) |
-| C02 | Turn of the month | salary and pension inflows | last and first days of month | calendar, 4 days | 1987 (Ariel) | Not tested |
-| C03 | January (small caps) | tax-loss selling | January | calendar, 1 month | 1976 (Rozeff & Kinney) | Not tested |
-| C04 | Weekend effect | information timing | Mondays | calendar, 1 day | 1980 (French) | Not tested |
-| C05 | Pre-holiday | mood, short covering | day before a market holiday | calendar, 1 day | 1990 (Ariel) | Not tested |
-| C06 | Halloween (sell in May) | seasonal risk appetite | November to April | calendar, 6 months | 2002 (Bouman & Jacobsen) | Not tested |
+| C02 | Turn of the month | salary and pension inflows | last and first days of month | calendar, 4 days | 1987 (Ariel) | After publication: UNDETERMINED (37) |
+| C03 | January (small caps) | tax-loss selling | January | calendar, 1 month | 1976 (Rozeff & Kinney) | After publication: REJECT (37) |
+| C04 | Weekend effect | information timing | Mondays | calendar, 1 day | 1980 (French) | After publication: REJECT (37) |
+| C05 | Pre-holiday | mood, short covering | day before a market holiday | calendar, 1 day | 1990 (Ariel) | After publication: REJECT (37) |
+| C06 | Halloween (sell in May) | seasonal risk appetite | November to April | calendar, 6 months | 2002 (Bouman & Jacobsen) | After publication: UNDETERMINED (37) |
 | C07 | Pre-FOMC drift | risk premium before policy news | day before Fed decisions | calendar, 1 day | 2015 (Lucca & Moench) | Not tested |
-| C08 | Treasury auction cycle | dealer balance-sheet limits | auction dates | calendar, 10 days | 2011 (Lou, Yan & Zhang) | Negative after 2018 (20, 22) |
+| C08 | Treasury auction cycle | dealer balance-sheet limits | auction dates | calendar, 10 days | 2011 (Lou, Yan & Zhang) | After publication: REJECT (37); negative after 2018 (20, 22) |
 | C09 | Dividend capture | tax clienteles | ex-dividend dates | event, days | 1970 (Elton & Gruber) | No effect (19) |
 | C10 | Currency flows around dividends and coupons | forced conversion | payment and fixing dates | calendar, 3 days | (our idea) | Coupon story rejected (15-18) |
 
@@ -89,7 +91,7 @@ Publication years are from memory unless the `year_checked` column says `checked
 
 | ID | Strategy | Why it should pay | Signal | Built as | First published | Our status |
 |---|---|---|---|---|---|---|
-| M01 | Trend (time-series momentum) | slow adjustment, hedging demand | own past 12-month return | time series, month | 2012 (Moskowitz, Ooi & Pedersen) | No better than holding (14, 24) |
+| M01 | Trend (time-series momentum) | slow adjustment, hedging demand | own past 12-month return | time series, month | 2012 (Moskowitz, Ooi & Pedersen) | After publication: UNDETERMINED (37); no better than holding (14) |
 | M02 | Currency carry | crash-risk premium | interest-rate gap | cross-section, month | 1984 (Fama) | Not tested |
 | M03 | Currency value | slow reversion to fair value | real exchange rate | cross-section, quarter | 1996 (Rogoff (PPP survey)) | Not tested |
 | M04 | Bond carry and curve | term premium | yield-curve slope | time series, month | 1987 (Fama & Bliss) | Not tested |

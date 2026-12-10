@@ -81,3 +81,5 @@ UNDETERMINED with no data left is recorded as "not shown to work" and set aside.
 | Follow tone, 5-day hold, 30 bps | -33.98 | 10 | -10.75 | -11.27 to -10.23 | REJECT |
 
 | Payout raised, smaller companies, 20-day book, 2020-23, 30 bps | -2.11 | 4 | -1.00 | -1.79 to -0.22 | REJECT |
+
+- 2026-12-10, PREREG37: the crowding clock MATTERS. A strategy's first publication year is a required component in the strategy library, and any candidate already published is presumed to have lost most of its edge unless shown otherwise on post-publication data.

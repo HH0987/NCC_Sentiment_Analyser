@@ -843,3 +843,10 @@ Verdict: the drift did not carry forward. The estimate turned negative in three 
 Corrected after the run: the script's first statistical verdict (REJECT) used a range that was too narrow because it mixed two different averages; recomputed from the saved events, and the script fixed.
 Two failed attempts before this run: one where my code sent the wrong start date to the price download (no returns computed), recorded in PREREG36.
 Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.
+
+## 37. Returns before and after publication (PREREG37, 2026-12-10)
+- 21 series: 14 Ken French factor and sort series, 5 S&P 500 calendar effects, and our auction rebound and trend series. Split at the year of first publication. Gross, before costs.
+- Among the 16 strategies that worked beforehand (t ≥ 2), mean decline after publication was 74% (median 77%), against 58% in McLean & Pontiff.
+- Placebo split 10 years before publication, using pre-publication data only: mean −11%, median 16%. Publication effect: +85 points.
+- Moving the split 3 years earlier gives 64%; 3 years later gives 77%. The rule for "crowding clock matters" is met.
+- After publication, no series is CONTINUE. Momentum, profitability, turn of month, Halloween and trend are UNDETERMINED; the other 16 are REJECT.
