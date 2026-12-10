@@ -23,7 +23,9 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "pubsplit" ]; then
+          if [ "$job" = "eventdiary" ]; then
+            python research/studies/event_diary.py 2>&1 | tee research/out/event_diary_log.txt
+          elif [ "$job" = "pubsplit" ]; then
             python research/studies/publication_split.py 2>&1 | tee research/out/publication_split_log.txt
           elif [ "$job" = "filingevents" ]; then
             pip install -q huggingface_hub pyarrow
