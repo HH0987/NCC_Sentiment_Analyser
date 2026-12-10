@@ -850,3 +850,10 @@ Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.
 - Placebo split 10 years before publication, using pre-publication data only: mean −11%, median 16%. Publication effect: +85 points.
 - Moving the split 3 years earlier gives 64%; 3 years later gives 77%. The rule for "crowding clock matters" is met.
 - After publication, no series is CONTINUE. Momentum, profitability, turn of month, Halloween and trend are UNDETERMINED; the other 16 are REJECT.
+
+## 38. Event diary vs strategy P&L (PREREG38, 2026-12-10)
+- Scheduled diary: FOMC from the Fed's pages (8 a year), month and quarter end, option expiry, index rebalance, pre-holiday, payrolls (first-Friday rule, because BLS returned 403), 10- and 30-year auctions, and peak earnings days from our 8-K table. CPI is missing (BLS 403).
+- Strategies: the 8 daily French factors and our trend series, 2005-2026.
+- Tagged days are 47-48% of days and carry 39-54% of the variance, so concentration is 0.83-1.14. The verdict is NO for all 9 strategies in both halves.
+- No scheduled tag is a driver in both halves.
+- Only the shock layer matters: VIX +20% days are 2% of days with 2-11x normal variance. That layer is read from the market itself.

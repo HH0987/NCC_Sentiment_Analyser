@@ -56,5 +56,6 @@ Verdicts use the standard in `reports/DECISIONS.md` where it applies. "Seen" dat
 | 35 | Headline tests on smaller companies | `small_news.py` | Payout rise and tone pass statistically; not tradable |
 | 36 | Payout rise, 20-day hold, 2020-23 | `payout_holdout.py` | Did not carry forward |
 | 37 | Returns before and after publication, 21 series | `publication_split.py` | Average fall of 74% after publication; nothing CONTINUE afterwards |
+| 38 | Event diary vs daily P&L of 9 strategies | `event_diary.py` | Calendar explains nothing; only VIX shock days concentrate variance |
 
 Other scripts: `real_data_tests.py` (first real-data checks of the pipeline), `liquid_snapback.py` and `liquid_gradient.py` (exploratory checks behind 01-02), `rescore.py` (re-scores all batteries), `news_describe.py` (describes the news archive), `sec_probe.py` (SEC access check), `lab.py` (the first interactive strategy lab; superseded by `ncc/lab.py`).
