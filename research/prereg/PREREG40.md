@@ -73,3 +73,5 @@ A hand check of 25 random links found about a third wrong. Most came from generi
 - ignores "less than X%";
 - matches ".com" names (Amazon).
 The gate 1 check is repeated on a fresh random sample of 25. No other rule changes.
+
+Gate 1 recheck (2026-12-11): a fresh random sample of 25 links has 21 correct customer–supplier pairs (84%). The shares are wrong in about 5 of them, mostly where a group total was attributed to one named customer. This is accepted as is, with no further tuning.
