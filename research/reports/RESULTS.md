@@ -863,3 +863,12 @@ Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.
 - Diary (calendar, event-day yield surprises, market-wide 8-K flow by item, prior-day market state): out-of-sample R² between −4.5% and 0% for all 9 strategies. The verdict is NO everywhere.
 - Adding same-day moves in other markets (VIX, credit, yields, dollar, oil): the market gets 61% (LARGELY). The factors get between −18% and +6%.
 - For trend and the factors, exposures change as positions rotate, so a fixed regression cannot attribute their P&L. The predictive (one-day-lagged) R² is ≤ 0.1% everywhere.
+
+## 40. Customers stretching payables → short dependent suppliers (PREREG40, 2026-12-11)
+- Links: 5,242 supplier-year-customer links (1,240 suppliers, 615 customers) from 10-K text 2009-2024. A hand check found 84% correct after amendment 1.
+- Gate 1: 278 stretch events, but only 132 have supplier prices, because tickers cover current listings only. Below the 200 required: FAIL.
+- Gate 2: the customer's excess ΔDPO (after removing the industry-quarter median) does not show up in the supplier's excess ΔDSO.
+  - 2010-18: 0.005, t 1.41.
+  - 2019-: −0.003.
+  - FAIL.
+- Gate 3: the factor-hedged short of suppliers, net of costs, earned −3.5% a year in 2010-18 (t −0.28) and −35.5% a year on the 2019- hold-out (t −2.15). REJECT. No better than either placebo.

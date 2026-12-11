@@ -58,5 +58,6 @@ Verdicts use the standard in `reports/DECISIONS.md` where it applies. "Seen" dat
 | 37 | Returns before and after publication, 21 series | `publication_split.py` | Average fall of 74% after publication; nothing CONTINUE afterwards |
 | 38 | Event diary vs daily P&L of 9 strategies | `event_diary.py` | Calendar explains nothing; only VIX shock days concentrate variance |
 | 39 | Information diary (surprises, 8-K flow, state, other markets) vs daily P&L | `info_diary.py` | Diary R² ≈ 0 out of sample; other markets explain 61% of the market only |
+| 40 | Customers stretching payables → short dependent suppliers | `supplier_squeeze.py` | No business link, no profit; rejected |
 
 Other scripts: `real_data_tests.py` (first real-data checks of the pipeline), `liquid_snapback.py` and `liquid_gradient.py` (exploratory checks behind 01-02), `rescore.py` (re-scores all batteries), `news_describe.py` (describes the news archive), `sec_probe.py` (SEC access check), `lab.py` (the first interactive strategy lab; superseded by `ncc/lab.py`).

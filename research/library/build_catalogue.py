@@ -32,7 +32,7 @@ S = [
  ("F20", "Equity factors", "Distress risk", "mispriced failure risk", "failure probability", "US shares", "cross-section", "month", 2008, "Campbell, Hilscher & Szilagyi", "memory", "Needs delisted prices", "Not tested"),
  ("F21", "Equity factors", "R&D intensity", "intangibles undervalued", "R&D capital / market value", "US shares", "cross-section", "year", 2001, "Chan, Lakonishok & Sougiannis", "memory", "SEC company facts (held)", "Undetermined (27)"),
  ("F22", "Equity factors", "Short interest", "informed shorts", "shares shorted / float", "US shares", "cross-section", "month", 2005, "Asquith, Pathak & Ritter", "memory", "FINRA (partial, free)", "Not tested"),
- ("F23", "Equity factors", "Customer-supplier links", "limited attention", "major customers' returns", "US shares", "cross-section", "month", 2008, "Cohen & Frazzini", "memory", "Needs customer links from filings", "Not tested"),
+ ("F23", "Equity factors", "Customer-supplier links", "limited attention", "major customers' returns", "US shares", "cross-section", "month", 2008, "Cohen & Frazzini", "memory", "Customer links built (40)", "Payables variant rejected (40); return-based version not tested"),
  # Information and text
  ("I01", "Information and text", "Earnings drift", "under-reaction", "earnings surprise", "US shares", "event", "60 days", 1989, "Bernard & Thomas", "memory", "Needs earnings surprises", "Not tested"),
  ("I02", "Information and text", "Analyst revisions", "slow updating", "forecast revisions", "US shares", "cross-section", "month", 1979, "Givoly & Lakonishok", "memory", "Paid data", "Not tested"),
@@ -77,6 +77,7 @@ S = [
  ("T01", "Treasury (ours)", "Refinancing wall", "repricing of cheap debt", "debt due in 1-5 years, low rate paid", "US shares", "cross-section", "1-3 years", None, "(our idea)", "", "SEC company facts (held)", "Business link holds; no profit (27-30)"),
  ("T02", "Treasury (ours)", "Supplier-finance reliance", "hidden borrowing", "supplier finance / payables", "US shares", "cross-section", "year", None, "(our idea)", "", "SEC company facts 2022- (held)", "Described; gate 1 pending"),
  ("T03", "Treasury (ours)", "Treasury event chain", "CFO playbook is sequential", "filed events and annual-report language", "US shares", "hidden Markov states", "months", None, "(our idea)", "", "8-K items and 10-K language (built)", "Data built; tests 1-4 planned"),
+ ("T05", "Treasury (ours)", "Customer payables stretch → short suppliers", "customer squeezes suppliers' cash", "customer's excess change in payables days", "US shares", "event", "to supplier's next filing", None, "(our idea)", "", "10-K links and point-in-time fundamentals (built)", "Rejected: no business link, no profit (40)"),
  ("T04", "Treasury (ours)", "Profit backed by cash", "accrual variant", "cash flow / profit", "US shares", "cross-section", "month", None, "(variant of F10)", "", "SEC company facts (held)", "Failed on 2023-26 (06)"),
 ]
 COLS = ["id", "family", "name", "mechanism", "signal", "instrument", "construction", "holding", "first_published", "first_source", "year_checked", "data", "our_status"]

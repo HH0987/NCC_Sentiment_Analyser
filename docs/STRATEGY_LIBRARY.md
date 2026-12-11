@@ -1,6 +1,6 @@
 # Strategy library
 
-62 strategy families, each broken into the same components so they can be understood one part at a time, then recombined and tuned. Machine-readable copy: `research/library/catalogue.csv` (rebuild with `python research/library/build_catalogue.py`).
+63 strategy families, each broken into the same components so they can be understood one part at a time, then recombined and tuned. Machine-readable copy: `research/library/catalogue.csv` (rebuild with `python research/library/build_catalogue.py`).
 
 ## Components every strategy is made of
 
@@ -47,7 +47,7 @@ Publication years are from memory unless the `year_checked` column says `checked
 | F20 | Distress risk | mispriced failure risk | failure probability | cross-section, month | 2008 (Campbell, Hilscher & Szilagyi) | Not tested |
 | F21 | R&D intensity | intangibles undervalued | R&D capital / market value | cross-section, year | 2001 (Chan, Lakonishok & Sougiannis) | Undetermined (27) |
 | F22 | Short interest | informed shorts | shares shorted / float | cross-section, month | 2005 (Asquith, Pathak & Ritter) | Not tested |
-| F23 | Customer-supplier links | limited attention | major customers' returns | cross-section, month | 2008 (Cohen & Frazzini) | Not tested |
+| F23 | Customer-supplier links | limited attention | major customers' returns | cross-section, month | 2008 (Cohen & Frazzini) | Payables variant rejected (40); return-based version not tested |
 
 ## Information and text
 
@@ -116,4 +116,5 @@ Publication years are from memory unless the `year_checked` column says `checked
 | T01 | Refinancing wall | repricing of cheap debt | debt due in 1-5 years, low rate paid | cross-section, 1-3 years | (our idea) | Business link holds; no profit (27-30) |
 | T02 | Supplier-finance reliance | hidden borrowing | supplier finance / payables | cross-section, year | (our idea) | Described; gate 1 pending |
 | T03 | Treasury event chain | CFO playbook is sequential | filed events and annual-report language | hidden Markov states, months | (our idea) | Data built; tests 1-4 planned |
+| T05 | Customer payables stretch → short suppliers | customer squeezes suppliers' cash | customer's excess change in payables days | event, to supplier's next filing | (our idea) | Rejected: no business link, no profit (40) |
 | T04 | Profit backed by cash | accrual variant | cash flow / profit | cross-section, month | (variant of F10) | Failed on 2023-26 (06) |
