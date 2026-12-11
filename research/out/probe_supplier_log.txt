@@ -1,339 +1,39 @@
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-## ZipLime/company-fundamentals
-1646 files, 4.1 GB
-- .: 7 files, 0.00 GB
-- data/facts/knowledge_quarter=2009q1: 1 files, 0.00 GB
-- data/facts/knowledge_quarter=2009q2: 1 files, 0.00 GB
-- data/facts/knowledge_quarter=2009q3: 1 files, 0.00 GB
-- data/facts/knowledge_quarter=2009q4: 1 files, 0.00 GB
-- data/facts/knowledge_quarter=2010q1: 1 files, 0.00 GB
-- data/facts/knowledge_quarter=2010q2: 1 files, 0.00 GB
-- data/facts/knowledge_quarter=2010q3: 1 files, 0.00 GB
-- data/facts/knowledge_quarter=2010q4: 1 files, 0.00 GB
-- data/facts/knowledge_quarter=2011q1: 1 files, 0.01 GB
-- data/facts/knowledge_quarter=2011q2: 1 files, 0.00 GB
-- data/facts/knowledge_quarter=2011q3: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2011q4: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2012q1: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2012q2: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2012q3: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2012q4: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2013q1: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2013q2: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2013q3: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2013q4: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2014q1: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2014q2: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2014q3: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2014q4: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2015q1: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2015q2: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2015q3: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2015q4: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2016q1: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2016q2: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2016q3: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2016q4: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2017q1: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2017q2: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2017q3: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2017q4: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2018q1: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2018q2: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2018q3: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2018q4: 1 files, 0.01 GB
-- data/facts/knowledge_quarter=2019q1: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2019q2: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2019q3: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2019q4: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2020q1: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2020q2: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2020q3: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2020q4: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2021q1: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2021q2: 1 files, 0.02 GB
-- data/facts/knowledge_quarter=2021q3: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2021q4: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2022q1: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2022q2: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2022q3: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2022q4: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2023q1: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2023q2: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2023q3: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2023q4: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2024q1: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2024q2: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2024q3: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2024q4: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2025q1: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2025q2: 1 files, 0.01 GB
-- data/facts/knowledge_quarter=2025q3: 1 files, 0.03 GB
-- data/facts/knowledge_quarter=2025q4: 1 files, 0.01 GB
-- data/facts/knowledge_quarter=2026q1: 1 files, 0.01 GB
-- data/facts/knowledge_quarter=2026q2: 1 files, 0.01 GB
-- data/facts/knowledge_quarter=2026q3: 1 files, 0.01 GB
-- data/facts_dimensional/knowledge_quarter=2009q1: 1 files, 0.00 GB
-- data/facts_dimensional/knowledge_quarter=2009q2: 1 files, 0.00 GB
-- data/facts_dimensional/knowledge_quarter=2009q3: 1 files, 0.00 GB
-- data/facts_dimensional/knowledge_quarter=2009q4: 1 files, 0.00 GB
-- data/facts_dimensional/knowledge_quarter=2010q1: 1 files, 0.00 GB
-- data/facts_dimensional/knowledge_quarter=2010q2: 1 files, 0.00 GB
-- data/facts_dimensional/knowledge_quarter=2010q3: 1 files, 0.00 GB
-- data/facts_dimensional/knowledge_quarter=2010q4: 1 files, 0.00 GB
-- data/facts_dimensional/knowledge_quarter=2011q1: 1 files, 0.00 GB
-- data/facts_dimensional/knowledge_quarter=2011q2: 1 files, 0.00 GB
-- data/facts_dimensional/knowledge_quarter=2011q3: 1 files, 0.01 GB
-- data/facts_dimensional/knowledge_quarter=2011q4: 1 files, 0.01 GB
-- data/facts_dimensional/knowledge_quarter=2012q1: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2012q2: 1 files, 0.01 GB
-- data/facts_dimensional/knowledge_quarter=2012q3: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2012q4: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2013q1: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2013q2: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2013q3: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2013q4: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2014q1: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2014q2: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2014q3: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2014q4: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2015q1: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2015q2: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2015q3: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2015q4: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2016q1: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2016q2: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2016q3: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2016q4: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2017q1: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2017q2: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2017q3: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2017q4: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2018q1: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2018q2: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2018q3: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2018q4: 1 files, 0.01 GB
-- data/facts_dimensional/knowledge_quarter=2019q1: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2019q2: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2019q3: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2019q4: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2020q1: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2020q2: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2020q3: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2020q4: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2021q1: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2021q2: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2021q3: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2021q4: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2022q1: 1 files, 0.04 GB
-- data/facts_dimensional/knowledge_quarter=2022q2: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2022q3: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2022q4: 1 files, 0.04 GB
-- data/facts_dimensional/knowledge_quarter=2023q1: 1 files, 0.04 GB
-- data/facts_dimensional/knowledge_quarter=2023q2: 1 files, 0.04 GB
-- data/facts_dimensional/knowledge_quarter=2023q3: 1 files, 0.04 GB
-- data/facts_dimensional/knowledge_quarter=2023q4: 1 files, 0.05 GB
-- data/facts_dimensional/knowledge_quarter=2024q1: 1 files, 0.05 GB
-- data/facts_dimensional/knowledge_quarter=2024q2: 1 files, 0.05 GB
-- data/facts_dimensional/knowledge_quarter=2024q3: 1 files, 0.05 GB
-- data/facts_dimensional/knowledge_quarter=2024q4: 1 files, 0.05 GB
-- data/facts_dimensional/knowledge_quarter=2025q1: 1 files, 0.05 GB
-- data/facts_dimensional/knowledge_quarter=2025q2: 1 files, 0.02 GB
-- data/facts_dimensional/knowledge_quarter=2025q3: 1 files, 0.05 GB
-- data/facts_dimensional/knowledge_quarter=2025q4: 1 files, 0.01 GB
-- data/facts_dimensional/knowledge_quarter=2026q1: 1 files, 0.03 GB
-- data/facts_dimensional/knowledge_quarter=2026q2: 1 files, 0.01 GB
-- data/facts_dimensional/knowledge_quarter=2026q3: 1 files, 0.02 GB
-- data/filings/knowledge_quarter=2009q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2009q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2009q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2009q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2010q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2010q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2010q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2010q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2011q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2011q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2011q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2011q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2012q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2012q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2012q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2012q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2013q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2013q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2013q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2013q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2014q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2014q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2014q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2014q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2015q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2015q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2015q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2015q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2016q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2016q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2016q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2016q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2017q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2017q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2017q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2017q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2018q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2018q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2018q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2018q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2019q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2019q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2019q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2019q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2020q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2020q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2020q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2020q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2021q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2021q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2021q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2021q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2022q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2022q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2022q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2022q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2023q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2023q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2023q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2023q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2024q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2024q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2024q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2024q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2025q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2025q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2025q3: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2025q4: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2026q1: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2026q2: 1 files, 0.00 GB
-- data/filings/knowledge_quarter=2026q3: 1 files, 0.00 GB
-- data/fundamentals/period_year=1990: 11 files, 0.00 GB
-- data/fundamentals/period_year=1991: 8 files, 0.00 GB
-- data/fundamentals/period_year=1992: 8 files, 0.00 GB
-- data/fundamentals/period_year=1993: 9 files, 0.00 GB
-- data/fundamentals/period_year=1994: 11 files, 0.00 GB
-- data/fundamentals/period_year=1995: 14 files, 0.00 GB
-- data/fundamentals/period_year=1996: 16 files, 0.00 GB
-- data/fundamentals/period_year=1997: 16 files, 0.00 GB
-- data/fundamentals/period_year=1998: 16 files, 0.00 GB
-- data/fundamentals/period_year=1999: 16 files, 0.00 GB
-- data/fundamentals/period_year=2000: 16 files, 0.00 GB
-- data/fundamentals/period_year=2001: 16 files, 0.00 GB
-- data/fundamentals/period_year=2002: 16 files, 0.00 GB
-- data/fundamentals/period_year=2003: 16 files, 0.00 GB
-- data/fundamentals/period_year=2004: 16 files, 0.00 GB
-- data/fundamentals/period_year=2005: 16 files, 0.00 GB
-- data/fundamentals/period_year=2006: 16 files, 0.00 GB
-- data/fundamentals/period_year=2007: 16 files, 0.00 GB
-- data/fundamentals/period_year=2008: 16 files, 0.00 GB
-- data/fundamentals/period_year=2009: 16 files, 0.00 GB
-- data/fundamentals/period_year=2010: 16 files, 0.01 GB
-- data/fundamentals/period_year=2011: 16 files, 0.02 GB
-- data/fundamentals/period_year=2012: 16 files, 0.02 GB
-- data/fundamentals/period_year=2013: 16 files, 0.02 GB
-- data/fundamentals/period_year=2014: 16 files, 0.02 GB
-- data/fundamentals/period_year=2015: 16 files, 0.01 GB
-- data/fundamentals/period_year=2016: 16 files, 0.01 GB
-- data/fundamentals/period_year=2017: 16 files, 0.01 GB
-- data/fundamentals/period_year=2018: 16 files, 0.01 GB
-- data/fundamentals/period_year=2019: 16 files, 0.01 GB
-- data/fundamentals/period_year=2020: 16 files, 0.01 GB
-- data/fundamentals/period_year=2021: 16 files, 0.01 GB
-- data/fundamentals/period_year=2022: 16 files, 0.01 GB
-- data/fundamentals/period_year=2023: 16 files, 0.01 GB
-- data/fundamentals/period_year=2024: 16 files, 0.01 GB
-- data/fundamentals/period_year=2025: 16 files, 0.01 GB
-- data/fundamentals/period_year=2026: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=1990: 11 files, 0.00 GB
-- data/fundamentals_wide/period_year=1991: 8 files, 0.00 GB
-- data/fundamentals_wide/period_year=1992: 8 files, 0.00 GB
-- data/fundamentals_wide/period_year=1993: 9 files, 0.00 GB
-- data/fundamentals_wide/period_year=1994: 11 files, 0.00 GB
-- data/fundamentals_wide/period_year=1995: 14 files, 0.00 GB
-- data/fundamentals_wide/period_year=1996: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=1997: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=1998: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=1999: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=2000: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=2001: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=2002: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=2003: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=2004: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=2005: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=2006: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=2007: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=2008: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=2009: 16 files, 0.00 GB
-- data/fundamentals_wide/period_year=2010: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2011: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2012: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2013: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2014: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2015: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2016: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2017: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2018: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2019: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2020: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2021: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2022: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2023: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2024: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2025: 16 files, 0.01 GB
-- data/fundamentals_wide/period_year=2026: 16 files, 0.00 GB
-- data/pit/company_fundamentals.delta: 3 files, 0.22 GB
-- data/pit/company_fundamentals.delta/_delta_log: 1 files, 0.00 GB
-- data/pit/knowledge_year=2009: 16 files, 0.00 GB
-- data/pit/knowledge_year=2010: 16 files, 0.00 GB
-- data/pit/knowledge_year=2011: 16 files, 0.01 GB
-- data/pit/knowledge_year=2012: 16 files, 0.01 GB
-- data/pit/knowledge_year=2013: 16 files, 0.01 GB
-- data/pit/knowledge_year=2014: 16 files, 0.01 GB
-- data/pit/knowledge_year=2015: 16 files, 0.01 GB
-- data/pit/knowledge_year=2016: 16 files, 0.01 GB
-- data/pit/knowledge_year=2017: 16 files, 0.01 GB
-- data/pit/knowledge_year=2018: 16 files, 0.01 GB
-- data/pit/knowledge_year=2019: 16 files, 0.01 GB
-- data/pit/knowledge_year=2020: 16 files, 0.01 GB
-- data/pit/knowledge_year=2021: 16 files, 0.01 GB
-- data/pit/knowledge_year=2022: 16 files, 0.01 GB
-- data/pit/knowledge_year=2023: 16 files, 0.01 GB
-- data/pit/knowledge_year=2024: 16 files, 0.01 GB
-- data/pit/knowledge_year=2025: 16 files, 0.01 GB
-- data/pit/knowledge_year=2026: 16 files, 0.01 GB
-- data/quarters: 1 files, 0.00 GB
-- jobs: 1 files, 0.00 GB
-- recipe: 16 files, 0.00 GB
-- tests: 2 files, 0.00 GB
-README excerpt: --- license: apache-2.0 language:   - en pretty_name: US Company Fundamentals, As Reported (SEC XBRL, point-in-time) size_categories:   - 10M<n<100M task_categories:   - tabular-regression   - time-series-forecasting tags:   - finance   - fundamentals   - financial-statements   - sec   - edgar   - xbrl   - point-in-time   - backtesting   - ziplime configs:   - config_name: fundamentals_wide     data_files:       - split: train         path: "data/fundamentals_wide/**/*.parquet"   - config_name: fundamentals     data_files:       - split: train         path: "data/fundamentals/**/*.parquet"   - config_name: facts     data_files:       - split: train         path: "data/facts/**/*.parquet"   - config_name: facts_dimensional     data_files:       - split: train         path: "data/facts_dimensional/**/*.parquet"   - config_name: filings     data_files:       - split: train         path: "data/filings/**/*.parquet"   - config_name: pit     data_files:       - split: train         path: "data/pit/knowledge_year=*/*.parquet"   - config_name: quarters     data_files:       - split: train         path: "data/quarters/**/*.parquet" ---  # US Company Fundamentals — as reported, point in time  Every number every US public company filed in XBRL since 2009, kept as it was filed, with the timestamp it became public.  **16 206 companies · 433 717 filings · 97.9M facts · 2009-04-15 to 2026-06-30**  The pipeline that produces this dataset lives in [`recipe/`](recipe/) inside this repository, at the same revision as the data. Nothing was assembled by hand — see [PIPELINE.md](PIPELINE.md) for the method and for what it refuses to do.  ## The one thing that makes this different  Every other free fundamentals source tells you what a company's 2015 revenue is **believed to be today**. This one tells you what it **was reported to be in 2016**, and separately what it was restated to in 2017, and when each of those became public.  That is not a fine distinction. Measured across this corpus:  | Company-concept-periods reported more than once | 10 351 310 | |---|---| | changed value at all | 11.32% | | changed by more than 1% | **8.20%** | | changed by more than 5% | 6.33% | | changed by more than 25% | 4.20% |  **13 387 of 15 560 companies — 86% — have restated at least one figure by more than 1%.** A backtest built on today's restated numbers trades on information that, for most companies, did not exist on the date it acts.  The original observation is never overwritten here. A restatement arrives as a second row with a later `knowledge_date` and a higher `revision`, and a read as of any past date returns what was actually knowable then. `pit` is partitioned by `knowledge_year`, so a point-in-time window prunes partitions instead of scanning years wider than it asked for.  ```python import polars as pl from datetime import datetime, UTC  pit = pl.read_parquet("data/pit/knowledge_year=*/*.parquet") visible = pit.filter(pl.col("knowledge_date") <= datetime(2018, 6, 30, tzi
+## data/fundamentals_wide/period_year=2015/part-00001.parquet: rows 10,875
+columns: cik, accession_number, period_end, quarters, period_kind, form, fiscal_year, fiscal_period, filed_date, accepted_at, currency, shares_outstanding_quality, revenue, cost_of_revenue, gross_profit, research_and_development, selling_general_administrative, operating_expenses, operating_income, interest_expense, pretax_income, income_tax_expense, net_income, net_income_to_noncontrolling, net_income_to_common, comprehensive_income, depreciation_amortization, share_based_compensation, eps_basic, eps_diluted, shares_basic_weighted, shares_diluted_weighted, dividends_per_share_declared, cash_and_equivalents, short_term_investments, accounts_receivable, inventory, current_assets, ppe_net, goodwill, intangible_assets, total_assets, accounts_payable, current_liabilities, short_term_debt, long_term_debt, total_liabilities, common_equity, total_equity, retained_earnings, noncontrolling_interest, temporary_equity, shares_outstanding, operating_cash_flow, investing_cash_flow, financing_cash_flow, capital_expenditure, dividends_paid, share_repurchase, debt_issued, debt_repaid, stock_issued
+  {"cik": "0000006207", "accession_number": "0001144204-15-016744", "period_end": "2015-01-31", "quarters": "3", "period_kind": "nine_months", "form": "10-Q", "fiscal_year": "2015.0", "fiscal_period": "Q3", "filed_date": "2015-03-17", "accepted_at": "2015-03-17 20:21:00+00:00", "currency": "USD", "shares_outstanding_quality": "unverified", "revenue": "47734000.0", "cost_of_revenue": "nan", "gross_profit": "nan", "research_and_development": "nan", "selling_general_administrative": "nan", "operating_expenses": "48593000.0", "operating_income": "nan", "interest_expense": "1239000.0", "pretax_income": "-859000.0", "income_tax_expense": "-327000.0", "net_income": "6752000.0", "net_income_to_noncontrolling": "nan", "net_income_to_common": "nan", "comprehensive_income": "nan", "depreciation_amortization": "2434000.0", "share_based_compensation": "95000.0", "eps_basic": "nan", "eps_diluted": "nan", "shares_basic_weighted": "7884000.0", "shares_diluted_weighted": "7884000.0", "dividends_per_share_declared": "nan", "cash_and_equivalents": "15160000.0", "short_term_investments": "nan", "accounts_receivable": "9982000.0", "inventory": "nan", "current_assets": "nan", "ppe_net": "15793000.0", "goodwill": "nan", "intangible_assets": "nan", "total_assets": "153161000.0", "accounts_payable": "nan", "current_liabilities": "nan", "short_term_debt": "323000.0", "long_term_debt": "3993000.0", "total_liabilities": "62751000.0", "common_equity": "90410000.0", "total_equity": "90410000.0", "retained_earnings": "52435000.0", "noncontrolling_interest": "nan", "temporary_equity": "nan", "shares_outstanding": "8281704.0", "operating_cash_flow": "11700000.0", "investing_cash_flow": "-731000.0", "financing_cash_flow": "-3320000.0", "capital_expenditure": "731000.0", "dividends_paid": "nan", "share_repurchase": "nan", "debt_issued": "949000.0", "debt_repaid": "1941000.0", "stock_issued": "0.0"}
+  {"cik": "0000006207", "accession_number": "0001144204-15-016744", "period_end": "2015-01-31", "quarters": "1", "period_kind": "quarter", "form": "10-Q", "fiscal_year": "2015.0", "fiscal_period": "Q3", "filed_date": "2015-03-17", "accepted_at": "2015-03-17 20:21:00+00:00", "currency": "USD", "shares_outstanding_quality": "unverified", "revenue": "16084000.0", "cost_of_revenue": "nan", "gross_profit": "nan", "research_and_development": "nan", "selling_general_administrative": "nan", "operating_expenses": "15822000.0", "operating_income": "nan", "interest_expense": "410000.0", "pretax_income": "262000.0", "income_tax_expense": "61000.0", "net_income": "234000.0", "net_income_to_noncontrolling": "nan", "net_income_to_common": "nan", "comprehensive_income": "nan", "depreciation_amortization": "792000.0", "share_based_compensation": "nan", "eps_basic": "nan", "eps_diluted": "nan", "shares_basic_weighted": "8026000.0", "shares_diluted_weighted": "8026000.0", "dividends_per_share_declared": "nan", "cash_and_equivalents": "15160000.0", "short_term_investments": "nan", "accounts_receivable": "9982000.0", "inventory": "nan", "current_assets": "nan", "ppe_net": "15793000.0", "goodwill": "nan", "intangible_assets": "nan", "total_assets": "153161000.0", "accounts_payable": "nan", "current_liabilities": "nan", "short_term_debt": "323000.0", "long_term_debt": "3993000.0", "total_liabilities": "62751000.0", "common_equity": "90410000.0", "total_equity": "90410000.0", "retained_earnings": "52435000.0", "noncontrolling_interest": "nan", "temporary_equity": "nan", "shares_outstanding": "8281704.0", "operating_cash_flow": "nan", "investing_cash_flow": "nan", "financing_cash_flow": "nan", "capital_expenditure": "176000.0", "dividends_paid": "nan", "share_repurchase": "nan", "debt_issued": "nan", "debt_repaid": "nan", "stock_issued": "nan"}
+  {"cik": "0000006207", "accession_number": "0001144204-15-044862", "period_end": "2015-01-31", "quarters": "1", "period_kind": "quarter", "form": "10-K", "fiscal_year": "2015.0", "fiscal_period": "FY", "filed_date": "2015-07-29", "accepted_at": "2015-07-29 20:31:00+00:00", "currency": "USD", "shares_outstanding_quality": "unverified", "revenue": "nan", "cost_of_revenue": "nan", "gross_profit": "nan", "research_and_development": "nan", "selling_general_administrative": "nan", "operating_expenses": "nan", "operating_income": "nan", "interest_expense": "nan", "pretax_income": "nan", "income_tax_expense": "nan", "net_income": "234000.0", "net_income_to_noncontrolling": "nan", "net_income_to_common": "nan", "comprehensive_income": "nan", "depreciation_amortization": "nan", "share_based_compensation": "nan", "eps_basic": "nan", "eps_diluted": "nan", "shares_basic_weighted": "nan", "shares_diluted_weighted": "nan", "dividends_per_share_declared": "nan", "cash_and_equivalents": "nan", "short_term_investments": "nan", "accounts_receivable": "nan", "inventory": "nan", "current_assets": "nan", "ppe_net": "nan", "goodwill": "nan", "intangible_assets": "nan", "total_assets": "nan", "accounts_payable": "nan", "current_liabilities": "nan", "short_term_debt": "nan", "long_term_debt": "nan", "total_liabilities": "nan", "common_equity": "nan", "total_equity": "nan", "retained_earnings": "nan", "noncontrolling_interest": "nan", "temporary_equity": "nan", "shares_outstanding": "nan", "operating_cash_flow": "nan", "investing_cash_flow": "nan", "financing_cash_flow": "nan", "capital_expenditure": "nan", "dividends_paid": "nan", "share_repurchase": "nan", "debt_issued": "nan", "debt_repaid": "nan", "stock_issued": "nan"}
 
-data/facts/knowledge_quarter=2009q1/part-00000.parquet: rows 0; columns ['accession_number', 'cik', 'tag', 'taxonomy', 'taxonomy_version', 'is_standard_taxonomy', 'period_end', 'quarters', 'period_kind', 'period_end_quality', 'unit', 'value', 'footnote', 'form', 'fiscal_year', 'fiscal_period', 'filed_date', 'accepted_at', 'source_quarter', 'inserted_at']
-failed: StopIteration: 
+## data/fundamentals/period_year=2015/part-00001.parquet: rows 152,256
+columns: cik, accession_number, concept, statement, period_end, quarters, period_kind, value, currency, source_tag, tag_priority, candidate_tags, form, fiscal_year, fiscal_period, filed_date, accepted_at, revision, inserted_at
+  {"cik": "0000006207", "accession_number": "0001144204-15-016744", "concept": "accounts_receivable", "statement": "balance", "period_end": "2015-01-31", "quarters": "0", "period_kind": "instant", "value": "9982000.0", "currency": "USD", "source_tag": "ReceivablesNetCurrent", "tag_priority": "1", "candidate_tags": "1", "form": "10-Q", "fiscal_year": "2015.0", "fiscal_period": "Q3", "filed_date": "2015-03-17", "accepted_at": "2015-03-17 20:21:00+00:00", "revision": "1", "inserted_at": "2026-12-07 07:11:27.069702+00:00"}
+  {"cik": "0000006207", "accession_number": "0001144204-15-044862", "concept": "accounts_receivable", "statement": "balance", "period_end": "2015-04-30", "quarters": "0", "period_kind": "instant", "value": "11265000.0", "currency": "USD", "source_tag": "ReceivablesNetCurrent", "tag_priority": "1", "candidate_tags": "1", "form": "10-K", "fiscal_year": "2015.0", "fiscal_period": "FY", "filed_date": "2015-07-29", "accepted_at": "2015-07-29 20:31:00+00:00", "revision": "1", "inserted_at": "2026-12-07 07:11:27.069702+00:00"}
+  {"cik": "0000006207", "accession_number": "0001144204-15-054856", "concept": "accounts_receivable", "statement": "balance", "period_end": "2015-04-30", "quarters": "0", "period_kind": "instant", "value": "11265000.0", "currency": "USD", "source_tag": "ReceivablesNetCurrent", "tag_priority": "1", "candidate_tags": "1", "form": "10-Q", "fiscal_year": "2016.0", "fiscal_period": "Q1", "filed_date": "2015-09-14", "accepted_at": "2015-09-14 20:41:00+00:00", "revision": "2", "inserted_at": "2026-12-07 07:11:27.069702+00:00"}
 
-## PleIAs/SEC
-34 files, 21.2 GB
-- .: 34 files, 21.18 GB
+## data/facts/knowledge_quarter=2015q2/part-00000.parquet: rows 1,522,372
+columns: accession_number, cik, tag, taxonomy, taxonomy_version, is_standard_taxonomy, period_end, quarters, period_kind, period_end_quality, unit, value, footnote, form, fiscal_year, fiscal_period, filed_date, accepted_at, source_quarter, inserted_at
+  {"accession_number": "0001070680-15-000019", "cik": "0001070680", "tag": "AdvancePaymentsByBorrowersForTaxesAndInsurance", "taxonomy": "us-gaap", "taxonomy_version": "2014", "is_standard_taxonomy": "True", "period_end": "2014-12-31", "quarters": "0", "period_kind": "instant", "period_end_quality": "ok", "unit": "USD", "value": "401000.0", "footnote": "nan", "form": "10-Q", "fiscal_year": "2015.0", "fiscal_period": "Q1", "filed_date": "2015-05-14", "accepted_at": "2015-05-14 17:57:00+00:00", "source_quarter": "2015q2", "inserted_at": "2026-09-07 09:13:55.574823+00:00"}
+  {"accession_number": "0001493152-15-002165", "cik": "0000908598", "tag": "AccountsReceivableNetCurrent", "taxonomy": "us-gaap", "taxonomy_version": "2015", "is_standard_taxonomy": "True", "period_end": "2014-12-31", "quarters": "0", "period_kind": "instant", "period_end_quality": "ok", "unit": "USD", "value": "2804000.0", "footnote": "nan", "form": "10-Q", "fiscal_year": "2015.0", "fiscal_period": "Q1", "filed_date": "2015-05-20", "accepted_at": "2015-05-20 20:12:00+00:00", "source_quarter": "2015q2", "inserted_at": "2026-09-07 09:13:55.574823+00:00"}
+  {"accession_number": "0000073756-15-000025", "cik": "0000073756", "tag": "AccountsReceivableNetCurrent", "taxonomy": "us-gaap", "taxonomy_version": "2014", "is_standard_taxonomy": "True", "period_end": "2014-12-31", "quarters": "0", "period_kind": "instant", "period_end_quality": "ok", "unit": "USD", "value": "778372000.0", "footnote": "nan", "form": "10-Q", "fiscal_year": "2015.0", "fiscal_period": "Q1", "filed_date": "2015-04-29", "accepted_at": "2015-04-29 20:12:00+00:00", "source_quarter": "2015q2", "inserted_at": "2026-09-07 09:13:55.574823+00:00"}
+payables/receivables/revenue tags: Revenues (9467), AccountsPayableCurrent (8969), IncreaseDecreaseInAccountsReceivable (8346), AccountsReceivableNetCurrent (8057), IncreaseDecreaseInAccountsPayable (6697), SalesRevenueNet (6587), IncreaseDecreaseInAccountsPayableAndAccruedLiabilities (5831), CostOfGoodsSold (4493), AllowanceForDoubtfulAccountsReceivableCurrent (3565), CostOfRevenue (3517), IncreaseDecreaseInDeferredRevenue (3440), DeferredRevenueCurrent (3281), SalesRevenueGoodsNet (3232), AccountsPayableAndAccruedLiabilitiesCurrent (3164), CostOfGoodsAndServicesSold (2376), SalesRevenueServicesNet (1968), CostOfServices (1655), DeferredRevenueNoncurrent (1471), AccountsPayableRelatedPartiesCurrent (1036), AccountsPayableAndAccruedLiabilitiesCurrentAndNoncurrent (1026), OtherSalesRevenueNet (995), IncreaseDecreaseInAccountsPayableTrade (850), IncreaseDecreaseInAccountsPayableRelatedParties (846), AccountsReceivableNet (824), IncreaseDecreaseInOtherAccountsPayableAndAccruedLiabilities (673), OperatingLeasesIncomeStatementLeaseRevenue (604), AccountsPayableTradeCurrent (584), DeferredRevenue (503), LicensesRevenue (474), RevenueFromRelatedParties (461), AllowanceForDoubtfulAccountsReceivable (443), RealEstateRevenueNet (382), AccountsPayableCurrentAndNoncurrent (349), AccountsReceivableRelatedPartiesCurrent (346), OilAndGasRevenue (339), IncreaseDecreaseInAccountsReceivableRelatedParties (301), OilAndGasSalesRevenue (297), RoyaltyRevenue (278), AccountsPayableAndOtherAccruedLiabilitiesCurrent (278), IncreaseDecreaseInOtherAccountsPayable (268)
 
-1993.parquet: rows 1,326; columns ['filename', 'id', 'year', 'cik', 'text', 'word_count', 'character_count']
-  {"filename": "26172_1993.txt", "id": "26172_1993", "year": "1993", "cik": "26172", "text": "ITEM 1. BUSINESS ~~~~~~~ ~~~~~~~~\nOVERVIEW ~~~~~~~~\nCummins Engine Company, Inc. (\"Cummins\" or \"the Company\") is a leading worldwide designer and manu", "word_count": "18357", "character_count": "120931"}
-  {"filename": "106535_1993.txt", "id": "106535_1993", "year": "1993", "cik": "106535", "text": "Item 1. Business\n- -----------------------------------------------------------------------------\nDESCRIPTION OF THE BUSINESS OF THE COMPANY\nWeyerhaeus", "word_count": "2727", "character_count": "19304"}
-README excerpt: --- license: cc0-1.0 task_categories: - text-generation pretty_name: SEC Annual Reports (Form 10-K) 1993 - 2024 ---  ## SEC Annual Reports (Form 10-K) 1993-2024  ### Dataset Overview  This dataset comprises SEC annual reports (Form 10-K) for the years 1993 to 2024, providing comprehensive coverage of publicly traded companies' financial and business information. The reports are stored in Parquet format, ensuring efficient storage and quick access. This dataset was meticulously compiled using the EDGAR-Crawler toolkit, which facilitates the extraction and processing of SEC filings from the EDGAR database.  ### Dataset Structure  #### Data Files  The dataset is organized into separate Parquet files for each year, making it easy to navigate and utilize:  - 1993.parquet - 1994.parquet - 1995.parquet - 1996.parquet - 1997.parquet - 1998.parquet - 1999.parquet - 2000.parquet - 2001.parquet - 2002.parquet - 2003.parquet - 2004.parquet - 2005.parquet - 2006.parquet - 2007.parquet - 2008.parquet - 2009.parquet - 2010.parquet - 2011.parquet - 2012.parquet - 2013.parquet - 2014.parquet - 2015.parquet - 2016.parquet - 2017.parquet - 2018.parquet - 2019.parquet - 2020.parquet - 2021.parquet - 2022.parquet - 2023.parquet - 2024.parquet  ### Summary Statistics  Across these years, the dataset encapsulates a total of 7,245,966,226 words spread over 245,211 entries, with an average of 34,324.36 words per entry. Notably, there are 4,043 documents with zero words, reflecting the occasional nature of filings that contain no textual content.  ### Fields Included  Each Parquet file contains detailed fields that provide a comprehensive view of each report:  - `filename`: The filename of the filing document (e.g., "1089297_21929025_2004.htm"). - `id`: A unique identifier for the filing, formatted as "cik_year" (e.g., "1089297_2021"). - `year`: The year of the filing. - `cik`: The Central Index Key assigned to the company (e.g., "1089297"). - `text`: The full text of the filing. - `word_count`: The number of words in the filing text. - `character_count`: The number of characters in the filing text.  ### Source and Methodology  #### Source  - Until 2020: The data have been collected from https://zenodo.org/records/5528490. - From 2021 to 2024: The data were collected using the EDGAR-Crawler toolkit, which facilitated the extraction and processing of SEC filings from the EDGAR database.  #### Methodology  1. **Crawling**: The EDGAR-Crawler toolkit was utilized to download the 10-K filings for each specified year. 2. **Extraction and Cleaning**: The filings were extracted and cleaned to ensure a structured and clean dataset. 3. **Integration**: This dataset is seamlessly integrated with existing datasets from 1993 to 2020, providing a continuous and comprehensive record of SEC annual reports for extensive research and analysis.  ### Use Cases  This dataset is invaluable for various applications, including but not limited to:  - **Academic Research**: Researchers in economic
+## data/pit/knowledge_year=2015/part-00001.parquet: rows 11,867
+columns: pit_event_id, logical_report_id, revision, operation, entity_id, event_date, knowledge_date, knowledge_estimated, known_before_period_end, ingested_at, cik, accession_number, period_end, quarters, period_kind, form, fiscal_year, fiscal_period, filed_date, accepted_at, currency, shares_outstanding_quality, revenue, cost_of_revenue, gross_profit, research_and_development, selling_general_administrative, operating_expenses, operating_income, interest_expense, pretax_income, income_tax_expense, net_income, net_income_to_noncontrolling, net_income_to_common, comprehensive_income, depreciation_amortization, share_based_compensation, eps_basic, eps_diluted, shares_basic_weighted, shares_diluted_weighted, dividends_per_share_declared, cash_and_equivalents, short_term_investments, accounts_receivable, inventory, current_assets, ppe_net, goodwill, intangible_assets, total_assets, accounts_payable, current_liabilities, short_term_debt, long_term_debt, total_liabilities, common_equity, total_equity, retained_earnings, noncontrolling_interest, temporary_equity, shares_outstanding, operating_cash_flow, investing_cash_flow, financing_cash_flow, capital_expenditure, dividends_paid, share_repurchase, debt_issued, debt_repaid, stock_issued
+  {"pit_event_id": "0001144204-15-016744|2013-04-30|0", "logical_report_id": "0000006207|2013-04-30|0", "revision": "6", "operation": "UPSERT", "entity_id": "0000006207", "event_date": "2013-04-30", "knowledge_date": "2015-03-17 20:21:00+00:00", "knowledge_estimated": "False", "known_before_period_end": "False", "ingested_at": "2026-12-07 07:11:37.110027+00:00", "cik": "0000006207", "accession_number": "0001144204-15-016744", "period_end": "2013-04-30", "quarters": "0", "period_kind": "instant", "form": "10-Q", "fiscal_year": "2015.0", "fiscal_period": "Q3", "filed_date": "2015-03-17", "accepted_at": "2015-03-17 20:21:00+00:00", "currency": "USD", "shares_outstanding_quality": "unverified", "revenue": "nan", "cost_of_revenue": "nan", "gross_profit": "nan", "research_and_development": "nan", "selling_general_administrative": "nan", "operating_expenses": "nan", "operating_income": "nan", "interest_expense": "nan", "pretax_income": "nan", "income_tax_expense": "nan", "net_income": "nan", "net_income_to_noncontrolling": "nan", "net_income_to_common": "nan", "comprehensive_income": "nan", "depreciation_amortization": "nan", "share_based_compensation": "nan", "eps_basic": "nan", "eps_diluted": "nan", "shares_basic_weighted": "nan", "shares_diluted_weighted": "nan", "dividends_per_share_declared": "nan", "cash_and_equivalents": "2490000.0", "short_term_investments": "nan", "accounts_receivable": "nan", "inventory": "nan", "current_assets": "nan", "ppe_net": "nan", "goodwill": "nan", "intangible_assets": "nan", "total_assets": "nan", "accounts_payable": "nan", "current_liabilities": "nan", "short_term_debt": "nan", "long_term_debt": "nan", "total_liabilities": "nan", "common_equity": "nan", "total_equity": "nan", "retained_earnings": "63920000.0", "noncontrolling_interest": "nan", "temporary_equity": "nan", "shares_outstanding": "nan", "operating_cash_flow": "nan", "investing_cash_flow": "nan", "financing_cash_flow": "nan", "capital_expenditure": "nan", "dividends_paid": "nan", "share_repurchase": "nan", "debt_issued": "nan", "debt_repaid": "nan", "stock_issued": "nan"}
+  {"pit_event_id": "0001144204-15-044862|2013-04-30|0", "logical_report_id": "0000006207|2013-04-30|0", "revision": "7", "operation": "UPSERT", "entity_id": "0000006207", "event_date": "2013-04-30", "knowledge_date": "2015-07-29 20:31:00+00:00", "knowledge_estimated": "False", "known_before_period_end": "False", "ingested_at": "2026-12-07 07:11:37.110027+00:00", "cik": "0000006207", "accession_number": "0001144204-15-044862", "period_end": "2013-04-30", "quarters": "0", "period_kind": "instant", "form": "10-K", "fiscal_year": "2015.0", "fiscal_period": "FY", "filed_date": "2015-07-29", "accepted_at": "2015-07-29 20:31:00+00:00", "currency": "USD", "shares_outstanding_quality": "unverified", "revenue": "nan", "cost_of_revenue": "nan", "gross_profit": "nan", "research_and_development": "nan", "selling_general_administrative": "nan", "operating_expenses": "nan", "operating_income": "nan", "interest_expense": "nan", "pretax_income": "nan", "income_tax_expense": "nan", "net_income": "nan", "net_income_to_noncontrolling": "nan", "net_income_to_common": "nan", "comprehensive_income": "nan", "depreciation_amortization": "nan", "share_based_compensation": "nan", "eps_basic": "nan", "eps_diluted": "nan", "shares_basic_weighted": "nan", "shares_diluted_weighted": "nan", "dividends_per_share_declared": "nan", "cash_and_equivalents": "2567000.0", "short_term_investments": "nan", "accounts_receivable": "nan", "inventory": "nan", "current_assets": "nan", "ppe_net": "nan", "goodwill": "nan", "intangible_assets": "nan", "total_assets": "nan", "accounts_payable": "nan", "current_liabilities": "nan", "short_term_debt": "nan", "long_term_debt": "nan", "total_liabilities": "nan", "common_equity": "72541000.0", "total_equity": "72541000.0", "retained_earnings": "nan", "noncontrolling_interest": "nan", "temporary_equity": "nan", "shares_outstanding": "nan", "operating_cash_flow": "nan", "investing_cash_flow": "nan", "financing_cash_flow": "nan", "capital_expenditure": "nan", "dividends_paid": "nan", "share_repurchase": "nan", "debt_issued": "nan", "debt_repaid": "nan", "stock_issued": "nan"}
+  {"pit_event_id": "0001144204-15-016744|2013-10-31|0", "logical_report_id": "0000006207|2013-10-31|0", "revision": "2", "operation": "UPSERT", "entity_id": "0000006207", "event_date": "2013-10-31", "knowledge_date": "2015-03-17 20:21:00+00:00", "knowledge_estimated": "False", "known_before_period_end": "False", "ingested_at": "2026-12-07 07:11:37.110027+00:00", "cik": "0000006207", "accession_number": "0001144204-15-016744", "period_end": "2013-10-31", "quarters": "0", "period_kind": "instant", "form": "10-Q", "fiscal_year": "2015.0", "fiscal_period": "Q3", "filed_date": "2015-03-17", "accepted_at": "2015-03-17 20:21:00+00:00", "currency": "USD", "shares_outstanding_quality": "unverified", "revenue": "nan", "cost_of_revenue": "nan", "gross_profit": "nan", "research_and_development": "nan", "selling_general_administrative": "nan", "operating_expenses": "nan", "operating_income": "nan", "interest_expense": "nan", "pretax_income": "nan", "income_tax_expense": "nan", "net_income": "nan", "net_income_to_noncontrolling": "nan", "net_income_to_common": "nan", "comprehensive_income": "nan", "depreciation_amortization": "nan", "share_based_compensation": "nan", "eps_basic": "nan", "eps_diluted": "nan", "shares_basic_weighted": "nan", "shares_diluted_weighted": "nan", "dividends_per_share_declared": "nan", "cash_and_equivalents": "nan", "short_term_investments": "nan", "accounts_receivable": "nan", "inventory": "nan", "current_assets": "nan", "ppe_net": "nan", "goodwill": "nan", "intangible_assets": "nan", "total_assets": "nan", "accounts_payable": "nan", "current_liabilities": "nan", "short_term_debt": "nan", "long_term_debt": "nan", "total_liabilities": "nan", "common_equity": "nan", "total_equity": "nan", "retained_earnings": "47987000.0", "noncontrolling_interest": "nan", "temporary_equity": "nan", "shares_outstanding": "nan", "operating_cash_flow": "nan", "investing_cash_flow": "nan", "financing_cash_flow": "nan", "capital_expenditure": "nan", "dividends_paid": "nan", "share_repurchase": "nan", "debt_issued": "nan", "debt_repaid": "nan", "stock_issued": "nan"}
 
-## FinzData/sec-financial-statements
-3 files, 0.0 GB
-- .: 2 files, 0.00 GB
-- data: 1 files, 0.00 GB
-README excerpt: --- license: other license_name: public-domain-source-us-government pretty_name: US Company Financial Statements from SEC XBRL (annual, last 12 months) language: - en tags: - finance - sec - xbrl - fundamentals - financial-statements - stocks - quant size_categories: - 10K<n<100K configs: - config_name: default   data_files: data/annual_statements.parquet   default: true ---  # US Company Financial Statements from SEC XBRL (annual, last 12 months)  Standardised annual income statement, balance sheet and cash-flow lines for 5,509 US-listed companies, fiscal years ending in the last 12 months (5,552 company-years): revenue, gross profit, operating income, net income, EPS, cash, assets, liabilities, equity, operating cash flow, capex, dividends and buybacks.  ```python import pandas as pd df = pd.read_parquet("hf://datasets/FinzData/sec-financial-statements/data/annual_statements.parquet") df[df.ticker == "AAPL"] ```  **In the full FinzData dataset:** quarterly, annual and trailing-twelve-month statements since 2009, point-in-time (as filed on any past date) for backtests without look-ahead bias (`yf.Ticker("AAPL").quarterly_income_stmt`).  ## Get the full history This is a free sample. FinzData serves the complete dataset through its API and Python client (`pip install finzdata`), with daily updates, alongside survivorship-free US stock prices since 2000, COT positioning, 13F holdings, point-in-time fundamentals and macro data.  - Free API key: https://api.finzdata.com/ - Pricing (history bundles from $195 once): https://finzdata.com/pricing - Guides: https://finzdata.com/guides - Python client (open source): https://github.com/FinzData-com/finzdata-python  Data for research, not investment advice. Compiled by FinzData from public U.S. government sources. 
+## data/quarters/part-00000.parquet: rows 71
+columns: quarter, archive_sha256, archive_bytes, filings, facts, facts_dimensional, min_filed_date, max_filed_date, parser_version, ingested_at
+  {"quarter": "2009q1", "archive_sha256": "181327faaa37c2a3b47cb6727004960b762954d908697b252d12bea245b9d26e", "archive_bytes": "13540", "filings": "0", "facts": "0", "facts_dimensional": "0", "min_filed_date": "None", "max_filed_date": "None", "parser_version": "1.1.0", "ingested_at": "2026-09-07 09:13:36.586871+00:00"}
+  {"quarter": "2009q2", "archive_sha256": "09d38a3fdea044be2728488ecb000fef8b5220fda805c601d2337afd1da333a8", "archive_bytes": "144894", "filings": "22", "facts": "3730", "facts_dimensional": "269", "min_filed_date": "2009-04-15", "max_filed_date": "2009-06-26", "parser_version": "1.1.0", "ingested_at": "2026-09-07 09:13:36.597910+00:00"}
+  {"quarter": "2009q3", "archive_sha256": "dca07de82a7c40d28108cd3ba4fbce4225a9c5bd2bd9deea7167ff4992c8ddfa", "archive_bytes": "3544077", "filings": "435", "facts": "109554", "facts_dimensional": "17096", "min_filed_date": "2009-07-15", "max_filed_date": "2009-09-24", "parser_version": "1.1.0", "ingested_at": "2026-09-07 09:13:36.657045+00:00"}
 
-data/annual_statements.parquet: rows 5,552; columns ['period_end', 'cik', 'ticker', 'revenue', 'cost_of_revenue', 'gross_profit', 'research_development', 'sga', 'operating_income', 'interest_expense', 'pretax_income', 'income_tax', 'net_income', 'eps_basic', 'eps_diluted', 'shares_basic', 'shares_diluted', 'operating_cash_flow', 'investing_cash_flow', 'financing_cash_flow', 'capex', 'depreciation', 'dividends_paid', 'buybacks', 'cash', 'current_assets', 'total_assets', 'current_liabilities', 'total_liabilities', 'long_term_debt', 'stockholders_equity', 'shares_outstanding']
-  {"period_end": "2025-12-31", "cik": "1000177", "ticker": "NAT", "revenue": "291690000.0", "cost_of_revenue": "109880000.0", "gross_profit": "None", "research_development": "None", "sga": "None", "operating_income": "46345000.0", "interest_expense": "None", "pretax_income": "12319000.0", "income_tax": "48000.0", "net_income": "12271000.0", "eps_basic": "0.06", "eps_diluted": "0.06", "shares_basic": "211750663.0", "shares_diluted": "211750663.0", "operating_cash_flow": "19824000.0", "investing_cash_flow": "-87699000.0", "financing_cash_flow": "68993000.0", "capex": "None", "depreciation": "None", "dividends_paid": "76200000.0", "buybacks": "None", "cash": "None", "current_assets": "None", "total_assets": "None", "current_liabilities": "None", "total_liabilities": "None", "long_term_debt": "None", "stockholders_equity": "None", "shares_outstanding": "None"}
-  {"period_end": "2025-12-31", "cik": "1000184", "ticker": "SAPGF", "revenue": "None", "cost_of_revenue": "None", "gross_profit": "26814000000.0", "research_development": "6633000000.0", "sga": "None", "operating_income": "None", "interest_expense": "492000000.0", "pretax_income": "None", "income_tax": "None", "net_income": "7326000000.0", "eps_basic": "None", "eps_diluted": "None", "shares_basic": "None", "shares_diluted": "None", "operating_cash_flow": "None", "investing_cash_flow": "None", "financing_cash_flow": "None", "capex": "None", "depreciation": "None", "dividends_paid": "None", "buybacks": "None", "cash": "None", "current_assets": "None", "total_assets": "None", "current_liabilities": "None", "total_liabilities": "None", "long_term_debt": "None", "stockholders_equity": "None", "shares_outstanding": "None"}
+## data/filings/knowledge_quarter=2012q2/part-00000.parquet: rows 9,193
+columns: accession_number, cik, company_name, form, is_amendment, period_end, fiscal_year, fiscal_period, fiscal_year_end, filed_date, accepted_at, accepted_precision, sic, country_incorporated, state_incorporated, state_business, former_name, former_name_changed, filer_status, well_known_seasoned_issuer, is_detailed, superseded_by_later_report, co_registrant_count, co_registrant_ciks, instance, source_quarter, parser_version, inserted_at
+  {"accession_number": "0001144204-12-020496", "cik": "0001159275", "company_name": "KIWA BIO-TECH PRODUCTS GROUP CORP", "form": "10-K", "is_amendment": "False", "period_end": "2011-12-31", "fiscal_year": "2011.0", "fiscal_period": "FY", "fiscal_year_end": "1231", "filed_date": "2012-04-06", "accepted_at": "2012-04-06 15:08:00+00:00", "accepted_precision": "minute_rounded", "sic": "2870", "country_incorporated": "US", "state_incorporated": "DE", "state_business": "CA", "former_name": "TINTIC GOLD MINING  CO", "former_name_changed": "2001-09-18", "filer_status": "5-SML", "well_known_seasoned_issuer": "False", "is_detailed": "False", "superseded_by_later_report": "False", "co_registrant_count": "1", "co_registrant_ciks": "nan", "instance": "kwbt-20111231.xml", "source_quarter": "2012q2", "parser_version": "1.1.0", "inserted_at": "2026-09-07 09:13:41.314642+00:00"}
+  {"accession_number": "0001201135-12-000007", "cik": "0001201135", "company_name": "CREDIT ONE FINANCIAL INC", "form": "10-Q", "is_amendment": "False", "period_end": "2012-03-31", "fiscal_year": "2012.0", "fiscal_period": "Q1", "fiscal_year_end": "1231", "filed_date": "2012-05-14", "accepted_at": "2012-05-14 10:57:00+00:00", "accepted_precision": "minute_rounded", "sic": "6153", "country_incorporated": "US", "state_incorporated": "FL", "state_business": "NY", "former_name": "nan", "former_name_changed": "None", "filer_status": "4-NON", "well_known_seasoned_issuer": "False", "is_detailed": "False", "superseded_by_later_report": "False", "co_registrant_count": "1", "co_registrant_ciks": "nan", "instance": "cofi-20120331.xml", "source_quarter": "2012q2", "parser_version": "1.1.0", "inserted_at": "2026-09-07 09:13:41.314642+00:00"}
+  {"accession_number": "0001387131-12-001181", "cik": "0001311735", "company_name": "FRONTIER BEVERAGE COMPANY, INC", "form": "10-K", "is_amendment": "False", "period_end": "2011-12-31", "fiscal_year": "2011.0", "fiscal_period": "FY", "fiscal_year_end": "1231", "filed_date": "2012-04-16", "accepted_at": "2012-04-16 21:28:00+00:00", "accepted_precision": "minute_rounded", "sic": "2080", "country_incorporated": "US", "state_incorporated": "NV", "state_business": "TN", "former_name": "ASSURE DATA INC", "former_name_changed": "2004-12-16", "filer_status": "5-SML", "well_known_seasoned_issuer": "False", "is_detailed": "False", "superseded_by_later_report": "False", "co_registrant_count": "1", "co_registrant_ciks": "nan", "instance": "fbec-20111231.xml", "source_quarter": "2012q2", "parser_version": "1.1.0", "inserted_at": "2026-09-07 09:13:41.314642+00:00"}
 
+Top-level files: .gitattributes, LICENSE, NOTICE, PIPELINE.md, README.md, jobs/run.py, manifest.json, pyproject.toml, recipe/__init__.py, recipe/build_fundamentals.py, recipe/cli.py, recipe/concepts.py, recipe/config.py, recipe/derive.py, recipe/fsds.py, recipe/hf_jobs.py, recipe/ingest.py, recipe/manifest.py, recipe/normalize.py, recipe/publish.py, recipe/quality.py, recipe/schema.py, recipe/sec_client.py, recipe/store.py, tests/conftest.py, tests/test_pipeline.py
