@@ -872,3 +872,15 @@ Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.
   - 2019-: −0.003.
   - FAIL.
 - Gate 3: the factor-hedged short of suppliers, net of costs, earned −3.5% a year in 2010-18 (t −0.28) and −35.5% a year on the 2019- hold-out (t −2.15). REJECT. No better than either placebo.
+
+## 41. Revenue pass-through from major customers to suppliers (PREREG41, 2026-12-11)
+- 7,747 supplier × customer quarters.
+- Pre-registered OLS of supplier excess revenue growth on customer excess cost growth × share: coefficient 0.01 (t 0.15) in 2010-18 and 0.04 (t 0.79) in 2019-. By the written rule the link does NOT hold.
+- Exploratory, not pre-registered: medians by decile of customer cost growth rise steadily.
+  - Worst decile (customer −17%): supplier −2.8%.
+  - Best decile (customer +26%): supplier +2.8%.
+  - For shares ≥ 25%: −3.0% to +6.0%.
+  - Rank correlation 0.05 (2010-18) and 0.16 (2019-).
+  - At the median share of 15%, the worst-decile loss of −2.8% is about what full proportional pass-through implies (−17% × 15% ≈ −2.6%).
+  - The OLS miss looks like fat-tailed supplier growth swamping the mean. A rank-based rule would need its own pre-registration, and these years have now been seen.
+- Window: the customer files first in 43% of pairs, a median 11 days ahead.
