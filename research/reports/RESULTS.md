@@ -884,3 +884,12 @@ Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.
   - At the median share of 15%, the worst-decile loss of −2.8% is about what full proportional pass-through implies (−17% × 15% ≈ −2.6%).
   - The OLS miss looks like fat-tailed supplier growth swamping the mean. A rank-based rule would need its own pre-registration, and these years have now been seen.
 - Window: the customer files first in 43% of pairs, a median 11 days ahead.
+
+## 42. Customer-cut window trade (PREREG42, 2026-12-11)
+- Events with a window, where the customer reported first: 84 cuts and 97 growth events. With supplier prices: 36 and 37.
+- Positions taken: screen period 27 short and 25 long; hold-out 6 short and 7 long.
+- Short book: 2010-18 −4.1% a year (t −0.45), REJECT. 2019- +5.4% (t 1.53), UNDETERMINED.
+- Long-short: 2010-18 −1.8% (t −0.32). 2019- +6.9% (t 1.89), CONTINUE under the standard, but on 13 positions only.
+- Placebos earned nothing.
+- Event CARs before costs are not different from zero in the screen period: cut +1.0% (t 0.3), growth +1.3% (t 0.4).
+- Reading: underpowered. The screen shows no effect, and the hold-out result rests on 13 trades.

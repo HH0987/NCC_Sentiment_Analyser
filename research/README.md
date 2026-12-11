@@ -60,5 +60,6 @@ Verdicts use the standard in `reports/DECISIONS.md` where it applies. "Seen" dat
 | 39 | Information diary (surprises, 8-K flow, state, other markets) vs daily P&L | `info_diary.py` | Diary R² ≈ 0 out of sample; other markets explain 61% of the market only |
 | 40 | Customers stretching payables → short dependent suppliers | `supplier_squeeze.py` | No business link, no profit; rejected |
 | 41 | Revenue pass-through, customer → supplier | `supplier_revenue.py` | OLS: no link; medians: roughly proportional (exploratory) |
+| 42 | Customer-cut window trade (short supplier until it reports) | `supplier_cut.py` | Underpowered: screen nothing; hold-out 13 trades; paper trade forward |
 
 Other scripts: `real_data_tests.py` (first real-data checks of the pipeline), `liquid_snapback.py` and `liquid_gradient.py` (exploratory checks behind 01-02), `rescore.py` (re-scores all batteries), `news_describe.py` (describes the news archive), `sec_probe.py` (SEC access check), `lab.py` (the first interactive strategy lab; superseded by `ncc/lab.py`).
