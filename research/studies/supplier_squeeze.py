@@ -31,12 +31,28 @@ def note(s):
 
 # ----------------------------------------------------------------------------- names
 LEGAL = {"inc", "incorporated", "corp", "corporation", "co", "company", "ltd", "limited", "llc", "lp", "llp", "plc", "sa", "nv", "ag",
-         "se", "the", "de", "del", "na", "bv", "spa", "ab", "asa", "oyj", "kk"}
+         "se", "the", "de", "del", "na", "bv", "spa", "ab", "asa", "oyj", "kk", "com"}
 SOFT = {"holdings", "holding", "group", "companies", "cos", "stores", "international", "intl", "worldwide", "enterprises"}
 COMMON = {"general", "united", "american", "national", "first", "federal", "global", "new", "energy", "data", "systems", "services",
           "international", "royal", "southern", "northern", "western", "eastern", "pacific", "atlantic", "central", "standard",
           "capital", "financial", "trust", "bank", "community", "union", "public", "state", "government", "customer", "customers",
-          "company", "total", "net", "sales", "revenue", "revenues", "one", "two", "three", "during", "fiscal", "our", "we"}
+          "company", "total", "net", "sales", "revenue", "revenues", "one", "two", "three", "during", "fiscal", "our", "we",
+          "service", "services", "city", "atlas", "summit", "pioneer", "liberty", "frontier", "patriot", "eagle", "phoenix", "apex",
+          "premier", "advance", "alliance", "access", "select", "progress", "fidelity", "guardian", "heritage", "landmark", "legacy",
+          "ventas", "genesis", "olympic", "titan", "vector", "matrix", "unity", "vista", "horizon", "keystone", "sterling",
+          "alabama", "alaska", "arizona", "arkansas", "california", "colorado", "connecticut", "delaware", "florida", "georgia",
+          "hawaii", "idaho", "illinois", "indiana", "iowa", "kansas", "kentucky", "louisiana", "maine", "maryland", "massachusetts",
+          "michigan", "minnesota", "mississippi", "missouri", "montana", "nebraska", "nevada", "new hampshire", "new jersey",
+          "new mexico", "new york", "north carolina", "north dakota", "ohio", "oklahoma", "oregon", "pennsylvania", "rhode island",
+          "south carolina", "south dakota", "tennessee", "texas", "utah", "vermont", "virginia", "washington", "west virginia",
+          "wisconsin", "wyoming", "america", "canada", "china", "japan", "europe", "asia", "chicago", "boston", "houston", "dallas",
+          "atlanta", "denver", "seattle", "detroit", "pittsburgh", "cleveland", "philadelphia", "miami", "midwest", "southwest"}
+CUE = re.compile(r"\b(?:customers?|clients?|sales to|revenues? from|sold to|distributors?|retailers?|purchase[sd]?|buyers?)\b", re.I)
+VERB = re.compile(r"\b(?:accounted|accounts|account|represented|represents|represent|comprised|comprises|constituted|constitutes|"
+                  r"were|was|totaled|totalled|made up|amounted|generated|contributed|equal(?:ed|led)?)\b", re.I)
+AGG = re.compile(r"\b(?:top|largest|ten|five|three|two|several)\s+(?:\w+\s+){0,2}customers\b[^.]{0,80}\b(?:combined|together|collectively|aggregate|in total)?", re.I)
+EXCL = re.compile(r"\b(?:acquir\w*|acquisition|merger|subsidiar\w*|segments?|joint venture|excluded from|spin-?off|royalt\w*)\b", re.I)
+TOPN = re.compile(r"\b(?:top|largest)\s+(?:\d+|two|three|four|five|six|seven|eight|nine|ten|twenty)\s+customers", re.I)
 INNER = {"and", "of", "the", "&"}
 NEG = re.compile(r"\b(?:no|none of|not|neither|nor)\b[^.]{0,50}\bcustomers?\b|\bcustomers?\b[^.]{0,40}\b(?:no|not|did not|does not)\b", re.I)
 PCT = re.compile(r"(\d{1,2}(?:\.\d{1,2})?)\s?(?:%|percent)\s+(?:of\s+)(?:the\s+)?(?:our\s+|its\s+|the\s+company'?s\s+|company'?s\s+)?"
@@ -50,7 +66,8 @@ def norm_tok(t):
 
 
 def name_keys(name):
-    toks = [norm_tok(t) for t in TOK.findall(str(name))]
+    name = re.sub(r"\.com\b", "", str(name), flags=re.I)
+    toks = [norm_tok(t) for t in TOK.findall(name)]
     toks = [t for t in toks if t]
     while toks and toks[-1] in LEGAL:
         toks.pop()
@@ -69,11 +86,11 @@ def name_keys(name):
 def build_dict(filers, big):
     """normalised name -> cik (largest company wins on clashes). Single-word keys only for big companies."""
     d, size = {}, {}
-    for cik, names in filers.groupby("cik")["company_name"]:
+    for (cik, cur), names in filers.groupby(["cik", "current"])["company_name"]:
         for nm in set(names.dropna()):
             for k in name_keys(nm):
                 single = " " not in k
-                if single and (cik not in big or len(k) < 4 or k in COMMON):
+                if single and (cik not in big or len(k) < 5 or k in COMMON or (not cur and len(k) < 6)):
                     continue
                 if k in COMMON:
                     continue
@@ -93,7 +110,7 @@ def extract(text, own_cik, D, maxn=6):
         nb = BOUND.search(text, m.end(), m.end() + 150)
         b = nb.start() + 1 if nb else m.end() + 150
         w = text[a:b]
-        if NEG.search(w):
+        if NEG.search(w) or TOPN.search(w) or EXCL.search(w):
             continue
         toks = [(t.group(), t.start()) for t in TOK.finditer(w)]
         nt = [norm_tok(t) for t, _ in toks]
@@ -124,7 +141,15 @@ def extract(text, own_cik, D, maxn=6):
                 i += 1
         if not names:
             continue
-        pcts = [(float(p.group(1)), p.start()) for p in re.finditer(r"(\d{1,2}(?:\.\d{1,2})?)\s?(?:%|percent)", w)]
+        pcts = [(float(p.group(1)), p.start()) for p in re.finditer(r"(\d{1,2}(?:\.\d{1,2})?)\s?(?:%|percent)", w)
+                if not re.search(r"(?:less than|under|below|fewer than|up to)\s*(?:approximately\s*)?$", w[max(0, p.start() - 30):p.start()], re.I)]
+        if not pcts:
+            continue
+        # a reporting verb between the first customer name and the first percentage after it
+        first = names[0][1]
+        nxt = [p for p in pcts if p[1] > first]
+        if not nxt or not VERB.search(w[first:nxt[0][1]]):
+            continue
         uniq = list(dict.fromkeys(c for c, _, _ in names))
         if len(uniq) == 1:
             pos = names[0][1]
@@ -216,7 +241,8 @@ def load_tickers():
 def build():
     note("Loading filings table")
     Fl = load_filings()
-    filers = pd.concat([Fl[["cik", "company_name"]], Fl[["cik", "former_name"]].rename(columns={"former_name": "company_name"})]).dropna()
+    filers = pd.concat([Fl[["cik", "company_name"]].assign(current=True),
+                        Fl[["cik", "former_name"]].rename(columns={"former_name": "company_name"}).assign(current=False)]).dropna()
     filers = filers[filers["company_name"].astype(str).str.lower() != "nan"]
     sic = Fl.sort_values("filed_date").groupby("cik")["sic"].last()
     tenk = Fl[Fl["form"].isin(["10-K", "10-K405", "10-KT"])][["cik", "filed_date", "accepted_at"]]

@@ -64,3 +64,12 @@ Gate 1 fails if there are fewer than 200 stretch events with priced suppliers.
 
 ## Not allowed
 No client data of any kind. Only public filings and prices.
+
+## Amendment 1 (2026-12-11, after reading gate 1's sample of extracted links, before any fundamentals or returns were analysed)
+A hand check of 25 random links found about a third wrong. Most came from generic company names ("Service Corp International" matching "Service provider revenue…", "City Holding", the former name "New York & Co") or from non-customer sentences (acquisitions, revenue-sharing agreements, segment notes, "top ten customers"). The extractor now:
+- blocks generic words, US states, cities and countries as one-word names;
+- requires a reporting verb ("accounted for", "represented", …) between the customer name and the percentage;
+- skips sentences about acquisitions, subsidiaries, segments, royalties or top-N customer groups;
+- ignores "less than X%";
+- matches ".com" names (Amazon).
+The gate 1 check is repeated on a fresh random sample of 25. No other rule changes.
