@@ -23,7 +23,10 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "infodiary" ]; then
+          if [ "$job" = "probesupplier" ]; then
+            pip install --quiet huggingface_hub pyarrow
+            python research/studies/probe_supplier_data.py 2>&1 | tee research/out/probe_supplier_log.txt
+          elif [ "$job" = "infodiary" ]; then
             python research/studies/info_diary.py 2>&1 | tee research/out/info_diary_log.txt
           elif [ "$job" = "eventdiary" ]; then
             python research/studies/event_diary.py 2>&1 | tee research/out/event_diary_log.txt
