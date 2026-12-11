@@ -23,7 +23,10 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "supplier" ]; then
+          if [ "$job" = "suppliercut" ]; then
+            pip install --quiet pyarrow
+            python research/studies/supplier_cut.py 2>&1 | tee research/out/supplier_cut_log.txt
+          elif [ "$job" = "supplier" ]; then
             stage=$(cut -d' ' -f2 research/run_request.txt)
             pip install --quiet huggingface_hub pyarrow
             python research/studies/supplier_squeeze.py "$stage" 2>&1 | tee "research/out/supplier_${stage}_log.txt"
