@@ -912,3 +912,7 @@ Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.
 
 - None beats 1.3. None lifts the ISA proxy's Sharpe by 0.10. The best gains are +0.06 (H03) and +0.05 (H01).
 - H09 did not run: FRED timed out from GitHub.
+- Addendum (descriptive, not a decision): Sharpe over T-bills since December 2024, the window of Harry's ISA figure of 1.3.
+  - Index proxies: S&P 500 total return 0.30, SPY in GBP 0.29, FTSE All-World 0.53, FTSE 100 0.78.
+  - Strategies: H01 0.33, H03 −0.10.
+  - Over 2 years the 90% range on any Sharpe is about ±1.2.
