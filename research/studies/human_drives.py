@@ -338,6 +338,31 @@ def main():
         beats = not pd.isna(x.lo) and x.lo > 1.3
         improves = x.w > 0 and not pd.isna(x.blend_ho) and x.blend_ho - x.isa_ho >= 0.10
         L.append(f"- {x.strategy}: beats the 1.3 bar alone: {'YES' if beats else 'no'}; improves the ISA: {'YES' if improves else 'no'} ({f(x.blend_ho - x.isa_ho)} Sharpe)")
+    # descriptive: the window of Harry's ISA figure (December 2024 onward); not a decision
+    W0 = "2024-12-01"
+    prox = yclose(["^SP500TR", "SPY", "VWRL.L", "ISF.L", "GBPUSD=X", "^IRX"], "2024-01-01")
+    gbp = prox["GBPUSD=X"].ffill()
+    rf_w = rf[W0:]
+    def rng90(x):
+        x = pd.Series(x).dropna()
+        yrs = len(x) / 252
+        sh = sharpe(x)
+        return sh, sh - 1.645 / math.sqrt(yrs), sh + 1.645 / math.sqrt(yrs), yrs
+    rows_w = []
+    for lab, ser in (("S&P 500 total return (USD)", prox["^SP500TR"].pct_change(fill_method=None) - rf.reindex(prox.index).ffill()),
+                     ("S&P 500 (SPY) in GBP", (prox["SPY"] / gbp).pct_change(fill_method=None) - rf.reindex(prox.index).ffill()),
+                     ("FTSE All-World (VWRL, GBP)", prox["VWRL.L"].pct_change(fill_method=None) - rf.reindex(prox.index).ffill()),
+                     ("FTSE 100 (ISF, GBP)", prox["ISF.L"].pct_change(fill_method=None) - rf.reindex(prox.index).ffill())):
+        rows_w.append((lab, *rng90(ser[W0:].where(lambda v: v.abs() < 0.2))))
+    for n, s_ in S.items():
+        s_ = s_.dropna()[W0:]
+        if len(s_) > 120 and s_.abs().sum() > 0:
+            rows_w.append((n, *rng90(s_)))
+    L += ["", "## Since December 2024 (the ISA's window; descriptive only)", "",
+          "UK funds use USD T-bills as the cash rate here, for comparability. A 2-year Sharpe has a 90% range of about ±1.2.", "",
+          "| Series | Sharpe | 90% range | Years |", "|---|---|---|---|"]
+    for lab, sh, lo, hi, yrs in rows_w:
+        L.append(f"| {lab} | {f(sh)} | {f(lo)} to {f(hi)} | {yrs:.1f} |")
     open(os.path.join(OUT, "human_drives.md"), "w").write("\n".join(L))
     print("\n".join(L))
 
