@@ -23,7 +23,10 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "suppliercut" ]; then
+          if [ "$job" = "humandrives" ]; then
+            pip install --quiet pyarrow hmmlearn lxml
+            python research/studies/human_drives.py 2>&1 | tee research/out/human_drives_log.txt
+          elif [ "$job" = "suppliercut" ]; then
             pip install --quiet pyarrow
             python research/studies/supplier_cut.py 2>&1 | tee research/out/supplier_cut_log.txt
           elif [ "$job" = "supplier" ]; then
