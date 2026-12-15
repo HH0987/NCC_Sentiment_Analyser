@@ -79,8 +79,21 @@ S = [
  ("T03", "Treasury (ours)", "Treasury event chain", "CFO playbook is sequential", "filed events and annual-report language", "US shares", "hidden Markov states", "months", None, "(our idea)", "", "8-K items and 10-K language (built)", "Data built; tests 1-4 planned"),
  ("T05", "Treasury (ours)", "Customer payables stretch → short suppliers", "customer squeezes suppliers' cash", "customer's excess change in payables days", "US shares", "event", "to supplier's next filing", None, "(our idea)", "", "10-K links and point-in-time fundamentals (built)", "Rejected: no business link, no profit (40)"),
  ("T04", "Treasury (ours)", "Profit backed by cash", "accrual variant", "cash flow / profit", "US shares", "cross-section", "month", None, "(variant of F10)", "", "SEC company facts (held)", "Failed on 2023-26 (06)"),
+ ('H01', "Human drives", 'Narrative valuation (long-horizon CAPE)', 'stories run ahead of fundamentals, then revert', 'cyclically adjusted P/E', 'S&P 500', 'time series', '5-10 years', 1998, 'Campbell & Shiller', 'memory', 'Shiller data (free, 1881-)', 'Discussion figure: top vs bottom fifth of CAPE 3.6% vs 10.8% real a year over 10 years (overlapping; t inflated). Not reproduced here'),
+ ('H02', "Human drives", 'Buy the panic (VIX 30 or more)', 'fearful and forced selling overshoots', 'VIX level', 'S&P 500', 'time series', '12 months', 2000, 'Whaley', 'memory', 'VIX (held)', 'Discussion: about 5 independent panics, not robust; moderate fear predicts nothing'),
+ ('H03', "Human drives", 'Regime switching (hidden Markov)', 'trending and choppy states persist', 'filtered state probability', 'multi-asset', 'regime', 'weeks', 1989, 'Hamilton', 'memory', 'Prices (held)', 'Not tested; the frame for M08 and T03'),
+ ('H04', "Human drives", 'Under- then over-reaction', 'people update too slowly, then too fast', 'streaks of same-sign news', 'US shares', 'event', 'months to years', 1998, 'Barberis, Shleifer & Vishny', 'memory', 'Prices and headlines (held)', 'Explains F05 and F07; not tested on its own'),
+ ('H05', "Human drives", 'Fade forced selling (fire sales)', 'flow without news reverses', 'fund outflow pressure on holdings', 'US shares', 'event', 'months', 2007, 'Coval & Stafford', 'memory', 'Needs fund holdings (13F in filings archive)', 'Not tested; nearest is I04 (rejected)'),
+ ('H06', "Human drives", 'Inelastic markets (flow multiplier)', 'few holders absorb flows, so prices move a lot', 'aggregate fund flows', 'US equity market', 'time series', 'quarters', 2021, 'Gabaix & Koijen', 'memory', 'Needs flow data (ICI monthly, free)', 'Not tested'),
+ ('H07', "Human drives", 'Reflexivity loop', 'price moves change fundamentals: cheap capital, analysts chase', 'price move then issuance, M&A, revisions', 'US shares', 'event', 'quarters', 1987, 'Soros', 'memory', '8-K items and fundamentals (built)', 'Not tested; design in docs/MARKET_MODEL.md'),
+ ('H08', "Human drives", 'Fade contagion in innocent peers', 'group reputation: one scandal reprices the group', "peer falls on another firm's bad news", 'US shares', 'event', 'weeks', 1992, 'Lang & Stulz', 'memory', 'Prices and 8-K items (built)', 'Not tested'),
+ ('H09', "Human drives", 'Status spending follows top-decile wealth', 'rank is relative; luxury is a Veblen good', 'equity and property wealth growth', 'luxury shares', 'time series', 'quarters', None, '(our framing; Veblen 1899)', '', 'Prices (Yahoo)', 'Not tested'),
+ ('H10', "Human drives", 'Fear-asset trend (gold)', 'belief-driven assets herd, supply-driven ones revert', 'gold 12-month return', 'gold', 'time series', 'month', None, '(discussion)', '', 'Gold prices (free)', 'Discussion figure: +0.94% vs 0.00% next month (t 2.5); reversed for oil. Not reproduced here'),
+ ('H11', "Human drives", 'Ritual and gifting seasons', 'feasts and gifting fix spending dates', "Christmas, Diwali, Lunar New Year, Valentine's", 'retail, luxury, gold', 'calendar', 'weeks', None, '(our idea)', '', 'Prices (Yahoo)', 'Not tested; published calendar effects decayed (37)'),
+ ('H12', "Human drives", 'Flow vs fundamentals split', 'moves without business news reverse; with news they drift', 'stock-specific move, earnings day or not', 'US shares', 'event', '20-60 days', 2003, 'Chan', 'memory', 'Prices and 8-K 2.02 dates (built)', 'Not tested on real data; nearest is I04 (rejected)'),
 ]
-COLS = ["id", "family", "name", "mechanism", "signal", "instrument", "construction", "holding", "first_published", "first_source", "year_checked", "data", "our_status"]
+DRIVER = {'F01': 'Attention', 'F02': 'Narrative', 'F03': 'Narrative', 'F04': 'Narrative', 'F05': 'Updating', 'F06': 'Constraint', 'F07': 'Updating', 'F08': 'Attention', 'F09': 'Status', 'F10': 'Attention', 'F11': 'Reflexivity', 'F12': 'Novelty', 'F13': 'Constraint', 'F14': 'Attention', 'F15': 'Updating', 'F16': 'Novelty', 'F17': 'Attention', 'F18': 'Ritual', 'F19': 'Attention', 'F20': 'Safety', 'F21': 'Attention', 'F22': 'Information', 'F23': 'Attention', 'I01': 'Updating', 'I02': 'Updating', 'I03': 'Attention', 'I04': 'Constraint', 'I05': 'Attention', 'I06': 'Information', 'E01': 'Constraint', 'E02': 'Safety', 'E03': 'Constraint', 'E04': 'Reflexivity', 'E05': 'Costly signal', 'E06': 'Updating', 'E07': 'Reputation', 'C01': 'Constraint', 'C02': 'Ritual', 'C03': 'Constraint', 'C04': 'Attention', 'C05': 'Ritual', 'C06': 'Ritual', 'C07': 'Safety', 'C08': 'Constraint', 'C09': 'Constraint', 'C10': 'Constraint', 'M01': 'Updating', 'M02': 'Safety', 'M03': 'Updating', 'M04': 'Safety', 'M05': 'Survival', 'M06': 'Safety', 'M07': 'Constraint', 'M08': 'Safety', 'R01': 'Constraint', 'R02': 'Belonging', 'R03': 'Belonging', 'R04': 'Constraint', 'T01': 'Safety', 'T02': 'Safety', 'T03': 'Safety', 'T04': 'Attention', 'T05': 'Safety', 'H01': 'Narrative', 'H02': 'Safety', 'H03': 'Updating', 'H04': 'Updating', 'H05': 'Constraint', 'H06': 'Constraint', 'H07': 'Reflexivity', 'H08': 'Reputation', 'H09': 'Status', 'H10': 'Belonging', 'H11': 'Ritual', 'H12': 'Attention'}
+COLS = ["id", "family", "name", "human_driver", "mechanism", "signal", "instrument", "construction", "holding", "first_published", "first_source", "year_checked", "data", "our_status"]
 
 
 def main():
@@ -88,7 +101,8 @@ def main():
         w = csv.writer(fh)
         w.writerow(COLS)
         for r in S:
-            w.writerow([("" if v is None else v) for v in r])
+            v = [("" if x is None else x) for x in r]
+            w.writerow(v[:3] + [DRIVER.get(r[0], "")] + v[3:])
     L = ["# Strategy library", "",
          f"{len(S)} strategy families, each broken into the same components so they can be understood one part at a time, then recombined and tuned. "
          "Machine-readable copy: `research/library/catalogue.csv` (rebuild with `python research/library/build_catalogue.py`).", "",
@@ -103,6 +117,7 @@ def main():
          "| Hedge | What risk is removed? | Market, sector, duration |",
          "| Regime | When is it switched on? | Trend up or down, volatility high or low, funding stress |",
          "| Costs and capacity | What does it cost, and how big can it get? | Spread, impact, borrow; break-even cost |",
+         "| Human driver | Which human need or institutional rule creates the mispricing (see docs/MARKET_MODEL.md)? | Safety, status, belonging, updating, attention, constraint |",
          "| Crowding clock | How long has it been public? | Year first published; returns typically fall after publication |", "",
          "Study 37 (research/out/publication_split.md): across 16 strategies that worked before publication, returns after publication were 74% lower on average (gross, US data to 2026); a placebo split 10 years earlier shows no comparable fall. Publication date is therefore a real input when choosing strategies.", "",
          "Publication years are from memory unless the `year_checked` column says `checked`; they will be verified before any study relies on them.", ""]
@@ -111,11 +126,11 @@ def main():
         if r[1] not in fams:
             fams.append(r[1])
     for f in fams:
-        L += [f"## {f}", "", "| ID | Strategy | Why it should pay | Signal | Built as | First published | Our status |", "|---|---|---|---|---|---|---|"]
+        L += [f"## {f}", "", "| ID | Strategy | Human driver | Why it should pay | Signal | Built as | First published | Our status |", "|---|---|---|---|---|---|---|---|"]
         for r in S:
             if r[1] == f:
                 yr = f"{r[8]} ({r[9]})" if r[8] else r[9]
-                L.append(f"| {r[0]} | {r[2]} | {r[3]} | {r[4]} | {r[6]}, {r[7]} | {yr} | {r[12]} |")
+                L.append(f"| {r[0]} | {r[2]} | {DRIVER.get(r[0], '')} | {r[3]} | {r[4]} | {r[6]}, {r[7]} | {yr} | {r[12]} |")
         L.append("")
     open(os.path.join(ROOT, "docs", "STRATEGY_LIBRARY.md"), "w").write("\n".join(L))
     print(len(S), "strategies written")

@@ -13,13 +13,15 @@ About 2,000 strategy and feature tests, organised as 36 pre-registered studies (
 - **Where under-reaction did appear:** only in smaller, less-watched companies (drift after payout rises, headline tone), and it did not carry into 2020 to 2023.
 - **The method held up:** written rules before each run, placebos, hold-out periods and a three-way decision standard caught every false positive, including two that first looked like passes.
 
-Read [docs/FINDINGS.md](docs/FINDINGS.md) for the summary and [research/README.md](research/README.md) for the index of all 36 studies.
+Read [docs/FINDINGS.md](docs/FINDINGS.md) for the summary and [research/README.md](research/README.md) for the index of all 42 studies.
 
 ## Repository map
 
 | Path | What it is |
 |---|---|
 | [`docs/FINDINGS.md`](docs/FINDINGS.md) | What was found, what connects, what is still open |
+| [`docs/MARKET_MODEL.md`](docs/MARKET_MODEL.md) | Why prices move: human drives, institutional constraints, regimes, reflexivity |
+| [`docs/STRATEGY_LIBRARY.md`](docs/STRATEGY_LIBRARY.md) | 75 strategies broken into components, each tagged with its human driver |
 | [`docs/METHOD.md`](docs/METHOD.md) | The testing protocol and decision standard |
 | [`docs/DESIGN.md`](docs/DESIGN.md) | Design of the research database (`ncc/db`, `ncc/research`, `ncc/lab.py`) |
 | [`research/`](research/README.md) | The research programme: studies, pre-registrations, results, reference data |
