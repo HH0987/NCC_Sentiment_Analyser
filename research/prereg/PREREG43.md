@@ -31,3 +31,9 @@ Written 2026-12-15, before any data for these tests has been downloaded. The fig
 - **Beats the ISA bar:** hold-out standalone Sharpe with its 90% lower bound above 1.3.
 - **Improves the ISA:** hold-out blended Sharpe at least 0.10 above the ISA proxy's hold-out Sharpe, with w or k > 0 chosen on the screen.
 - Each standalone series also gets the DECISIONS.md verdict on the hold-out.
+
+## Amendment 1 (2026-12-15, after the first run, data access only)
+- multpl.com refused the connection and FRED timed out, so H01 and H09 did not run.
+- CAPE now falls back to the Shiller data mirror on GitHub (datasets/s-and-p-500, column PE10).
+- FRED is retried four times with a longer timeout.
+- No rule changes. The other strategies are rerun unchanged; their first-run results are kept in the commit history.

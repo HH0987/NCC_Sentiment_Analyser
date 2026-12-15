@@ -56,18 +56,29 @@ def cape_series():
         note(f"CAPE: {len(s)} months, {s.index.min().date()} to {s.index.max().date()}, latest {s.iloc[-1]:.1f}")
         return s
     except Exception as e:  # noqa: BLE001
-        note(f"CAPE download failed: {e}")
+        note(f"CAPE from multpl failed ({type(e).__name__}); trying the Shiller data mirror on GitHub (datasets/s-and-p-500)")
+    try:
+        t = pd.read_csv("https://raw.githubusercontent.com/datasets/s-and-p-500/main/data/data.csv")
+        s = pd.to_numeric(t.set_index(pd.to_datetime(t["Date"]))["PE10"], errors="coerce").dropna().sort_index()
+        s = s[s > 0]
+        note(f"CAPE (Shiller mirror): {len(s)} months, {s.index.min().date()} to {s.index.max().date()}, latest {s.iloc[-1]:.1f}")
+        return s
+    except Exception as e:  # noqa: BLE001
+        note(f"CAPE mirror failed: {e}")
         return None
 
 
 def fred(series):
-    try:
-        t = pd.read_csv(io.StringIO(requests.get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}", headers=UA, timeout=60).text))
-        t.columns = ["date", "v"]
-        return pd.to_numeric(t.set_index(pd.to_datetime(t["date"]))["v"], errors="coerce").dropna()
-    except Exception as e:  # noqa: BLE001
-        note(f"FRED {series} failed: {e}")
-        return None
+    import time
+    for attempt in range(4):
+        try:
+            t = pd.read_csv(io.StringIO(requests.get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series}", headers=UA, timeout=180).text))
+            t.columns = ["date", "v"]
+            return pd.to_numeric(t.set_index(pd.to_datetime(t["date"]))["v"], errors="coerce").dropna()
+        except Exception as e:  # noqa: BLE001
+            note(f"FRED {series} attempt {attempt + 1} failed: {type(e).__name__}")
+            time.sleep(30)
+    return None
 
 
 def monthly_weights_to_daily(w_month, days, lag_days=1):
