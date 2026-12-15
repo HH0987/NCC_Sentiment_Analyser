@@ -893,3 +893,22 @@ Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.
 - Placebos earned nothing.
 - Event CARs before costs are not different from zero in the screen period: cut +1.0% (t 0.3), growth +1.3% (t 0.4).
 - Reading: underpowered. The screen shows no effect, and the hold-out result rests on 13 trades.
+
+## 43. Human-drive strategies vs an ISA proxy (PREREG43, 2026-12-15)
+- ISA proxy (S&P 500 total return), Sharpe over T-bills: 0.51 (1988-), 0.75 (2013-), 0.60 (2018-), 0.86 (2023-).
+- Hold-out Sharpe of each strategy, against the ISA proxy over the same days:
+
+| Strategy | Hold-out Sharpe | ISA proxy, same days |
+|---|---|---|
+| H01 CAPE allocation | 0.80 | 0.75 |
+| H03 hidden-Markov regime | 0.81 | 0.75 |
+| 10-month moving average | 0.63 | 0.75 |
+| H02 panic overlay | 0.40 | 0.75 |
+| H10 gold trend | 0.34 | 0.77 |
+| H11 gifting season | 0.30 | 0.75 |
+| H08 contagion fade | −0.08 | 0.63 |
+| H12 drift book | −0.41 | 0.63 |
+| H12 flow book | −0.57 | 0.63 |
+
+- None beats 1.3. None lifts the ISA proxy's Sharpe by 0.10. The best gains are +0.06 (H03) and +0.05 (H01).
+- H09 did not run: FRED timed out from GitHub.

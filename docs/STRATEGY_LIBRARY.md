@@ -124,15 +124,15 @@ Publication years are from memory unless the `year_checked` column says `checked
 
 | ID | Strategy | Human driver | Why it should pay | Signal | Built as | First published | Our status |
 |---|---|---|---|---|---|---|---|
-| H01 | Narrative valuation (long-horizon CAPE) | Narrative | stories run ahead of fundamentals, then revert | cyclically adjusted P/E | time series, 5-10 years | 1998 (Campbell & Shiller) | Discussion figure: top vs bottom fifth of CAPE 3.6% vs 10.8% real a year over 10 years (overlapping; t inflated). Not reproduced here |
-| H02 | Buy the panic (VIX 30 or more) | Safety | fearful and forced selling overshoots | VIX level | time series, 12 months | 2000 (Whaley) | Discussion: about 5 independent panics, not robust; moderate fear predicts nothing |
-| H03 | Regime switching (hidden Markov) | Updating | trending and choppy states persist | filtered state probability | regime, weeks | 1989 (Hamilton) | Not tested; the frame for M08 and T03 |
+| H01 | Narrative valuation (long-horizon CAPE) | Narrative | stories run ahead of fundamentals, then revert | cyclically adjusted P/E | time series, 5-10 years | 1998 (Campbell & Shiller) | Hold-out 2013-: Sharpe 0.80 vs ISA 0.75; CONTINUE, does not improve ISA (43) |
+| H02 | Buy the panic (VIX 30 or more) | Safety | fearful and forced selling overshoots | VIX level | time series, 12 months | 2000 (Whaley) | Overlay Sharpe 0.40, blend lowers ISA Sharpe (43) |
+| H03 | Regime switching (hidden Markov) | Updating | trending and choppy states persist | filtered state probability | regime, weeks | 1989 (Hamilton) | Hold-out 2013-: Sharpe 0.81 vs ISA 0.75; CONTINUE, +0.06 on ISA (43) |
 | H04 | Under- then over-reaction | Updating | people update too slowly, then too fast | streaks of same-sign news | event, months to years | 1998 (Barberis, Shleifer & Vishny) | Explains F05 and F07; not tested on its own |
 | H05 | Fade forced selling (fire sales) | Constraint | flow without news reverses | fund outflow pressure on holdings | event, months | 2007 (Coval & Stafford) | Not tested; nearest is I04 (rejected) |
 | H06 | Inelastic markets (flow multiplier) | Constraint | few holders absorb flows, so prices move a lot | aggregate fund flows | time series, quarters | 2021 (Gabaix & Koijen) | Not tested |
 | H07 | Reflexivity loop | Reflexivity | price moves change fundamentals: cheap capital, analysts chase | price move then issuance, M&A, revisions | event, quarters | 1987 (Soros) | Not tested; design in docs/MARKET_MODEL.md |
-| H08 | Fade contagion in innocent peers | Reputation | group reputation: one scandal reprices the group | peer falls on another firm's bad news | event, weeks | 1992 (Lang & Stulz) | Not tested |
-| H09 | Status spending follows top-decile wealth | Status | rank is relative; luxury is a Veblen good | equity and property wealth growth | time series, quarters | (our framing; Veblen 1899) | Not tested |
-| H10 | Fear-asset trend (gold) | Belonging | belief-driven assets herd, supply-driven ones revert | gold 12-month return | time series, month | (discussion) | Discussion figure: +0.94% vs 0.00% next month (t 2.5); reversed for oil. Not reproduced here |
-| H11 | Ritual and gifting seasons | Ritual | feasts and gifting fix spending dates | Christmas, Diwali, Lunar New Year, Valentine's | calendar, weeks | (our idea) | Not tested; published calendar effects decayed (37) |
-| H12 | Flow vs fundamentals split | Attention | moves without business news reverse; with news they drift | stock-specific move, earnings day or not | event, 20-60 days | 2003 (Chan) | Not tested on real data; nearest is I04 (rejected) |
+| H08 | Fade contagion in innocent peers | Reputation | group reputation: one scandal reprices the group | peer falls on another firm's bad news | event, weeks | 1992 (Lang & Stulz) | Hold-out 2018-25: Sharpe −0.08 (43) |
+| H09 | Status spending follows top-decile wealth | Status | rank is relative; luxury is a Veblen good | equity and property wealth growth | time series, quarters | (our framing; Veblen 1899) | Not run: FRED blocked from GitHub (43) |
+| H10 | Fear-asset trend (gold) | Belonging | belief-driven assets herd, supply-driven ones revert | gold 12-month return | time series, month | (discussion) | Hold-out 2013-: Sharpe 0.34; UNDETERMINED (43) |
+| H11 | Ritual and gifting seasons | Ritual | feasts and gifting fix spending dates | Christmas, Diwali, Lunar New Year, Valentine's | calendar, weeks | (our idea) | Hold-out 2013-: Sharpe 0.30; UNDETERMINED (43) |
+| H12 | Flow vs fundamentals split | Attention | moves without business news reverse; with news they drift | stock-specific move, earnings day or not | event, 20-60 days | 2003 (Chan) | Drift −0.41, flow −0.57 Sharpe on 2018-25; REJECT (43) |
