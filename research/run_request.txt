@@ -1,1 +1,1 @@
-cfo build
+cfo analyse

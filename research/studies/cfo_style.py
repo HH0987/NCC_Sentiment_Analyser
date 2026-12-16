@@ -368,8 +368,37 @@ def test_b(D):
     return out, coefs, len(tr), len(te), tr["bad"].mean(), te["bad"].mean()
 
 
+MONTHS = {"january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december",
+          "jan", "feb", "mar", "apr", "jun", "jul", "aug", "sep", "sept", "oct", "nov", "dec"}
+DROP = STOP_NAME | MONTHS | SUFFIX | {"evp", "svp", "cfo", "ceo", "coo", "date", "dated", "group", "corporate", "assistant", "acting", "interim", "global", "general", "partner", "manager", "member", "the"}
+
+
+def rekey(raw):
+    """Amendment 1: first name, optional initials, then the next full word as surname; stop there."""
+    if not isinstance(raw, str):
+        return None, None
+    toks = [t.strip(".,;:'").lower() for t in raw.split()]
+    toks = [t for t in toks if t and t not in DROP and not any(ch.isdigit() for ch in t)]
+    if len(toks) < 2:
+        return None, None
+    first, mi, last = toks[0], "", None
+    for t in toks[1:]:
+        if len(t) == 1:
+            mi = mi or t
+            continue
+        if t == first:
+            break
+        last = t
+        break
+    if not last or len(first) < 2:
+        return None, None
+    return f"{first} {last}", mi
+
+
 def analyse():
     D = pd.read_csv(os.path.join(DATA, "filings_features.csv.gz"))
+    kk = D["cfo_raw"].map(rekey)
+    D["cfo_key"], D["cfo_mi"] = kk.map(lambda x: x[0]), kk.map(lambda x: x[1])
     D = D.sort_values("words", ascending=False).drop_duplicates(["cik", "year"])
     cols = STYLE + CONCERN
     D = adjust(D, cols)

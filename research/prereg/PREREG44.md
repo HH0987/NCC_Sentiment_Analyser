@@ -61,3 +61,11 @@ Written 2026-12-15, before any of the data below is extracted. A probe found tha
 
 ## Not tested here
 Prices. A trading test on any leak found would need its own pre-registration.
+
+## Amendment 1 (2026-12-16, after reading the build's name sample, before any analysis)
+- The signature regex sometimes ran on into the next word: a repeated first name, a month, or "Vice"/"Senior". That turned "Paul J. Milano March" into "paul march".
+- Name keys are now rebuilt from the raw match:
+  - drop months, titles and suffixes;
+  - take the first name, skip initials (keeping the first as the middle initial), then take the next full word as the surname;
+  - stop at a repeat of the first name.
+- Coverage: CFO names were found in 70,578 of 208,889 filings. No other change.
