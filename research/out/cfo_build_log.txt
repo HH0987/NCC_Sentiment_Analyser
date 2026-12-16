@@ -1,0 +1,104 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+1997: 10,106 10-Ks; MD&A found 8,714; CFO name found 2,084
+1998: 10,051 10-Ks; MD&A found 8,725; CFO name found 2,146
+1999: 9,831 10-Ks; MD&A found 8,496; CFO name found 2,059
+2000: 9,487 10-Ks; MD&A found 8,209; CFO name found 2,074
+2001: 8,977 10-Ks; MD&A found 7,695; CFO name found 2,243
+2002: 8,295 10-Ks; MD&A found 7,416; CFO name found 4,122
+2003: 8,340 10-Ks; MD&A found 7,183; CFO name found 2,430
+2004: 8,889 10-Ks; MD&A found 7,820; CFO name found 2,332
+2005: 8,892 10-Ks; MD&A found 7,554; CFO name found 2,070
+2006: 8,830 10-Ks; MD&A found 7,776; CFO name found 1,918
+2007: 8,354 10-Ks; MD&A found 7,633; CFO name found 2,243
+2008: 9,261 10-Ks; MD&A found 8,520; CFO name found 2,583
+2009: 9,170 10-Ks; MD&A found 8,587; CFO name found 2,773
+2010: 8,767 10-Ks; MD&A found 8,187; CFO name found 2,791
+2011: 8,405 10-Ks; MD&A found 7,897; CFO name found 2,794
+2012: 8,099 10-Ks; MD&A found 7,624; CFO name found 2,762
+2013: 7,965 10-Ks; MD&A found 7,508; CFO name found 2,714
+2014: 7,827 10-Ks; MD&A found 7,383; CFO name found 2,656
+2015: 7,535 10-Ks; MD&A found 7,145; CFO name found 2,612
+2016: 7,266 10-Ks; MD&A found 6,877; CFO name found 2,468
+2017: 7,044 10-Ks; MD&A found 6,677; CFO name found 2,415
+2018: 6,885 10-Ks; MD&A found 6,533; CFO name found 2,386
+2019: 6,693 10-Ks; MD&A found 6,387; CFO name found 2,328
+2020: 6,851 10-Ks; MD&A found 6,584; CFO name found 2,397
+2021: 8,615 10-Ks; MD&A found 7,221; CFO name found 3,884
+2022: 8,348 10-Ks; MD&A found 7,003; CFO name found 3,744
+2023: 7,465 10-Ks; MD&A found 6,270; CFO name found 3,347
+2024: 408 10-Ks; MD&A found 360; CFO name found 203
+# PREREG44 build — MD&A features and CFO names
+
+- 1997: 10,106 10-Ks; MD&A found 8,714; CFO name found 2,084
+- 1998: 10,051 10-Ks; MD&A found 8,725; CFO name found 2,146
+- 1999: 9,831 10-Ks; MD&A found 8,496; CFO name found 2,059
+- 2000: 9,487 10-Ks; MD&A found 8,209; CFO name found 2,074
+- 2001: 8,977 10-Ks; MD&A found 7,695; CFO name found 2,243
+- 2002: 8,295 10-Ks; MD&A found 7,416; CFO name found 4,122
+- 2003: 8,340 10-Ks; MD&A found 7,183; CFO name found 2,430
+- 2004: 8,889 10-Ks; MD&A found 7,820; CFO name found 2,332
+- 2005: 8,892 10-Ks; MD&A found 7,554; CFO name found 2,070
+- 2006: 8,830 10-Ks; MD&A found 7,776; CFO name found 1,918
+- 2007: 8,354 10-Ks; MD&A found 7,633; CFO name found 2,243
+- 2008: 9,261 10-Ks; MD&A found 8,520; CFO name found 2,583
+- 2009: 9,170 10-Ks; MD&A found 8,587; CFO name found 2,773
+- 2010: 8,767 10-Ks; MD&A found 8,187; CFO name found 2,791
+- 2011: 8,405 10-Ks; MD&A found 7,897; CFO name found 2,794
+- 2012: 8,099 10-Ks; MD&A found 7,624; CFO name found 2,762
+- 2013: 7,965 10-Ks; MD&A found 7,508; CFO name found 2,714
+- 2014: 7,827 10-Ks; MD&A found 7,383; CFO name found 2,656
+- 2015: 7,535 10-Ks; MD&A found 7,145; CFO name found 2,612
+- 2016: 7,266 10-Ks; MD&A found 6,877; CFO name found 2,468
+- 2017: 7,044 10-Ks; MD&A found 6,677; CFO name found 2,415
+- 2018: 6,885 10-Ks; MD&A found 6,533; CFO name found 2,386
+- 2019: 6,693 10-Ks; MD&A found 6,387; CFO name found 2,328
+- 2020: 6,851 10-Ks; MD&A found 6,584; CFO name found 2,397
+- 2021: 8,615 10-Ks; MD&A found 7,221; CFO name found 3,884
+- 2022: 8,348 10-Ks; MD&A found 7,003; CFO name found 3,744
+- 2023: 7,465 10-Ks; MD&A found 6,270; CFO name found 3,347
+- 2024: 408 10-Ks; MD&A found 360; CFO name found 203
+
+Rows: 208,889; with MD&A features: 203,984; with CFO name: 70,578; distinct CFO name keys: 19,751
+
+## Random sample of extracted names (for checking)
+
+- 1997 776734: Michael Thesing Michael Thesing -> michael thesing (t)
+- 1997 841466: Lawrence W. Briscoe Vice -> lawrence briscoe (w)
+- 1997 932697: Jeffrey M. Hinds -> jeffrey hinds (m)
+- 1997 1018693: BROOKS A. CORBIN -> brooks corbin (a)
+- 1997 90588: Vinod M. Khilnani Vice -> vinod khilnani (m)
+- 1997 883979: Edwin S. Weinstein Edwin -> edwin edwin (s)
+- 1997 895470: Paul J. Milano March -> paul march (j)
+- 1997 708848: Jay C. Case -> jay case (c)
+- 1997 64040: Robert J. Bahash -> robert bahash (j)
+- 1997 1001113: STEPHEN V. IMBLER Senior -> stephen imbler (v)
+- 1997 92244: Donald R. Shassian Donald -> donald donald (r)
+- 1997 949335: CAL R. HOAGLAND -> cal hoagland (r)
+- 1997 1043438: RAYMOND C. ANDERSON -> raymond anderson (c)
+- 1997 30822: Douglas R. Potter Douglas -> douglas douglas (r)
+- 1997 752692: James E. Matthews -> james matthews (e)
+- 1997 887920: Robert S. Whitehead -> robert whitehead (s)
+- 1997 102438: Alan F. Fletcher Patrick -> alan patrick (f)
+- 1997 914171: Thomas S. Summer -> thomas summer (s)
+- 1997 1000753: RICHARD G. RAWSON -> richard rawson (g)
+- 1997 914167: Thomas S. Summer -> thomas summer (s)
+- 1997 350403: John H. Untereker Vice -> john untereker (h)
+- 1998 49816: Larry F. Altenbaumer Senior -> larry altenbaumer (f)
+- 1998 1009302: Carlos D. Martens -> carlos martens (d)
+- 1998 872947: Donald L. Nevins -> donald nevins (l)
+- 1998 1030485: MERLE MCCLENDON -> merle mcclendon ()
+- 1998 1050743: ARTHUR F. BIRMINGHAM March -> arthur march (f)
+- 1998 748592: KENDRA BERGER -> kendra berger ()
+- 1998 823094: WILLIAM S. SHERIDAN Senior -> william sheridan (s)
+- 1998 1045361: Robert F. Fulton -> robert fulton (f)
+- 1998 1060219: John F. Foley -> john foley (f)
+- 1998 1034588: Saul L. Basch Senior -> saul basch (l)
+- 1998 353944: Maureen T. Imus Maureen -> maureen maureen (t)
+- 1998 728391: John R. Hodowal Chairman -> john hodowal (r)
+- 1998 725460: Nancy T. Bizzaro -> nancy bizzaro (t)
+- 1998 715355: Chris A. Davis Executive -> chris davis (a)
+- 1998 1013608: CARLOS ANDRE STUDART LINS -> carlos lins (a)
+- 1998 720858: James A. Fine -> james fine (a)
+- 1998 897745: Bret W. Wise -> bret wise (w)
+- 1998 109471: Eric J. McCracken -> eric mccracken (j)
+- 1998 823556: ALAIN BRUNAIS Senior Vice -> alain brunais ()
