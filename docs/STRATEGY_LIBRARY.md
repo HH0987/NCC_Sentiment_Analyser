@@ -1,6 +1,6 @@
 # Strategy library
 
-75 strategy families, each broken into the same components so they can be understood one part at a time, then recombined and tuned. Machine-readable copy: `research/library/catalogue.csv` (rebuild with `python research/library/build_catalogue.py`).
+76 strategy families, each broken into the same components so they can be understood one part at a time, then recombined and tuned. Machine-readable copy: `research/library/catalogue.csv` (rebuild with `python research/library/build_catalogue.py`).
 
 ## Components every strategy is made of
 
@@ -136,3 +136,4 @@ Publication years are from memory unless the `year_checked` column says `checked
 | H10 | Fear-asset trend (gold) | Belonging | belief-driven assets herd, supply-driven ones revert | gold 12-month return | time series, month | (discussion) | Hold-out 2013-: Sharpe 0.34; UNDETERMINED (43) |
 | H11 | Ritual and gifting seasons | Ritual | feasts and gifting fix spending dates | Christmas, Diwali, Lunar New Year, Valentine's | calendar, weeks | (our idea) | Hold-out 2013-: Sharpe 0.30; UNDETERMINED (43) |
 | H12 | Flow vs fundamentals split | Attention | moves without business news reverse; with news they drift | stock-specific move, earnings day or not | event, 20-60 days | 2003 (Chan) | Drift −0.41, flow −0.57 Sharpe on 2018-25; REJECT (43) |
+| H13 | CFO departs from own writing norm | Updating | stress shows in how a person writes before it is announced | MD&A wording minus the CFO's own past average | event, next year | (our idea; Li 2008 on readability) | No useful leak: +0.004 AUC; longer-than-usual sentences a weak stable warning (44) |

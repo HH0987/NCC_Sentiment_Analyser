@@ -916,3 +916,18 @@ Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.
   - Index proxies: S&P 500 total return 0.30, SPY in GBP 0.29, FTSE All-World 0.53, FTSE 100 0.78.
   - Strategies: H01 0.33, H03 −0.10.
   - Over 2 years the 90% range on any Sharpe is about ±1.2.
+
+## 44. CFO style vs genuine concern, and leaks (PREREG44, 2026-12-16)
+- Data: 202,869 MD&As (10-Ks 1997-2024); CFO names from signatures on 69,449 of them; 686 CFO moves between firms, 420 usable.
+- **Style transfer.** After a move, the new firm's wording moves part of the way towards the CFO's old firm, beyond a same-industry placebo.
+  - Style features: 19 of 26 pass. Sentence length +0.14, word length +0.10, passive voice +0.09, function words +0.04 to +0.11.
+  - Concern features: 7 of 13 pass. Mean share +0.05, concern index +0.09; "going concern" +0.19, which is likely distressed-firm CFOs moving to distressed firms.
+  - The CFO carries roughly 5-15% of the wording gap; the firm and its industry carry the rest.
+- **Phrase transport.** 2.37% of the old firm's distinctive 5-word phrases appear at the new firm after arrival, against 0.36% for a random same-industry firm (t 4.66, 414 movers). CFOs bring their phrasing with them.
+- **Leaks.**
+  - The concern level and the firm's change in concern predict adverse 8-Ks next year in both periods (t 2-4). AUC is only about 0.55 overall (0.68 for bankruptcy).
+  - Departures from a CFO's *own* norm add 0.004 (concern) and 0.001 (style) to out-of-sample AUC. Pre-registered verdict: NO leak.
+  - Stable terms:
+    - sentences longer than the CFO's usual (t 4.1 train, 2.5 test) precede trouble;
+    - concern *above* the CFO's own norm, given the level, carries a negative sign (CFOs who are habitually cautious over-warn);
+    - first-person use (test period only).
