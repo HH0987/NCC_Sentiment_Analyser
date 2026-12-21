@@ -5,709 +5,262 @@ Grid sizes: F1 time-series momentum 17,712, F2 moving-average cross 4,674, F3 me
 Strategies drawn: 10,000
 1,000 evaluated
 2,000 evaluated
-error F3 mean reversion ('ind_Agric', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Agric', 21, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Agric', 21, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Food', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Soda', 63, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Soda', 63, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Soda', 63, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Smoke', 5, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Toys', 21, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Fun', 5, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Books', 63, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Hshld', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Hshld', 21, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Hshld', 21, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Hshld', 63, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Clths', 21, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Hlth', 10, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Drugs', 5, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Drugs', 63, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Chems', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Chems', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Chems', 10, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Rubbr', 63, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Txtls', 21, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_BldMt', 10, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_BldMt', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_BldMt', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Cnstr', 5, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Cnstr', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Steel', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_FabPr', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_FabPr', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_FabPr', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Mach', 5, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Mach', 10, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Aero', 63, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Gold', 10, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Gold', 63, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Mines', 63, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Mines', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Coal', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Coal', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Oil', 21, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Telcm', 5, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_PerSv', 5, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_PerSv', 63, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Hardw', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Hardw', 21, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Hardw', 21, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Hardw', 21, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Hardw', 21, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Hardw', 63, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Hardw', 63, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Softw', 5, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Softw', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Softw', 21, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Chips', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Chips', 63, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_LabEq', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Boxes', 5, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Trans', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Whlsl', 5, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Whlsl', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Whlsl', 10, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Rtail', 5, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Rtail', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Rtail', 5, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Rtail', 63, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Meals', 5, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Banks', 10, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Insur', 5, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Insur', 63, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Insur', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_RlEst', 63, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Fin', 5, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ind_Other', 21, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_SMALL LoBM', 5, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_SMALL LoBM', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_SMALL LoBM', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_SMALL LoBM', 10, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME1 BM2', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME1 BM2', 63, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME1 BM3', 5, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME1 BM3', 5, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME1 BM3', 63, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME1 BM4', 5, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME1 BM4', 10, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME1 BM4', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_SMALL HiBM', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_SMALL HiBM', 21, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME2 BM2', 21, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME2 BM3', 21, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME2 BM4', 5, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME2 BM4', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME2 BM4', 63, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME2 BM5', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME2 BM5', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME2 BM5', 63, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME2 BM5', 63, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME3 BM1', 5, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME3 BM2', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME3 BM3', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME3 BM4', 5, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME3 BM4', 21, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME3 BM5', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME3 BM5', 63, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME4 BM2', 10, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME4 BM3', 5, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME4 BM3', 10, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME4 BM3', 21, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME4 BM4', 5, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME4 BM4', 10, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME4 BM4', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME4 BM5', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME4 BM5', 10, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_BIG LoBM', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_BIG LoBM', 21, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME5 BM3', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME5 BM3', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME5 BM3', 21, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_ME5 BM3', 63, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('sbm_BIG HiBM', 5, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('Mkt-RF', 5, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('Mkt-RF', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('Mkt-RF', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('Mkt-RF', 21, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('Mkt-RF', 21, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('SMB', 10, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('SMB', 21, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('SMB', 63, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('HML', 10, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('RMW', 63, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('CMA', 10, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('CMA', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('Mom', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('Mom', 10, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('Mom', 63, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ST_Rev', 21, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('ST_Rev', 21, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('ST_Rev', 21, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('LT_Rev', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('SPY', 5, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('SPY', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('QQQ', 5, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('QQQ', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('IWM', 21, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('IWM', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('DIA', 21, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('DIA', 63, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('EFA', 5, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('EEM', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('EEM', 21, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('EWJ', 10, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('EWJ', 21, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('EWJ', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('EWG', 21, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('EWU', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('EWZ', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('EWZ', 10, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('FXI', 10, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('FXI', 21, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('FXI', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('EWH', 10, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('EWH', 63, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('EWY', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('EWY', 21, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('EWT', 5, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('EWT', 21, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('TLT', 10, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('TLT', 63, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('TLT', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('SHY', 21, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('HYG', 10, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('TIP', 5, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('TIP', 10, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('GLD', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('USO', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('USO', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('UNG', 10, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('UNG', 21, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('DBA', 5, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('DBA', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('DBA', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('DBC', 63, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('UUP', 10, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('UUP', 10, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('UUP', 21, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('FXE', 5, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('FXY', 5, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('FXY', 5, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('FXY', 21, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('XLE', 5, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('XLF', 5, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('XLF', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('XLI', 10, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('XLK', 63, 1, 1): Limit must be greater than 0
-error F3 mean reversion ('XLP', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('XLV', 21, 2.5, 1): Limit must be greater than 0
-error F3 mean reversion ('XLY', 5, 1.5, 1): Limit must be greater than 0
-error F3 mean reversion ('XLY', 10, 2, 1): Limit must be greater than 0
-error F3 mean reversion ('VNQ', 5, 2, 1): Limit must be greater than 0
 4,000 evaluated
 5,000 evaluated
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
 6,000 evaluated
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
-/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:175: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
+/home/runner/work/NCC_Sentiment_Analyser/NCC_Sentiment_Analyser/research/studies/strategy_factory.py:177: Pandas4Warning: DatetimeIndex.dayofweek is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_week instead.
   return days.dayofweek == arg
 7,000 evaluated
 8,000 evaluated
 9,000 evaluated
-error F12 volume shock ('SPY', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('SPY', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('SPY', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('SPY', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('SPY', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('SPY', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('QQQ', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('QQQ', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('QQQ', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('QQQ', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('QQQ', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('QQQ', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('IWM', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('IWM', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('IWM', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('IWM', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('IWM', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('IWM', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('DIA', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('DIA', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('DIA', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('DIA', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('DIA', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('DIA', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EFA', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EFA', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EFA', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EFA', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EFA', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EFA', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EEM', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EEM', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EEM', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EEM', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EEM', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EEM', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWJ', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWJ', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWJ', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWJ', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWJ', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWJ', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWG', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWG', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWG', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWG', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWG', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWG', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWU', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWU', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWU', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWU', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWU', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWU', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWZ', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWZ', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWZ', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWZ', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWZ', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWZ', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('FXI', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('FXI', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('FXI', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('FXI', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('FXI', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('FXI', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWA', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWA', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWA', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWA', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWA', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWA', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWC', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWC', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWC', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWC', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWC', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWC', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWH', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWH', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWH', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWH', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWH', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWH', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWY', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWY', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWY', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWY', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWY', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWY', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWT', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWT', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWT', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWT', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('EWT', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('EWT', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('TLT', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('TLT', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('TLT', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('TLT', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('TLT', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('TLT', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('IEF', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('IEF', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('IEF', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('IEF', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('IEF', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('IEF', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('SHY', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('SHY', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('SHY', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('SHY', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('SHY', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('SHY', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('LQD', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('LQD', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('LQD', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('LQD', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('LQD', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('LQD', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('HYG', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('HYG', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('HYG', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('HYG', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('HYG', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('HYG', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('TIP', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('TIP', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('TIP', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('TIP', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('TIP', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('TIP', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('GLD', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('GLD', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('GLD', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('GLD', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('GLD', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('GLD', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('SLV', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('SLV', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('SLV', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('SLV', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('SLV', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('SLV', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('USO', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('USO', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('USO', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('USO', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('USO', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('USO', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('UNG', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('UNG', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('UNG', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('UNG', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('UNG', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('UNG', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('DBA', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('DBA', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('DBA', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('DBA', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('DBA', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('DBA', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('DBC', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('DBC', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('DBC', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('DBC', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('DBC', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('DBC', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('UUP', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('UUP', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('UUP', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('UUP', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('UUP', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('UUP', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('FXE', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('FXE', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('FXE', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('FXE', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('FXE', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('FXE', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('FXY', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('FXY', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('FXY', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('FXY', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('FXY', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('FXY', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLB', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLB', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLB', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLB', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLB', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLB', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLE', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLE', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLE', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLE', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLE', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLE', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLF', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLF', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLF', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLF', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLF', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLF', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLI', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLI', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLI', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLI', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLI', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLI', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLK', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLK', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLK', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLK', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLK', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLK', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLP', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLP', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLP', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLP', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLP', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLP', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLU', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLU', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLU', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLU', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLU', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLU', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLV', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLV', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLV', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLV', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLV', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLV', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLY', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLY', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLY', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLY', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('XLY', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('XLY', 3, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('VNQ', 1.5, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('VNQ', 1.5, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('VNQ', 2, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('VNQ', 2, 'against', 1): Limit must be greater than 0
-error F12 volume shock ('VNQ', 3, 'with', 1): Limit must be greater than 0
-error F12 volume shock ('VNQ', 3, 'against', 1): Limit must be greater than 0
 10,000 evaluated
 # PREREG45 — 10,000 generated strategies
 
@@ -716,473 +269,26 @@ error F12 volume shock ('VNQ', 3, 'against', 1): Limit must be greater than 0
 - Strategies drawn: 10,000
 - 1,000 evaluated
 - 2,000 evaluated
-- error F3 mean reversion ('ind_Agric', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Agric', 21, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Agric', 21, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Food', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Soda', 63, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Soda', 63, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Soda', 63, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Smoke', 5, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Toys', 21, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Fun', 5, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Books', 63, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Hshld', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Hshld', 21, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Hshld', 21, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Hshld', 63, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Clths', 21, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Hlth', 10, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Drugs', 5, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Drugs', 63, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Chems', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Chems', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Chems', 10, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Rubbr', 63, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Txtls', 21, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_BldMt', 10, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_BldMt', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_BldMt', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Cnstr', 5, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Cnstr', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Steel', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_FabPr', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_FabPr', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_FabPr', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Mach', 5, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Mach', 10, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Aero', 63, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Gold', 10, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Gold', 63, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Mines', 63, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Mines', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Coal', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Coal', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Oil', 21, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Telcm', 5, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_PerSv', 5, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_PerSv', 63, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Hardw', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Hardw', 21, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Hardw', 21, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Hardw', 21, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Hardw', 21, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Hardw', 63, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Hardw', 63, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Softw', 5, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Softw', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Softw', 21, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Chips', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Chips', 63, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_LabEq', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Boxes', 5, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Trans', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Whlsl', 5, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Whlsl', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Whlsl', 10, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Rtail', 5, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Rtail', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Rtail', 5, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Rtail', 63, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Meals', 5, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Banks', 10, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Insur', 5, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Insur', 63, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Insur', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_RlEst', 63, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Fin', 5, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ind_Other', 21, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_SMALL LoBM', 5, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_SMALL LoBM', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_SMALL LoBM', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_SMALL LoBM', 10, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME1 BM2', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME1 BM2', 63, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME1 BM3', 5, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME1 BM3', 5, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME1 BM3', 63, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME1 BM4', 5, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME1 BM4', 10, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME1 BM4', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_SMALL HiBM', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_SMALL HiBM', 21, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME2 BM2', 21, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME2 BM3', 21, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME2 BM4', 5, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME2 BM4', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME2 BM4', 63, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME2 BM5', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME2 BM5', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME2 BM5', 63, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME2 BM5', 63, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME3 BM1', 5, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME3 BM2', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME3 BM3', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME3 BM4', 5, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME3 BM4', 21, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME3 BM5', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME3 BM5', 63, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME4 BM2', 10, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME4 BM3', 5, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME4 BM3', 10, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME4 BM3', 21, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME4 BM4', 5, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME4 BM4', 10, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME4 BM4', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME4 BM5', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME4 BM5', 10, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_BIG LoBM', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_BIG LoBM', 21, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME5 BM3', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME5 BM3', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME5 BM3', 21, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_ME5 BM3', 63, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('sbm_BIG HiBM', 5, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('Mkt-RF', 5, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('Mkt-RF', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('Mkt-RF', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('Mkt-RF', 21, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('Mkt-RF', 21, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('SMB', 10, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('SMB', 21, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('SMB', 63, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('HML', 10, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('RMW', 63, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('CMA', 10, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('CMA', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('Mom', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('Mom', 10, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('Mom', 63, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ST_Rev', 21, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('ST_Rev', 21, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('ST_Rev', 21, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('LT_Rev', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('SPY', 5, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('SPY', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('QQQ', 5, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('QQQ', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('IWM', 21, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('IWM', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('DIA', 21, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('DIA', 63, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('EFA', 5, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('EEM', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('EEM', 21, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('EWJ', 10, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('EWJ', 21, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('EWJ', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('EWG', 21, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('EWU', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('EWZ', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('EWZ', 10, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('FXI', 10, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('FXI', 21, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('FXI', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('EWH', 10, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('EWH', 63, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('EWY', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('EWY', 21, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('EWT', 5, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('EWT', 21, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('TLT', 10, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('TLT', 63, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('TLT', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('SHY', 21, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('HYG', 10, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('TIP', 5, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('TIP', 10, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('GLD', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('USO', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('USO', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('UNG', 10, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('UNG', 21, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('DBA', 5, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('DBA', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('DBA', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('DBC', 63, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('UUP', 10, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('UUP', 10, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('UUP', 21, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('FXE', 5, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('FXY', 5, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('FXY', 5, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('FXY', 21, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('XLE', 5, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('XLF', 5, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('XLF', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('XLI', 10, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('XLK', 63, 1, 1): Limit must be greater than 0
-- error F3 mean reversion ('XLP', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('XLV', 21, 2.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('XLY', 5, 1.5, 1): Limit must be greater than 0
-- error F3 mean reversion ('XLY', 10, 2, 1): Limit must be greater than 0
-- error F3 mean reversion ('VNQ', 5, 2, 1): Limit must be greater than 0
 - 4,000 evaluated
 - 5,000 evaluated
 - 6,000 evaluated
 - 7,000 evaluated
 - 8,000 evaluated
 - 9,000 evaluated
-- error F12 volume shock ('SPY', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('SPY', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('SPY', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('SPY', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('SPY', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('SPY', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('QQQ', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('QQQ', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('QQQ', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('QQQ', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('QQQ', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('QQQ', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('IWM', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('IWM', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('IWM', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('IWM', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('IWM', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('IWM', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('DIA', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('DIA', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('DIA', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('DIA', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('DIA', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('DIA', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EFA', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EFA', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EFA', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EFA', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EFA', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EFA', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EEM', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EEM', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EEM', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EEM', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EEM', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EEM', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWJ', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWJ', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWJ', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWJ', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWJ', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWJ', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWG', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWG', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWG', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWG', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWG', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWG', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWU', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWU', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWU', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWU', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWU', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWU', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWZ', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWZ', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWZ', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWZ', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWZ', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWZ', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('FXI', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('FXI', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('FXI', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('FXI', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('FXI', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('FXI', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWA', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWA', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWA', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWA', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWA', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWA', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWC', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWC', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWC', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWC', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWC', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWC', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWH', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWH', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWH', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWH', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWH', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWH', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWY', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWY', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWY', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWY', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWY', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWY', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWT', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWT', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWT', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWT', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('EWT', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('EWT', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('TLT', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('TLT', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('TLT', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('TLT', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('TLT', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('TLT', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('IEF', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('IEF', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('IEF', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('IEF', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('IEF', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('IEF', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('SHY', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('SHY', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('SHY', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('SHY', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('SHY', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('SHY', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('LQD', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('LQD', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('LQD', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('LQD', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('LQD', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('LQD', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('HYG', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('HYG', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('HYG', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('HYG', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('HYG', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('HYG', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('TIP', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('TIP', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('TIP', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('TIP', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('TIP', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('TIP', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('GLD', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('GLD', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('GLD', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('GLD', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('GLD', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('GLD', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('SLV', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('SLV', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('SLV', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('SLV', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('SLV', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('SLV', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('USO', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('USO', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('USO', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('USO', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('USO', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('USO', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('UNG', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('UNG', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('UNG', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('UNG', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('UNG', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('UNG', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('DBA', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('DBA', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('DBA', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('DBA', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('DBA', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('DBA', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('DBC', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('DBC', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('DBC', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('DBC', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('DBC', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('DBC', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('UUP', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('UUP', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('UUP', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('UUP', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('UUP', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('UUP', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('FXE', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('FXE', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('FXE', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('FXE', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('FXE', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('FXE', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('FXY', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('FXY', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('FXY', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('FXY', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('FXY', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('FXY', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLB', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLB', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLB', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLB', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLB', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLB', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLE', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLE', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLE', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLE', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLE', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLE', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLF', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLF', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLF', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLF', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLF', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLF', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLI', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLI', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLI', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLI', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLI', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLI', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLK', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLK', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLK', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLK', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLK', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLK', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLP', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLP', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLP', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLP', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLP', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLP', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLU', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLU', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLU', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLU', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLU', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLU', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLV', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLV', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLV', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLV', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLV', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLV', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLY', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLY', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLY', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLY', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('XLY', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('XLY', 3, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('VNQ', 1.5, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('VNQ', 1.5, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('VNQ', 2, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('VNQ', 2, 'against', 1): Limit must be greater than 0
-- error F12 volume shock ('VNQ', 3, 'with', 1): Limit must be greater than 0
-- error F12 volume shock ('VNQ', 3, 'against', 1): Limit must be greater than 0
 - 10,000 evaluated
 
-Evaluated: 9,483 strategies with ≥ 5 years in both periods. Costs included. Screen: 1963-2004 (portfolios), to 2014 (ETFs); hold-out: 2005- / 2015-.
+Evaluated: 9,900 strategies with ≥ 5 years in both periods. Costs included. Screen: 1963-2004 (portfolios), to 2014 (ETFs); hold-out: 2005- / 2015-.
 
 ## Luck control
 
-- Screen t ≥ 1.645 (one-sided 5%): 3,034 (32.0%; about 5% expected by chance if nothing worked)
-- Pass the 10% false-discovery control: 2,513; also screen t ≥ 3: **1,254 survivors**
+- Screen t ≥ 1.645 (one-sided 5%): 3,065 (31.0%; about 5% expected by chance if nothing worked)
+- Pass the 10% false-discovery control: 2,504; also screen t ≥ 3: **1,258 survivors**
 
 ## Do screen winners persist?
 
 - Rank correlation of screen and hold-out Sharpe, all strategies: 0.37; among strategies with screen Sharpe > 0 (removes the persistent drag of costs; descriptive, not pre-registered): 0.09
-- Mean hold-out Sharpe: top 1% by screen -0.08; top 10% 0.05; middle 0.07; bottom 10% -0.45
-- Survivors: mean screen Sharpe 0.96 → hold-out 0.06; hold-out verdicts {'REJECT': 706, 'UNDETERMINED': 507, 'CONTINUE': 41}
+- Mean hold-out Sharpe: top 1% by screen -0.09; top 10% 0.05; middle 0.06; bottom 10% -0.44
+- Survivors: mean screen Sharpe 0.95 → hold-out 0.06; hold-out verdicts {'REJECT': 709, 'UNDETERMINED': 508, 'CONTINUE': 41}
 
 ## By family
 
@@ -1191,9 +297,9 @@ Evaluated: 9,483 strategies with ≥ 5 years in both periods. Costs included. Sc
 | F1 time-series momentum | 1,860 | 41% | 279 | 0.31 | 0.10 | 0.14 | 0.76 |
 | F10 regime filter | 833 | 25% | 45 | 0.24 | 0.20 | 0.22 | 0.66 |
 | F11 overnight / intraday | 246 | 3% | 3 | -0.95 | -1.27 | -0.39 | -0.21 |
-| F12 volume shock | 246 | 4% | 0 | -0.09 | -0.09 | – | – |
+| F12 volume shock | 492 | 6% | 1 | -0.13 | -0.12 | 0.05 | 0.05 |
 | F2 moving-average cross | 833 | 51% | 180 | 0.40 | 0.16 | 0.20 | 0.61 |
-| F3 mean reversion | 562 | 3% | 2 | -0.58 | -0.02 | 0.06 | 0.19 |
+| F3 mean reversion | 733 | 4% | 5 | -0.66 | -0.04 | -0.16 | 0.19 |
 | F4 breakout | 833 | 45% | 255 | 0.41 | -0.02 | -0.02 | 0.41 |
 | F5 cross-sectional | 833 | 18% | 72 | -0.18 | -0.16 | -0.03 | 0.28 |
 | F6 calendar | 833 | 36% | 126 | 0.14 | 0.01 | 0.17 | 0.46 |
