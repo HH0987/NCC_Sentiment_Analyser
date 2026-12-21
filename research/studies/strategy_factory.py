@@ -70,6 +70,8 @@ def load():
 
 # ------------------------------------------------------------------ helpers
 def hold_events(ev, H):
+    if H <= 1:
+        return np.nan_to_num(np.asarray(ev, float))
     s = pd.Series(np.where(ev == 0, np.nan, ev))
     return s.ffill(limit=H - 1).fillna(0).values
 

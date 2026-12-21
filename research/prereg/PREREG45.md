@@ -48,3 +48,8 @@ Written 2026-12-21, before the data for this run is downloaded. Study 25 ran a s
   - rank correlation of screen and hold-out Sharpe;
   - mean hold-out Sharpe of the top 1%, top 10% and bottom 10% by screen Sharpe.
 - **Beats the ISA bar:** a hold-out Sharpe whose 90% lower bound is above 1.3.
+
+## Amendment 1 (2026-12-21, code fix only)
+- The first run crashed on every 1-day-hold variant of F3 and F12: pandas forward-fill rejects a limit of 0. Those strategies were dropped from that run.
+- With the fix, a 1-day hold uses the event day only.
+- I read only the run log, not its results, before rerunning. The first run's output is in the commit history.
