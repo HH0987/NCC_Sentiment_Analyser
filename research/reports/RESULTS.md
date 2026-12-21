@@ -931,3 +931,13 @@ Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.
     - sentences longer than the CFO's usual (t 4.1 train, 2.5 test) precede trouble;
     - concern *above* the CFO's own norm, given the level, carries a negative sign (CFOs who are habitually cautious over-warn);
     - first-person use (test period only).
+
+## 45. 10,000 generated strategies (PREREG45, 2026-12-21)
+- 9,900 evaluated across 12 families on 82 French daily portfolio and factor series (screen 1963-2004, hold-out 2005-) and 41 ETFs (screen to 2014, hold-out 2015-). Costs included.
+- **Screen:** 31% reached t ≥ 1.645 (5% expected by chance). 1,258 survived the 10% false-discovery control plus a t ≥ 3 hurdle. Much of this is the equity premium earned by long/flat rules, plus stale-price autocorrelation in old small-cap portfolios (e.g. a small-value moving-average rule with screen t 11).
+- **Hold-out:**
+  - Survivors' mean Sharpe fell from 0.95 to 0.06: 709 REJECT, 508 UNDETERMINED, 41 CONTINUE.
+  - The top 1% by screen averaged −0.09 on the hold-out.
+  - Rank correlation of screen and hold-out Sharpe among strategies with a positive screen Sharpe: 0.09.
+- **The 41 CONTINUE** are almost all long/flat timing rules on equity portfolios, with hold-out Sharpe 0.50-0.79. They were not benchmarked against buy-and-hold of the same asset, which carries most of that Sharpe.
+- **Bar:** no strategy has a hold-out 90% lower bound above 1.3. The highest lower bound of all 9,900 is 0.59.
