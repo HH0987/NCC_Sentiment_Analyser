@@ -23,7 +23,10 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "cfo" ]; then
+          if [ "$job" = "factory" ]; then
+            pip install --quiet scipy
+            python research/studies/strategy_factory.py 2>&1 | tee research/out/factory_log.txt
+          elif [ "$job" = "cfo" ]; then
             stage=$(cut -d' ' -f2 research/run_request.txt)
             pip install --quiet huggingface_hub pyarrow statsmodels scikit-learn
             python research/studies/cfo_style.py "$stage" 2>&1 | tee "research/out/cfo_${stage}_log.txt"
