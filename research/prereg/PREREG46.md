@@ -58,3 +58,9 @@ The event time is the filing date in days. Events on the same day cannot trigger
 - Report the monthly long-short return, and its alpha against French 5 factors plus momentum.
 - Costs: 30 bps each way on turnover. Hold-out verdict under DECISIONS.md.
 - Read as a check only: distress anomalies are published (Campbell, Hilscher & Szilagyi 2008).
+
+## Amendment 1 (2026-12-22, from a simulation check, before any fit on real data)
+- On simulated data with a planted cascade, the fit recovered the planted triggering matrix and half-life. But the Poisson variant's score on later years was dominated by event types a firm had never had in training, where the background rate was exactly zero.
+- When parameters are carried forward to unseen years, each firm's background rate is now shrunk towards the population rate with one pseudo-year:
+  - μ = (μ_firm × T + μ_population × 365) / (T + 365).
+- The same shrinkage applies to all three variants. No other change.

@@ -23,7 +23,10 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "factory" ]; then
+          if [ "$job" = "hawkes" ]; then
+            pip install --quiet numba statsmodels scikit-learn pyarrow
+            python research/studies/hawkes_events.py 2>&1 | tee research/out/hawkes_log.txt
+          elif [ "$job" = "factory" ]; then
             pip install --quiet scipy
             python research/studies/strategy_factory.py 2>&1 | tee research/out/factory_log.txt
           elif [ "$job" = "cfo" ]; then
