@@ -116,7 +116,7 @@ Publication years are from memory unless the `year_checked` column says `checked
 |---|---|---|---|---|---|---|---|
 | T01 | Refinancing wall | Safety | repricing of cheap debt | debt due in 1-5 years, low rate paid | cross-section, 1-3 years | (our idea) | Business link holds; no profit (27-30) |
 | T02 | Supplier-finance reliance | Safety | hidden borrowing | supplier finance / payables | cross-section, year | (our idea) | Described; gate 1 pending |
-| T03 | Treasury event chain | Safety | CFO playbook is sequential | filed events and annual-report language | hidden Markov states, months | (our idea) | Data built; tests 1-4 planned |
+| T03 | Treasury event chain | Safety | CFO playbook is sequential | filed events and annual-report language | hidden Markov states, months | (our idea) | Cascade model: transitions real (half-life 34 days), no contagion, no year-ahead forecast gain (46) |
 | T05 | Customer payables stretch → short suppliers | Safety | customer squeezes suppliers' cash | customer's excess change in payables days | event, to supplier's next filing | (our idea) | Rejected: no business link, no profit (40) |
 | T04 | Profit backed by cash | Attention | accrual variant | cash flow / profit | cross-section, month | (variant of F10) | Failed on 2023-26 (06) |
 

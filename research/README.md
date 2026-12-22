@@ -64,5 +64,6 @@ Verdicts use the standard in `reports/DECISIONS.md` where it applies. "Seen" dat
 | 43 | Human-drive strategies vs ISA proxy | `human_drives.py` | None beats 1.3 or improves the ISA; CAPE and regime ≈ ISA Sharpe |
 | 44 | CFO style vs genuine concern, and leaks | `cfo_style.py` | Style real but small (5-15%); phrases travel with CFO; no useful leak |
 | 45 | 10,000 generated strategies, 12 families | `strategy_factory.py` | 1,258 screen survivors → hold-out Sharpe 0.06; nothing near 1.3 |
+| 46 | Marked, networked Hawkes model of distress cascades | `hawkes_events.py` | Cascades real but 34-day half-life; no contagion; no forecast gain |
 
 Other scripts: `real_data_tests.py` (first real-data checks of the pipeline), `liquid_snapback.py` and `liquid_gradient.py` (exploratory checks behind 01-02), `rescore.py` (re-scores all batteries), `news_describe.py` (describes the news archive), `sec_probe.py` (SEC access check), `lab.py` (the first interactive strategy lab; superseded by `ncc/lab.py`).

@@ -941,3 +941,19 @@ Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.
   - Rank correlation of screen and hold-out Sharpe among strategies with a positive screen Sharpe: 0.09.
 - **The 41 CONTINUE** are almost all long/flat timing rules on equity portfolios, with hold-out Sharpe 0.50-0.79. They were not benchmarked against buy-and-hold of the same asset, which carries most of that Sharpe.
 - **Bar:** no strategy has a hold-out 90% lower bound above 1.3. The highest lower bound of all 9,900 is 0.59.
+
+## 46. Distress as a self-exciting cascade (PREREG46, 2026-12-22)
+- A marked Hawkes model, fitted by expectation-maximisation on 77,940 adverse 8-K events in 2005-2013 (147k events, 19k firms in all).
+- **Structure.** Cascades are real but short and sub-critical: half-life 34 days, branching ratio 0.28. Main transitions per event:
+  - bankruptcy → further bankruptcy filings 0.27, agreement terminations 0.08;
+  - debt acceleration → acceleration 0.20, delisting notice 0.06, bankruptcy 0.04;
+  - restatement → delisting notice 0.06, auditor change 0.02;
+  - delisting notice → delisting notice 0.28.
+- **No contagion.** Industry peers and customer/supplier links add nothing: their fitted rates are 0.
+- **Test 1, likelihood on 2015-2024:** self-excitation beats Poisson by +0.26 nats per event (PASS); the network adds 0.000 (FAIL).
+- **Test 2, forecasting a severe event within a year:**
+  - counts of recent events, AUC 0.722;
+  - model alone 0.647;
+  - counts + model 0.696;
+  - FAIL. The 34-day cascade decays well within a one-year horizon. Persistent fragility (how often bad events happen at a firm) carries the information, not the cascade dynamics.
+- **Test 3, price:** low-risk minus high-risk fifth, −40% a year (t −1.6), REJECT. Uninformative: the universe holds current listings only, so the high-risk firms in it are the ones that survived.
