@@ -957,3 +957,14 @@ Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.
   - counts + model 0.696;
   - FAIL. The 34-day cascade decays well within a one-year horizon. Persistent fragility (how often bad events happen at a firm) carries the information, not the cascade dynamics.
 - **Test 3, price:** low-risk minus high-risk fifth, −40% a year (t −1.6), REJECT. Uninformative: the universe holds current listings only, so the high-risk firms in it are the ones that survived.
+
+## 47. Cross-domain conjunction engine (PREREG47, 2026-12-22)
+- 45 conditions in 6 domains (price, filed events, MD&A language and CFO habits, point-in-time accounts, supply-chain and industry contagion, macro). That gives 9,055 single, pair and triple rules across domains.
+- Universe: 2,802 FNSPID-priced firms with CIKs. Only 836 rules had enough names to test (≥ 36 screen and ≥ 24 hold-out months with ≥ 5 firms).
+- **Screen:** 31 survivors (10% FDR and |t| ≥ 3), against 11 on shuffled outcomes.
+- **Hold-out 2017-2023:** 19 CONTINUE, 6 UNDETERMINED, 6 REJECT. Persistence is much higher than in study 45: rank correlation 0.40, and the top 1% averaged 0.83.
+- **But every CONTINUE survivor is "long stocks under $5" plus a filter.** "Price under $5" alone earned a hold-out Sharpe of 1.06 (+30% a year). The best conjunction, under $5 plus top-fifth MD&A concern, reached 1.40 (range 0.77 to 2.02).
+  - In a current-listings universe this is the classic survivorship artefact: penny stocks that failed are missing. The pre-registration flagged it in advance.
+  - The extra conditions add returns within noise of the under-$5 base.
+- Every survivor that does not involve price under $5 is UNDETERMINED or REJECT on the hold-out.
+- **Bars:** "novel edge" counted 18, all penny-stock based; none credible. Hold-out lower bound above 1.3: 0.
