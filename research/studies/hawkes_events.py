@@ -440,7 +440,9 @@ def test2_and_3(fits_full, E, win, all8k, Mfull):
         res[name] = (np.mean(aucs), 1 - br / ref)
         if name.startswith("(iv)"):
             m2 = sm.GLM(te.y.astype(float), sm.add_constant(Z(te)), family=sm.families.Binomial()).fit()
-            coef = {c: (m.params[c], m.tvalues[c], m2.params[c], m2.tvalues[c]) for c in ("log_E_Nself", "log_E_Nnet")}
+            coef = {c: (m.params[c], m.tvalues[c], m2.params[c], m2.tvalues[c]) for c in ("log_E_Nself", "log_E_Nnet") if c in cols_}
+            if "log_E_Nnet" not in cols_:
+                note("Network term for severe events is identically zero in training (fitted peer and link rates into severe types are 0); dropped from (iv)")
     base_rate = (tr.y.mean(), te.y.mean(), len(tr), len(te))
 
     # Test 3: price
@@ -500,6 +502,7 @@ def main():
     L = ["# PREREG46 — Corporate distress as a self-exciting cascade", "", *[f"- {x}" for x in LOG], "",
          "## Fitted structure (training 2005-2013)", "",
          f"- Self-only model: half-life {math.log(2) / S.beta:.0f} days; branching ratio (leading eigenvalue of A) {eig(S.A):.2f}",
+         f"- Network model, peer rate by child type: " + ", ".join(f"{NAMES[j]} {N.ap[j]:.5f}" for j in range(K)),
          f"- Network model: half-life {math.log(2) / N.beta:.0f} days; branching ratio {eig(N.A):.2f}; expected severe-type children per peer event (shared across the industry) {N.ap[SEV].sum():.4f}, all types {N.ap.sum():.4f}; per customer event to its supplier {N.acs.sum():.3f}; per supplier event to its customer {N.asc.sum():.3f}", "",
          "Triggering matrix A (network model): expected events of the column type triggered by one event of the row type.", "",
          "| Parent \\ child | " + " | ".join(NAMES) + " |", "|---" * (K + 1) + "|"]
@@ -518,7 +521,7 @@ def main():
         L.append(f"| {k_} | {f(a)} | {b:+.3f} |")
     g3 = res["(iii) counts + self-excitation"][0] - res["(i) event counts"][0]
     g4 = res["(iv) + network"][0] - res["(iii) counts + self-excitation"][0]
-    stable = coef and np.sign(coef["log_E_Nnet"][0]) == np.sign(coef["log_E_Nnet"][2]) and abs(coef["log_E_Nnet"][3]) >= 2
+    stable = "log_E_Nnet" in coef and np.sign(coef["log_E_Nnet"][0]) == np.sign(coef["log_E_Nnet"][2]) and abs(coef["log_E_Nnet"][3]) >= 2
     L += ["", "Coefficients in (iv), standardised (train | test refit): " + "; ".join(f"{c} {v[0]:+.3f} (t {v[1]:.1f}) | {v[2]:+.3f} (t {v[3]:.1f})" for c, v in coef.items()),
           f"- Gain from self-excitation over counts: {g3:+.3f} AUC (pass ≥ 0.01: {'YES' if g3 >= 0.01 else 'no'})",
           f"- Gain from network: {g4:+.3f} AUC (pass ≥ 0.005 and stable sign with |t| ≥ 2 on test: {'YES' if (g4 >= 0.005 and stable) else 'no'})", "",
