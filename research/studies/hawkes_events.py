@@ -429,16 +429,17 @@ def test2_and_3(fits_full, E, win, all8k, Mfull):
     te = D[D.q.dt.year >= 2015]
     res, coef = {}, {}
     for name, cols_ in specs.items():
-        mu, sd = tr[cols_].mean(), tr[cols_].std().replace(0, 1)
+        cols_ = [c for c in cols_ if tr[c].std() > 0]
+        mu, sd = tr[cols_].mean(), tr[cols_].std()
         Z = lambda X: (X[cols_] - mu) / sd
-        m = sm.Logit(tr.y.astype(float), sm.add_constant(Z(tr))).fit(disp=0, maxiter=300)
+        m = sm.GLM(tr.y.astype(float), sm.add_constant(Z(tr)), family=sm.families.Binomial()).fit()
         p = m.predict(sm.add_constant(Z(te), has_constant="add"))
         aucs = [roc_auc_score(g.y, p[g.index]) for _, g in te.groupby("q") if g.y.nunique() == 2]
         br = ((p - te.y) ** 2).mean()
         ref = ((tr.y.mean() - te.y) ** 2).mean()
         res[name] = (np.mean(aucs), 1 - br / ref)
         if name.startswith("(iv)"):
-            m2 = sm.Logit(te.y.astype(float), sm.add_constant(Z(te))).fit(disp=0, maxiter=300)
+            m2 = sm.GLM(te.y.astype(float), sm.add_constant(Z(te)), family=sm.families.Binomial()).fit()
             coef = {c: (m.params[c], m.tvalues[c], m2.params[c], m2.tvalues[c]) for c in ("log_E_Nself", "log_E_Nnet")}
     base_rate = (tr.y.mean(), te.y.mean(), len(tr), len(te))
 
