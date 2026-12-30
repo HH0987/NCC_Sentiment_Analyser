@@ -978,3 +978,25 @@ Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.
   - Firm-level trade credit ratio predicts returns (Goto, Xiao & Xu 2015).
   - Reported payables days are a noisy proxy for the private payment data that carries the signal. This matches studies 40 and 48.
 - **Loop decision: BIN** the filings-aggregate → ETF branch.
+
+## 49. Gap engine: 50,000 generated hypotheses with steering (PREREG49, 2026-12-30)
+- **Grammar:** 83 public filing features (8-K items, MD&A, 10-K sections, point-in-time accounts) × transforms × combinations × regimes × horizons × targets.
+  - Targets: French 49 industries (survivorship-free) and six factors.
+  - Each hypothesis is judged on six-factor alpha and has a null twin: its own weights shifted in time.
+- **Calibration on simulated returns, real features:**
+  - noise → BIN;
+  - planted 8-K edge at IR 1.4 → missed;
+  - planted 8-K edge at IR 4.2 → found;
+  - planted MD&A edge at IR 1.5 → found.
+  - Resolving power is therefore about IR 1.5 on long-history features. Smaller 8-K edges cannot be seen, however many loops run.
+- **Run 1 void:** P&L and factors were misaligned by one month, so mostly-long market rules looked like alpha (null twins passed validation 59%). The lockbox was never loaded. Fixed with a start-up self-test (amendment 1).
+- **Corrected run, 50,000 hypotheses:**
+  - Discovery passes: real 303, null twins 394.
+  - Validation 2015-19: real 5.6%, null 9.8%. Cluster-bootstrap P(real ≤ null) 0.94.
+  - Discovery t vs validation t correlation: −0.16.
+  - Effective independent bets: about 570.
+- **Steering learned nothing:**
+  - Even-year confirmation (years the steering never saw): steered 4.0% vs uniform 3.1%, Fisher p 0.13. Both are below the null twins' rates.
+  - Steered vs uniform validation: 5.7% vs 5.0%.
+- **Engine decision: BIN.** The lockbox (2020+) stays closed.
+- Lesson for any "loop thousands of times" design: steering on discovery data re-uses the same lucky months, so it amplifies noise (seen in the smoke tests). Iteration count is not progress. The validation hit rate against null twins is the only honest gauge, and it was flat.

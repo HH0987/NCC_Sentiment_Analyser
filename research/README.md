@@ -67,5 +67,6 @@ Verdicts use the standard in `reports/DECISIONS.md` where it applies. "Seen" dat
 | 46 | Marked, networked Hawkes model of distress cascades | `hawkes_events.py` | Cascades real but 34-day half-life; no contagion; no forecast gain |
 | 47 | Cross-domain conjunction engine (9,055 rules, 6 domains) | `conjunction_engine.py` | Only long-penny-stock rules survive: survivorship artefact |
 | 48 | Gap loop 1: filing aggregates → industry ETFs, credit, rates | `gap_loop1.py` | 1 screen survivor (payables), dead on hold-out; branch binned |
+| 49 | Gap engine: 50,000 steered hypotheses, filings → French industries/factors | `gap_engine.py` | Calibrated (finds IR ≥ ~1.5); real run BIN; steering learned nothing; run 1 voided (alignment bug) |
 
 Other scripts: `real_data_tests.py` (first real-data checks of the pipeline), `liquid_snapback.py` and `liquid_gradient.py` (exploratory checks behind 01-02), `rescore.py` (re-scores all batteries), `news_describe.py` (describes the news archive), `sec_probe.py` (SEC access check), `lab.py` (the first interactive strategy lab; superseded by `ncc/lab.py`).
