@@ -95,3 +95,39 @@ UNDETERMINED with no data left is recorded as "not shown to work" and set aside.
 - 2026-12-22, PREREG47: no credible cross-domain edge. The only survivors are long-penny-stock rules, explained by survivorship in a current-listings price set. Cross-domain combinations without a price-under-$5 leg did not survive the hold-out. Binding constraint: survivorship-free prices.
 - 2026-12-30, PREREG48: BIN. Industry and market aggregates of survivorship-free filing signals do not predict ETF returns out of sample. The payment-behaviour signal that the literature finds requires private payment-timeliness data; reported payables days do not substitute for it.
 - 2026-12-30, PREREG49: BIN. 50,000 automated, steered hypotheses over all our public filing features find nothing beyond chance against survivorship-free industry and factor returns: validation 5.6% vs null twins 9.8%. Calibration shows the engine would have found an edge of about IR 1.5 or more on MD&A/10-K features. So this data contains no large industry-level edge, and smaller ones need longer or different data. Run 1 voided by a P&L/factor alignment bug, caught because null twins passed far too often.
+
+## Amendment, 30 Dec 2026: the t-statistics are miscalibrated in two known cases; re-grading
+**Evidence.**
+- Engine null twins (PREREG49) with sign fixed: t spread 1.04–1.06 on 10–16 contiguous years, but 1.08–1.42 on the 5-year validation window. The spread grows with the holding period. With 12-month holds, null "t ≥ 2" ran at 11% against 2.3% nominal.
+- `research/studies/t_calibration.py` simulates the two causes:
+
+| Case | t spread under no edge | False "t ≥ 2" (nominal 2.3%) |
+|---|---|---|
+| 60 months, 12-month overlapping holds, even pure noise | 1.27–1.36 | 5–8% |
+| 60 months, 1-month holds | 1.02–1.18 | 2–5% |
+| Persistent positions (autocorrelation 0.98) on an asset with a Sharpe-0.5 premium, raw return, 60 or 180 months | 1.33–1.52 | 7–10% |
+| Same, after regressing on the traded asset, 180 months | 1.03–1.11 | 2–4% |
+
+- Causes:
+  - Newey-West's small-sample bias when holds overlap;
+  - slow-moving positions × a risk premium give long-memory P&L that a few lags cannot absorb.
+
+**New rules.**
+1. **Raw-return timing is not evidence.** Any timing or allocation rule is judged on alpha over static exposure to what it trades, never on its own Sharpe.
+2. **Own null.** Every verdict on a window under 10 years, or with holds over 1 month, uses the test's own null: its positions shifted in time, at least 500 shifts. Nominal t is reported but not used.
+3. **Second look.** The t ≥ 2.5 rule on pooled samples is enforced. It was not, below.
+4. **Power before running.** Each pre-registration states the minimum Sharpe it can detect (t 3 needs Sharpe ≈ 3/√years) and why the plausible edge is at least that large. If not, the test is not run.
+
+**Re-grading of every past CONTINUE on P&L**
+| Test | Was | Now | Why |
+|---|---|---|---|
+| Month-end flow, both periods pooled (t 2.38, 22 years) | CONTINUE | UNDETERMINED | Pooled second look needs t ≥ 2.5; fresh data alone t 0.84 |
+| Trend following, own return 2003-17 (t 2.12) | CONTINUE | UNDETERMINED | Raw persistent timing (rule 1). Extra over holding t 0.83; new data t 0.49 |
+| Scarcity model, screen 2005-17 | CONTINUE | REJECT (unchanged) | Fresh data already REJECT |
+| H01 CAPE and H03 HMM regime, standalone (PREREG43) | CONTINUE | No evidence of edge | Raw allocation Sharpe is mostly the equity premium; gains over the ISA proxy +0.05 and +0.06 |
+| Study 45: 41 long/flat timing survivors | CONTINUE | No evidence of edge | Same mechanism (rule 1) |
+| PREREG42 long-short 2019- (t 1.89, 13 positions) | CONTINUE | UNDETERMINED | Short, lumpy sample; with a t spread of 1.1–1.3 the lower bound falls below 0 |
+| Study 47: 19 penny-stock survivors | CONTINUE | No evidence of edge | Survivorship (already noted) |
+| Index-addition run-up, before costs (info) | CONTINUE | Info only (unchanged) | Before costs; t 2.61 is at the 2.5 bar |
+
+**Net position after 49 studies:** no test of a trading edge stands at CONTINUE.
