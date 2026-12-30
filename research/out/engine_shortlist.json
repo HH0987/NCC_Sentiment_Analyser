@@ -1,0 +1,84 @@
+{
+ "decision": "CONTINUE",
+ "shortlist": [
+  {
+   "target": "TS_Mkt-RF",
+   "combo": "add",
+   "regime": "all",
+   "horizon": 12,
+   "fa": "8k_2.04",
+   "ta": "d3",
+   "neutral": "none",
+   "fb": "mdna_revolver",
+   "tb": "lvl",
+   "sign": -1,
+   "id": 871
+  },
+  {
+   "target": "TS_HML",
+   "combo": "add",
+   "regime": "all",
+   "horizon": 12,
+   "fa": "8k_3.02",
+   "ta": "lvl",
+   "neutral": "none",
+   "fb": "10k_1A_factoring",
+   "tb": "d12",
+   "sign": -1,
+   "id": 42962
+  },
+  {
+   "target": "TS_Mkt-RF",
+   "combo": "sub",
+   "regime": "lovol",
+   "horizon": 3,
+   "fa": "mdna_going_concern",
+   "ta": "lvl",
+   "neutral": "none",
+   "fb": "mdna_covenant",
+   "tb": "d12",
+   "sign": 1,
+   "id": 18576
+  },
+  {
+   "target": "TS_Mkt-RF",
+   "combo": "sub",
+   "regime": "all",
+   "horizon": 3,
+   "fa": "8k_cfo_left",
+   "ta": "lvl",
+   "neutral": "none",
+   "fb": "mdna_wlen",
+   "tb": "lvl",
+   "sign": 1,
+   "id": 37288
+  },
+  {
+   "target": "XS_VW",
+   "combo": "add",
+   "regime": "lovol",
+   "horizon": 12,
+   "fa": "8k_1.04",
+   "ta": "d3",
+   "neutral": "mom",
+   "fb": "mdna_wps",
+   "tb": "d12",
+   "sign": -1,
+   "id": 9250
+  },
+  {
+   "target": "XS_EW",
+   "combo": "gate",
+   "regime": "up",
+   "horizon": 12,
+   "fa": "10k_1A_supplier_finance",
+   "ta": "lvl",
+   "neutral": "none",
+   "fb": "8k_4.02",
+   "tb": "z36",
+   "sign": 1,
+   "id": 28438
+  }
+ ],
+ "written": "2026-12-30 01:42 UTC"
+}
