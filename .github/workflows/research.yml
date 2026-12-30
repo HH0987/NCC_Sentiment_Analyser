@@ -23,7 +23,11 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "gaploop1" ]; then
+          if [ "$job" = "engine" ]; then
+            stage=$(cut -d' ' -f2 research/run_request.txt)
+            pip install --quiet scipy pyarrow tabulate
+            python research/studies/gap_engine.py "$stage" 2>&1 | tee "research/out/engine_${stage}_log.txt"
+          elif [ "$job" = "gaploop1" ]; then
             pip install --quiet scipy pyarrow
             python research/studies/gap_loop1.py 2>&1 | tee research/out/gap_loop1_log.txt
           elif [ "$job" = "conjunction" ]; then
@@ -132,4 +136,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add research/out research/data research/reports/attempts.csv || true
           git commit -m "Research run results (automated)" || echo "nothing to commit"
+          git pull --rebase || true
           git push
