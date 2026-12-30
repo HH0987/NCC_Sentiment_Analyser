@@ -106,3 +106,17 @@ The engine therefore cannot detect an 8-K-based edge of about IR 1 with 8 discov
 
 ## Not tested here
 Single-stock signals (our stock prices have survivorship bias), intraday data, and anything needing private data.
+
+## Amendment 1 (30 Dec 2026, after run 1, before any lockbox data was loaded)
+**Run 1 (Actions run 52656124604) is void.** Its rule-based verdict was CONTINUE, but a bug caused it:
+- The P&L for month t+1 was stored at month t and regressed on month t's factor returns. The six-factor adjustment therefore removed nothing.
+- Market-timing rules that were mostly long in 2015–19 showed as alpha. Null twins on the market target passed validation 59% of the time, against 2.3% expected; on the industry cross-section, 1%.
+- Its outputs are kept as `research/out/engine_*_VOID_run1.*`.
+- The lockbox years were never loaded: the run stage cuts returns at Dec 2019.
+
+Changes. The grammar, seed, gates and steering are unchanged, so the rerun cannot be tuned to run 1's passers.
+1. P&L is stored at the month it is earned, and the costs of a trade are charged in the next month. A self-test runs at start-up: static market exposure must show alpha t ≈ 0, or the run aborts.
+2. The engine decision no longer uses a binomial test, which assumed independent hypotheses (the sample had about 23 independent bets per 2,000). It now uses a bootstrap over base-signal clusters (feature × transform × cross-section or time-series), 2,000 draws. CONTINUE needs P(real hit rate ≤ null-twin rate) < 0.05 and a hit rate above 2.3%.
+3. Lockbox: each rule's lockbox t is also compared with 500 shifts of its own weights within its live span. CONTINUE additionally needs empirical p < 0.05.
+
+Disclosure: run 1 showed which hypotheses passed validation in 2015–19. The rerun uses the same seed, so validation is no longer untouched in a strict sense. It is still untouched by any choice: nothing in the design was changed in response to which rules passed.

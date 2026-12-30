@@ -356,6 +356,7 @@ class Engine:
                 self.XS[(k, tr, "mom")] = neutralise(r, momr)
                 self.TS[(k, tr)] = ts_z(B[:, 49])
         note(f"Base signals: {len(self.TS)} feature-transforms, {len(self.XS)} cross-sectional arrays")
+        self.self_test()
         self.units = [f"{k}~{tr}~{cls}" for k in self.features for tr in self.trans[k] for cls in ("XS", "TS")]
         self.dims = {"target": self.TARGETS, "combo": self.COMBOS, "unit": self.units, "feature": self.features,
                      "trans": ["lvl", "d3", "d12", "z36"], "neutral": self.NEUTRAL, "regime": self.REGIMES, "horizon": self.HORIZONS}
@@ -398,15 +399,26 @@ class Engine:
         return W
 
     def pnl(self, h, W):
+        """P&L stored at the month it is earned: positions set at the end of month t earn month t+1 returns.
+        Costs of the trade at t are charged in t+1. (Amendment 1: was stored at t, misaligned with the factors.)"""
         if h["target"].startswith("XS"):
             R = self.vw if h["target"] == "XS_VW" else self.ew
-            gross = np.r_[np.nansum(W[:-1] * np.nan_to_num(R[1:]), axis=1), np.nan]
+            gross = np.r_[np.nan, np.nansum(W[:-1] * np.nan_to_num(R[1:]), axis=1)]
         else:
             f = self.fac[h["target"][3:]].values
-            gross = np.r_[W[:-1, 0] * f[1:], np.nan]
+            gross = np.r_[np.nan, W[:-1, 0] * f[1:]]
         turn = np.r_[np.abs(W[0]).sum(), np.abs(np.diff(W, axis=0)).sum(1)]
         live = np.abs(W).sum(1) > 0
-        return gross, turn * COST, live
+        return gross, np.r_[0.0, turn[:-1]] * COST, np.r_[False, live[:-1]]
+
+    def self_test(self):
+        """Always long the market, or a static industry tilt, must show zero alpha after the six factors."""
+        T = self.T
+        h = dict(target="TS_Mkt-RF", horizon=1)
+        g, c, lv = self.pnl(h, np.ones((T, 1)))
+        st = self.stats(g, np.zeros(T), lv, np.ones(T, bool), 1, 4)
+        assert abs(st["t"]) < 1e-6, f"self-test failed: static market exposure shows alpha t {st['t']}"
+        note(f"Self-test passed: static market exposure alpha t = {st['t']:.1e}")
 
     def stats(self, gross, cost, live, mask, sign, lags):
         """Alpha of the net P&L after the six factors (Mkt-RF, SMB, HML, RMW, CMA, Mom), Newey-West t.
@@ -651,7 +663,24 @@ def summarise(D, keep_net, val_net, E, write=True):
     L += [f"Validated (discovery passers with 2015-19 data): {m:,}; validation passes {k} = {k / max(m, 1):.1%}",
           f"Null twins through the same gate: {kn} of {mn} = {null_rate:.1%}; theoretical 2.3%",
           f"Binomial p (real hit rate > max(null, 2.3%) = {bench:.1%}): {p:.4f}"]
-    decision = "CONTINUE" if (m and p < 0.05 and k / m > null_rate and k / m > 0.023) else "BIN"
+    # Amendment 1: hypotheses share base signals, so compare real and null hit rates by bootstrapping base-signal clusters
+    pb = 1.0
+    if m and mn:
+        cl = lambda X: (X.target.str[:2] + "~" + X.fa + "~" + X.ta).values
+        rng = np.random.default_rng(1)
+        rc, nc = cl(V), cl(VN)
+        rv, nv = V.val_pass.astype(float).values, VN.null_val_pass.astype(float).values
+        ru, nu = np.unique(rc), np.unique(nc)
+        ri = {u: np.flatnonzero(rc == u) for u in ru}
+        ni = {u: np.flatnonzero(nc == u) for u in nu}
+        diffs = []
+        for _ in range(2000):
+            a = np.concatenate([ri[u] for u in rng.choice(ru, len(ru))])
+            b = np.concatenate([ni[u] for u in rng.choice(nu, len(nu))])
+            diffs.append(rv[a].mean() - nv[b].mean())
+        pb = float(np.mean(np.array(diffs) <= 0))
+        L.append(f"Cluster bootstrap over base signals ({len(ru)} real, {len(nu)} null clusters): P(real hit rate <= null) = {pb:.3f}")
+    decision = "CONTINUE" if (m and pb < 0.05 and k / m > 0.023) else "BIN"
     if len(V) >= 10:
         L.append(f"Correlation of discovery t and validation t (sign-aligned): {np.corrcoef(V.disc_t.abs(), V.val_t)[0, 1]:.2f}; "
                  f"mean validation t {V.val_t.mean():.2f}")
@@ -734,9 +763,21 @@ def lockbox():
             continue
         yrs = st["n"] / 12
         Sv, lo, hi = st["t"] / math.sqrt(yrs), (st["t"] - 1.645) / math.sqrt(yrs), (st["t"] + 1.645) / math.sqrt(yrs)
-        verdict = "CONTINUE" if Sv >= 0.5 and lo > 0 else ("REJECT" if hi < 0.5 else "UNDETERMINED")
-        from scipy.stats import norm
-        res.append(dict(id=h["id"], spec=key(h), t=st["t"], years=yrs, S=Sv, lo=lo, hi=hi, p=1 - norm.cdf(st["t"]), verdict=verdict))
+        # Amendment 1: empirical p from 500 shifts of the rule's own weights within its live span
+        rng = np.random.default_rng(h["id"])
+        f0 = np.flatnonzero(np.abs(W).sum(1) > 0)[0]
+        nulls = []
+        for _ in range(500):
+            Wn = W.copy()
+            Wn[f0:] = np.roll(W[f0:], int(rng.integers(12, len(W) - f0 - 12)), axis=0)
+            gn, cn, ln = E.pnl(h, Wn)
+            sn = E.stats(gn, cn, ln, lock, h["sign"], 3 + h["horizon"])
+            if sn is not None and np.isfinite(sn["t"]):
+                nulls.append(sn["t"])
+        p_emp = (1 + sum(x >= st["t"] for x in nulls)) / (1 + len(nulls))
+        verdict = "CONTINUE" if Sv >= 0.5 and lo > 0 and p_emp < 0.05 else ("REJECT" if hi < 0.5 else "UNDETERMINED")
+        res.append(dict(id=h["id"], spec=key(h), t=st["t"], years=yrs, S=Sv, lo=lo, hi=hi, raw_sharpe=st["raw_sr"], p=p_emp,
+                        null_t_95=np.percentile(nulls, 95) if nulls else np.nan, verdict=verdict))
         nets.append(pd.Series(st["net"]))
     R = pd.DataFrame(res)
     if "p" in R:
