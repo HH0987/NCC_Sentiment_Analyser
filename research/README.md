@@ -66,5 +66,6 @@ Verdicts use the standard in `reports/DECISIONS.md` where it applies. "Seen" dat
 | 45 | 10,000 generated strategies, 12 families | `strategy_factory.py` | 1,258 screen survivors → hold-out Sharpe 0.06; nothing near 1.3 |
 | 46 | Marked, networked Hawkes model of distress cascades | `hawkes_events.py` | Cascades real but 34-day half-life; no contagion; no forecast gain |
 | 47 | Cross-domain conjunction engine (9,055 rules, 6 domains) | `conjunction_engine.py` | Only long-penny-stock rules survive: survivorship artefact |
+| 48 | Gap loop 1: filing aggregates → industry ETFs, credit, rates | `gap_loop1.py` | 1 screen survivor (payables), dead on hold-out; branch binned |
 
 Other scripts: `real_data_tests.py` (first real-data checks of the pipeline), `liquid_snapback.py` and `liquid_gradient.py` (exploratory checks behind 01-02), `rescore.py` (re-scores all batteries), `news_describe.py` (describes the news archive), `sec_probe.py` (SEC access check), `lab.py` (the first interactive strategy lab; superseded by `ncc/lab.py`).

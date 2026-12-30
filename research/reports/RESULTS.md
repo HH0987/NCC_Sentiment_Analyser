@@ -968,3 +968,13 @@ Files: research/out/payout_holdout.md, research/out/payout_holdout_events.csv.
   - The extra conditions add returns within noise of the under-$5 base.
 - Every survivor that does not involve price under $5 is UNDETERMINED or REJECT on the hold-out.
 - **Bars:** "novel edge" counted 18, all penny-stock based; none credible. Hold-out lower bound above 1.3: 0.
+
+## 48. Gap loop iteration 1: survivorship-free filing aggregates → industry ETFs and markets (PREREG48, 2026-12-30)
+- 101 tests: 16 cross-sectional across 16 industry ETFs, and 85 time-series on SPY, IWM, HYG−IEF, TLT and IWM−SPY. Signals were built from all filers, including firms that later died: 8-K rates by item, a small-filer distress rate, aggregate accounts, and MD&A language.
+- **One survivor:** industries whose filers lengthen payables underperform the next month. Screen t −3.8, trading Sharpe 1.69 over 2011-2015. Hold-out t 0.07, Sharpe 0.01: UNDETERMINED, effectively nothing.
+- Hold-out tests keeping their sign with t ≥ 2: 4 of 101, against 2.3 expected by chance.
+- **Literature check on the survivor:**
+  - Firm-level payment *timeliness* from private trade-credit data predicts returns: a sudden delay → lower returns ("Show me the receipts", JFE; Hirshleifer, Li, Lourie & Ruchti, NBER 25553).
+  - Firm-level trade credit ratio predicts returns (Goto, Xiao & Xu 2015).
+  - Reported payables days are a noisy proxy for the private payment data that carries the signal. This matches studies 40 and 48.
+- **Loop decision: BIN** the filings-aggregate → ETF branch.
