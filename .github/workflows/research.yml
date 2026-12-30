@@ -23,7 +23,10 @@ jobs:
           set -o pipefail
           mkdir -p research/out
           job=$(cut -d' ' -f1 research/run_request.txt)
-          if [ "$job" = "conjunction" ]; then
+          if [ "$job" = "gaploop1" ]; then
+            pip install --quiet scipy pyarrow
+            python research/studies/gap_loop1.py 2>&1 | tee research/out/gap_loop1_log.txt
+          elif [ "$job" = "conjunction" ]; then
             pip install --quiet huggingface_hub pyarrow scipy
             python research/studies/conjunction_engine.py 2>&1 | tee research/out/conjunction_log.txt
           elif [ "$job" = "probeprices" ]; then
