@@ -1,0 +1,276 @@
+source,name,asset,text
+Quantpedia (free list),Asset Class Trend-Following,multi,Asset Class Trend-Following momentum trend-following
+Quantpedia (free list),Momentum Asset Allocation Strategy,multi,Momentum Asset Allocation Strategy momentum rotational
+Quantpedia (free list),Sector Momentum - Rotational System,equities,Sector Momentum - Rotational System momentum sector
+Quantpedia (free list),FX Carry Trade,fx,FX Carry Trade carry
+Quantpedia (free list),Low Volatility Factor Effect in Stocks,equities,Low Volatility Factor Effect in Stocks volatility
+Quantpedia (free list),Currency Momentum Factor,fx,Currency Momentum Factor momentum
+Quantpedia (free list),Currency Value Factor - PPP Strategy,fx,Currency Value Factor - PPP Strategy value
+Quantpedia (free list),Pairs Trading with Stocks,equities,Pairs Trading with Stocks pairs arbitrage
+Quantpedia (free list),Short Term Reversal Effect in Stocks,equities,Short Term Reversal Effect in Stocks reversal
+Quantpedia (free list),Momentum Factor Effect in Stocks,equities,Momentum Factor Effect in Stocks momentum
+Quantpedia (free list),Momentum Factor Effect in Country Equity Indexes,equities,Momentum Factor Effect in Country Equity Indexes momentum country
+Quantpedia (free list),Reversal Effect in International Equity ETFs,equities,Reversal Effect in International Equity ETFs reversal country
+Quantpedia (free list),Volatility Risk Premium Effect,equities,Volatility Risk Premium Effect volatility premium
+Quantpedia (free list),Momentum Effect in Commodities,commodities,Momentum Effect in Commodities momentum
+Quantpedia (free list),Term Structure Effect in Commodities,commodities,Term Structure Effect in Commodities term structure roll
+Quantpedia (free list),Size Factor - Small Capitalization Stocks Premium,equities,Size Factor - Small Capitalization Stocks Premium size
+Quantpedia (free list),Value (Book-to-Market) Factor,equities,Value (Book-to-Market) Factor value
+Quantpedia (free list),Value and Momentum Factors across Asset Classes,multi,Value and Momentum Factors across Asset Classes value momentum
+Quantpedia (free list),Market Seasonality Effect in World Equity Indexes,equities,Market Seasonality Effect in World Equity Indexes seasonality
+Quantpedia (free list),Post-Earnings Announcement Effect,equities,Post-Earnings Announcement Effect earnings announcement drift
+Quantpedia (free list),Net Payout Yield Effect,equities,Net Payout Yield Effect payout value
+Quantpedia (free list),Net Current Asset Value Effect,equities,Net Current Asset Value Effect value
+Quantpedia (free list),Accrual Anomaly,equities,Accrual Anomaly accruals
+Quantpedia (free list),Turn of the Month in Equity Indexes,equities,Turn of the Month in Equity Indexes seasonality turn of month
+Quantpedia (free list),Alpha Cloning - Following 13F Fillings,equities,Alpha Cloning - Following 13F Fillings 13f
+Quantpedia (free list),Paired Switching,multi,Paired Switching momentum switching
+Quantpedia (free list),Short Interest Effect - Long-Short Version,equities,Short Interest Effect - Long-Short Version short interest
+Quantpedia (free list),Short Interest Effect - Long Only version,equities,Short Interest Effect - Long Only version short interest
+Quantpedia (free list),FED Model,multi,FED Model fed model earnings yield bond yield
+Quantpedia (free list),Asset Growth Effect,equities,Asset Growth Effect asset growth
+Quantpedia (free list),Pairs Trading with Country ETFs,equities,Pairs Trading with Country ETFs pairs
+Quantpedia (free list),Industry Momentum - Riding Industry Bubbles,equities,Industry Momentum - Riding Industry Bubbles industry momentum
+Quantpedia (free list),Short Term Reversal with Futures,multi,Short Term Reversal with Futures reversal futures
+Quantpedia (free list),Federal Open Market Committee Meeting Effect in Stocks,equities,Federal Open Market Committee Meeting Effect in Stocks fomc
+Quantpedia (free list),Betting Against Beta Factor in Stocks,equities,Betting Against Beta Factor in Stocks beta
+Quantpedia (free list),Betting Against Beta Factor in International Equities,equities,Betting Against Beta Factor in International Equities beta country
+Quantpedia (free list),Earnings Announcement Premium,equities,Earnings Announcement Premium earnings announcement premium
+Quantpedia (free list),Pre-Holiday Effect,equities,Pre-Holiday Effect holiday
+Quantpedia (free list),Momentum in Mutual Fund Returns,equities,Momentum in Mutual Fund Returns mutual fund
+Quantpedia (free list),52-Weeks High Effect in Stocks,equities,52-Weeks High Effect in Stocks 52-week high
+Quantpedia (free list),Momentum Factor and Style Rotation Effect,equities,Momentum Factor and Style Rotation Effect factor momentum
+Quantpedia (free list),Crude Oil Predicts Equity Returns,equities,Crude Oil Predicts Equity Returns oil predicts equity
+Quantpedia (free list),Trading WTI/BRENT Spread,commodities,Trading WTI/BRENT Spread wti brent spread
+Quantpedia (free list),Option-Expiration Week Effect,equities,Option-Expiration Week Effect option expiration
+Quantpedia (free list),Soccer Clubs' Stocks Arbitrage,equities,Soccer Clubs' Stocks Arbitrage soccer
+Quantpedia (free list),January Barometer,equities,January Barometer january barometer
+Quantpedia (free list),January Effect in Stocks,equities,January Effect in Stocks january
+Quantpedia (free list),Time Series Momentum Effect,multi,Time Series Momentum Effect time series momentum
+Quantpedia (free list),Momentum Factor Combined with Asset Growth Effect,equities,Momentum Factor Combined with Asset Growth Effect momentum asset growth
+Quantpedia (free list),12 Month Cycle in Cross-Section of Stocks Returns,equities,12 Month Cycle in Cross-Section of Stocks Returns seasonality same month
+Quantpedia (free list),Dollar Carry Trade,fx,Dollar Carry Trade dollar carry
+Quantpedia (free list),Investment Factor,equities,Investment Factor investment
+Quantpedia (free list),Residual Momentum Factor,equities,Residual Momentum Factor residual momentum
+Quantpedia (free list),Ramadan Effect,equities,Ramadan Effect ramadan
+Quantpedia (free list),Trend-following Effect in Stocks,equities,Trend-following Effect in Stocks trend-following stocks
+Quantpedia (free list),Momentum Factor Effect in REITs,reits,Momentum Factor Effect in REITs momentum reit
+Quantpedia (free list),Momentum and Reversal Combined with Volatility Effect in Stocks,equities,Momentum and Reversal Combined with Volatility Effect in Stocks momentum reversal volatility
+Quantpedia (free list),Momentum Effect in Stocks in Small Portfolios,equities,Momentum Effect in Stocks in Small Portfolios momentum
+Quantpedia (free list),Exploiting Term Structure of VIX Futures,volatility,Exploiting Term Structure of VIX Futures vix term structure
+Quantpedia (free list),ROA Effect within Stocks,equities,ROA Effect within Stocks roa profitability
+Quantpedia (free list),Value Factor - CAPE Effect within Countries,equities,Value Factor - CAPE Effect within Countries cape country
+Quantpedia (free list),Earnings Quality Factor,equities,Earnings Quality Factor earnings quality
+Quantpedia (free list),Dispersion Trading,volatility,Dispersion Trading dispersion options
+Quantpedia (free list),Reversal in Post-Earnings Announcement Drift,equities,Reversal in Post-Earnings Announcement Drift earnings announcement drift reversal
+Quantpedia (free list),Earnings Announcements Combined with Stock Repurchases,equities,Earnings Announcements Combined with Stock Repurchases earnings announcement buyback
+Quantpedia (free list),Skewness Effect in Commodities,commodities,Skewness Effect in Commodities skewness
+Quantpedia (free list),Consistent Momentum Strategy,equities,Consistent Momentum Strategy momentum
+Quantpedia (free list),Reversal During Earnings-Announcements,equities,Reversal During Earnings-Announcements earnings announcement reversal
+Quantpedia (free list),Combining Fundamental FSCORE and Equity Short-Term Reversals,equities,Combining Fundamental FSCORE and Equity Short-Term Reversals f-score reversal
+Quantpedia (free list),Payday Anomaly,equities,Payday Anomaly payday
+Quantpedia (free list),ESG Level Factor Investing Strategy,equities,ESG Level Factor Investing Strategy esg
+Quantpedia (free list),ESG Factor Momentum Strategy,equities,ESG Factor Momentum Strategy esg momentum
+Quantpedia (free list),"ESG, Price Momentum and Stochastic Optimization",equities,"ESG, Price Momentum and Stochastic Optimization esg momentum"
+Quantpedia (free list),The Positive Similarity of Company Filings and Stock Returns,equities,The Positive Similarity of Company Filings and Stock Returns filing similarity text
+Quantpedia (free list),Combining Smart Factors Momentum and Market Portfolio,equities,Combining Smart Factors Momentum and Market Portfolio factor momentum
+Quantpedia (free list),Market Sentiment and an Overnight Anomaly,equities,Market Sentiment and an Overnight Anomaly overnight sentiment
+Quantpedia (free list),How to Use Lexical Density of Company Filings,equities,How to Use Lexical Density of Company Filings filing text lexical
+Quantpedia (free list),R&D Expenditures and Stock Returns,equities,R&D Expenditures and Stock Returns r&d
+Quantpedia (free list),Return Asymmetry Effect in Commodity Futures,commodities,Return Asymmetry Effect in Commodity Futures asymmetry skewness
+Quantpedia (free list),Rebalancing Premium in Cryptocurrencies,crypto,Rebalancing Premium in Cryptocurrencies rebalancing
+Quantpedia (free list),Synthetic Lending Rates Predict Subsequent Market Return,equities,Synthetic Lending Rates Predict Subsequent Market Return lending rates short selling
+Quantpedia (free list),Overnight Seasonality in Bitcoin,crypto,Overnight Seasonality in Bitcoin overnight seasonality
+Kakushadze & Serur 151 (ch. Options),Covered call,Options,Options Covered call
+Kakushadze & Serur 151 (ch. Options),Covered put,Options,Options Covered put
+Kakushadze & Serur 151 (ch. Options),Protective put,Options,Options Protective put
+Kakushadze & Serur 151 (ch. Options),Protective call,Options,Options Protective call
+Kakushadze & Serur 151 (ch. Options),Bull call spread,Options,Options Bull call spread
+Kakushadze & Serur 151 (ch. Options),Bull put spread,Options,Options Bull put spread
+Kakushadze & Serur 151 (ch. Options),Bear call spread,Options,Options Bear call spread
+Kakushadze & Serur 151 (ch. Options),Bear put spread,Options,Options Bear put spread
+Kakushadze & Serur 151 (ch. Options),Long synthetic forward,Options,Options Long synthetic forward
+Kakushadze & Serur 151 (ch. Options),Short synthetic forward,Options,Options Short synthetic forward
+Kakushadze & Serur 151 (ch. Options),Long combo,Options,Options Long combo
+Kakushadze & Serur 151 (ch. Options),Short combo,Options,Options Short combo
+Kakushadze & Serur 151 (ch. Options),Bull call ladder,Options,Options Bull call ladder
+Kakushadze & Serur 151 (ch. Options),Bull put ladder,Options,Options Bull put ladder
+Kakushadze & Serur 151 (ch. Options),Bear call ladder,Options,Options Bear call ladder
+Kakushadze & Serur 151 (ch. Options),Bear put ladder,Options,Options Bear put ladder
+Kakushadze & Serur 151 (ch. Options),Calendar call spread,Options,Options Calendar call spread
+Kakushadze & Serur 151 (ch. Options),Calendar put spread,Options,Options Calendar put spread
+Kakushadze & Serur 151 (ch. Options),Diagonal call spread,Options,Options Diagonal call spread
+Kakushadze & Serur 151 (ch. Options),Diagonal put spread,Options,Options Diagonal put spread
+Kakushadze & Serur 151 (ch. Options),Long straddle,Options,Options Long straddle
+Kakushadze & Serur 151 (ch. Options),Long strangle,Options,Options Long strangle
+Kakushadze & Serur 151 (ch. Options),Long guts,Options,Options Long guts
+Kakushadze & Serur 151 (ch. Options),Short straddle,Options,Options Short straddle
+Kakushadze & Serur 151 (ch. Options),Short strangle,Options,Options Short strangle
+Kakushadze & Serur 151 (ch. Options),Short guts,Options,Options Short guts
+Kakushadze & Serur 151 (ch. Options),Long call synthetic straddle,Options,Options Long call synthetic straddle
+Kakushadze & Serur 151 (ch. Options),Long put synthetic straddle,Options,Options Long put synthetic straddle
+Kakushadze & Serur 151 (ch. Options),Short call synthetic straddle,Options,Options Short call synthetic straddle
+Kakushadze & Serur 151 (ch. Options),Short put synthetic straddle,Options,Options Short put synthetic straddle
+Kakushadze & Serur 151 (ch. Options),Covered short straddle,Options,Options Covered short straddle
+Kakushadze & Serur 151 (ch. Options),Covered short strangle,Options,Options Covered short strangle
+Kakushadze & Serur 151 (ch. Options),Strap,Options,Options Strap
+Kakushadze & Serur 151 (ch. Options),Strip,Options,Options Strip
+Kakushadze & Serur 151 (ch. Options),Call ratio backspread,Options,Options Call ratio backspread
+Kakushadze & Serur 151 (ch. Options),Put ratio backspread,Options,Options Put ratio backspread
+Kakushadze & Serur 151 (ch. Options),Ratio call spread,Options,Options Ratio call spread
+Kakushadze & Serur 151 (ch. Options),Ratio put spread,Options,Options Ratio put spread
+Kakushadze & Serur 151 (ch. Options),Long call butterfly,Options,Options Long call butterfly
+Kakushadze & Serur 151 (ch. Options),Modified call butterfly,Options,Options Modified call butterfly
+Kakushadze & Serur 151 (ch. Options),Long put butterfly,Options,Options Long put butterfly
+Kakushadze & Serur 151 (ch. Options),Modified put butterfly,Options,Options Modified put butterfly
+Kakushadze & Serur 151 (ch. Options),Short call butterfly,Options,Options Short call butterfly
+Kakushadze & Serur 151 (ch. Options),Short put butterfly,Options,Options Short put butterfly
+Kakushadze & Serur 151 (ch. Options),Long iron butterfly,Options,Options Long iron butterfly
+Kakushadze & Serur 151 (ch. Options),Short iron butterfly,Options,Options Short iron butterfly
+Kakushadze & Serur 151 (ch. Options),Long call condor,Options,Options Long call condor
+Kakushadze & Serur 151 (ch. Options),Long put condor,Options,Options Long put condor
+Kakushadze & Serur 151 (ch. Options),Short call condor,Options,Options Short call condor
+Kakushadze & Serur 151 (ch. Options),Short put condor,Options,Options Short put condor
+Kakushadze & Serur 151 (ch. Options),Long iron condor,Options,Options Long iron condor
+Kakushadze & Serur 151 (ch. Options),Short iron condor,Options,Options Short iron condor
+Kakushadze & Serur 151 (ch. Options),Long box,Options,Options Long box
+Kakushadze & Serur 151 (ch. Options),Collar,Options,Options Collar
+Kakushadze & Serur 151 (ch. Options),Bullish short seagull spread,Options,Options Bullish short seagull spread
+Kakushadze & Serur 151 (ch. Options),Bearish long seagull spread,Options,Options Bearish long seagull spread
+Kakushadze & Serur 151 (ch. Options),Bearish short seagull spread,Options,Options Bearish short seagull spread
+Kakushadze & Serur 151 (ch. Options),Bullish long seagull spread,Options,Options Bullish long seagull spread
+Kakushadze & Serur 151 (ch. Stocks),Price-momentum,Stocks,Stocks Price-momentum
+Kakushadze & Serur 151 (ch. Stocks),Earnings-momentum,Stocks,Stocks Earnings-momentum
+Kakushadze & Serur 151 (ch. Stocks),Value,Stocks,Stocks Value
+Kakushadze & Serur 151 (ch. Stocks),Low-volatility anomaly,Stocks,Stocks Low-volatility anomaly
+Kakushadze & Serur 151 (ch. Stocks),Implied volatility,Stocks,Stocks Implied volatility
+Kakushadze & Serur 151 (ch. Stocks),Multifactor portfolio,Stocks,Stocks Multifactor portfolio
+Kakushadze & Serur 151 (ch. Stocks),Residual momentum,Stocks,Stocks Residual momentum
+Kakushadze & Serur 151 (ch. Stocks),Pairs trading,Stocks,Stocks Pairs trading
+Kakushadze & Serur 151 (ch. Stocks),Mean-reversion single cluster,Stocks,Stocks Mean-reversion single cluster
+Kakushadze & Serur 151 (ch. Stocks),Mean-reversion multiple clusters,Stocks,Stocks Mean-reversion multiple clusters
+Kakushadze & Serur 151 (ch. Stocks),Mean-reversion weighted regression,Stocks,Stocks Mean-reversion weighted regression
+Kakushadze & Serur 151 (ch. Stocks),Single moving average,Stocks,Stocks Single moving average
+Kakushadze & Serur 151 (ch. Stocks),Two moving averages,Stocks,Stocks Two moving averages
+Kakushadze & Serur 151 (ch. Stocks),Three moving averages,Stocks,Stocks Three moving averages
+Kakushadze & Serur 151 (ch. Stocks),Support and resistance,Stocks,Stocks Support and resistance
+Kakushadze & Serur 151 (ch. Stocks),Channel,Stocks,Stocks Channel
+Kakushadze & Serur 151 (ch. Stocks),Event-driven M&A,Stocks,Stocks Event-driven M&A
+Kakushadze & Serur 151 (ch. Stocks),Machine learning single-stock KNN,Stocks,Stocks Machine learning single-stock KNN
+Kakushadze & Serur 151 (ch. Stocks),Statistical arbitrage optimization,Stocks,Stocks Statistical arbitrage optimization
+Kakushadze & Serur 151 (ch. Stocks),Dollar-neutrality,Stocks,Stocks Dollar-neutrality
+Kakushadze & Serur 151 (ch. Stocks),Market-making,Stocks,Stocks Market-making
+Kakushadze & Serur 151 (ch. Stocks),Alpha combos,Stocks,Stocks Alpha combos
+Kakushadze & Serur 151 (ch. ETFs),Sector momentum rotation,ETFs,ETFs Sector momentum rotation
+Kakushadze & Serur 151 (ch. ETFs),Sector momentum rotation with MA filter,ETFs,ETFs Sector momentum rotation with MA filter
+Kakushadze & Serur 151 (ch. ETFs),Dual-momentum sector rotation,ETFs,ETFs Dual-momentum sector rotation
+Kakushadze & Serur 151 (ch. ETFs),Alpha rotation,ETFs,ETFs Alpha rotation
+Kakushadze & Serur 151 (ch. ETFs),R-squared,ETFs,ETFs R-squared
+Kakushadze & Serur 151 (ch. ETFs),Mean-reversion ETFs,ETFs,ETFs Mean-reversion ETFs
+Kakushadze & Serur 151 (ch. ETFs),Leveraged ETFs,ETFs,ETFs Leveraged ETFs
+Kakushadze & Serur 151 (ch. ETFs),Multi-asset trend following,ETFs,ETFs Multi-asset trend following
+Kakushadze & Serur 151 (ch. Fixed Income),Bullets,Fixed Income,Fixed Income Bullets
+Kakushadze & Serur 151 (ch. Fixed Income),Barbells,Fixed Income,Fixed Income Barbells
+Kakushadze & Serur 151 (ch. Fixed Income),Ladders,Fixed Income,Fixed Income Ladders
+Kakushadze & Serur 151 (ch. Fixed Income),Bond immunization,Fixed Income,Fixed Income Bond immunization
+Kakushadze & Serur 151 (ch. Fixed Income),Dollar-duration-neutral butterfly,Fixed Income,Fixed Income Dollar-duration-neutral butterfly
+Kakushadze & Serur 151 (ch. Fixed Income),Fifty-fifty butterfly,Fixed Income,Fixed Income Fifty-fifty butterfly
+Kakushadze & Serur 151 (ch. Fixed Income),Regression-weighted butterfly,Fixed Income,Fixed Income Regression-weighted butterfly
+Kakushadze & Serur 151 (ch. Fixed Income),Maturity-weighted butterfly,Fixed Income,Fixed Income Maturity-weighted butterfly
+Kakushadze & Serur 151 (ch. Fixed Income),Low-risk factor bonds,Fixed Income,Fixed Income Low-risk factor bonds
+Kakushadze & Serur 151 (ch. Fixed Income),Value factor bonds,Fixed Income,Fixed Income Value factor bonds
+Kakushadze & Serur 151 (ch. Fixed Income),Carry factor bonds,Fixed Income,Fixed Income Carry factor bonds
+Kakushadze & Serur 151 (ch. Fixed Income),Rolling down the yield curve,Fixed Income,Fixed Income Rolling down the yield curve
+Kakushadze & Serur 151 (ch. Fixed Income),Yield curve spread flatteners and steepeners,Fixed Income,Fixed Income Yield curve spread flatteners and steepeners
+Kakushadze & Serur 151 (ch. Fixed Income),CDS basis arbitrage,Fixed Income,Fixed Income CDS basis arbitrage
+Kakushadze & Serur 151 (ch. Fixed Income),Swap-spread arbitrage,Fixed Income,Fixed Income Swap-spread arbitrage
+Kakushadze & Serur 151 (ch. Indexes),Cash-and-carry arbitrage,Indexes,Indexes Cash-and-carry arbitrage
+Kakushadze & Serur 151 (ch. Indexes),Dispersion trading in equity indexes,Indexes,Indexes Dispersion trading in equity indexes
+Kakushadze & Serur 151 (ch. Indexes),Dispersion trading subset portfolio,Indexes,Indexes Dispersion trading subset portfolio
+Kakushadze & Serur 151 (ch. Indexes),Intraday arbitrage between index ETFs,Indexes,Indexes Intraday arbitrage between index ETFs
+Kakushadze & Serur 151 (ch. Indexes),Index volatility targeting with risk-free asset,Indexes,Indexes Index volatility targeting with risk-free asset
+Kakushadze & Serur 151 (ch. Volatility),VIX futures basis trading,Volatility,Volatility VIX futures basis trading
+Kakushadze & Serur 151 (ch. Volatility),Volatility carry with two ETNs,Volatility,Volatility Volatility carry with two ETNs
+Kakushadze & Serur 151 (ch. Volatility),Hedging short VXX with VIX futures,Volatility,Volatility Hedging short VXX with VIX futures
+Kakushadze & Serur 151 (ch. Volatility),Volatility risk premium,Volatility,Volatility Volatility risk premium
+Kakushadze & Serur 151 (ch. Volatility),Volatility risk premium with Gamma hedging,Volatility,Volatility Volatility risk premium with Gamma hedging
+Kakushadze & Serur 151 (ch. Volatility),Volatility skew long risk reversal,Volatility,Volatility Volatility skew long risk reversal
+Kakushadze & Serur 151 (ch. Volatility),Volatility trading with variance swaps,Volatility,Volatility Volatility trading with variance swaps
+Kakushadze & Serur 151 (ch. Foreign Exchange),Moving averages with HP filter FX,Foreign Exchange,Foreign Exchange Moving averages with HP filter FX
+Kakushadze & Serur 151 (ch. Foreign Exchange),Carry trade,Foreign Exchange,Foreign Exchange Carry trade
+Kakushadze & Serur 151 (ch. Foreign Exchange),High-minus-low carry,Foreign Exchange,Foreign Exchange High-minus-low carry
+Kakushadze & Serur 151 (ch. Foreign Exchange),Dollar carry trade,Foreign Exchange,Foreign Exchange Dollar carry trade
+Kakushadze & Serur 151 (ch. Foreign Exchange),Momentum and carry combo FX,Foreign Exchange,Foreign Exchange Momentum and carry combo FX
+Kakushadze & Serur 151 (ch. Foreign Exchange),FX triangular arbitrage,Foreign Exchange,Foreign Exchange FX triangular arbitrage
+Kakushadze & Serur 151 (ch. Commodities),Roll yields,Commodities,Commodities Roll yields
+Kakushadze & Serur 151 (ch. Commodities),Trading based on hedging pressure,Commodities,Commodities Trading based on hedging pressure
+Kakushadze & Serur 151 (ch. Commodities),Portfolio diversification with commodities,Commodities,Commodities Portfolio diversification with commodities
+Kakushadze & Serur 151 (ch. Commodities),Value commodities,Commodities,Commodities Value commodities
+Kakushadze & Serur 151 (ch. Commodities),Skewness premium commodities,Commodities,Commodities Skewness premium commodities
+Kakushadze & Serur 151 (ch. Commodities),Trading with pricing models commodities,Commodities,Commodities Trading with pricing models commodities
+Kakushadze & Serur 151 (ch. Futures),Hedging risk with futures,Futures,Futures Hedging risk with futures
+Kakushadze & Serur 151 (ch. Futures),Cross-hedging,Futures,Futures Cross-hedging
+Kakushadze & Serur 151 (ch. Futures),Interest rate risk hedging,Futures,Futures Interest rate risk hedging
+Kakushadze & Serur 151 (ch. Futures),Calendar spread futures,Futures,Futures Calendar spread futures
+Kakushadze & Serur 151 (ch. Futures),Contrarian trading mean-reversion futures,Futures,Futures Contrarian trading mean-reversion futures
+Kakushadze & Serur 151 (ch. Futures),Contrarian trading market activity futures,Futures,Futures Contrarian trading market activity futures
+Kakushadze & Serur 151 (ch. Futures),Trend following momentum futures,Futures,Futures Trend following momentum futures
+Kakushadze & Serur 151 (ch. Structured Assets),Carry equity tranche index hedging,Structured Assets,Structured Assets Carry equity tranche index hedging
+Kakushadze & Serur 151 (ch. Structured Assets),Carry senior mezzanine index hedging,Structured Assets,Structured Assets Carry senior mezzanine index hedging
+Kakushadze & Serur 151 (ch. Structured Assets),Carry tranche hedging,Structured Assets,Structured Assets Carry tranche hedging
+Kakushadze & Serur 151 (ch. Structured Assets),Carry CDS hedging,Structured Assets,Structured Assets Carry CDS hedging
+Kakushadze & Serur 151 (ch. Structured Assets),CDOs curve trades,Structured Assets,Structured Assets CDOs curve trades
+Kakushadze & Serur 151 (ch. Structured Assets),Mortgage-backed security trading,Structured Assets,Structured Assets Mortgage-backed security trading
+Kakushadze & Serur 151 (ch. Convertibles),Convertible arbitrage,Convertibles,Convertibles Convertible arbitrage
+Kakushadze & Serur 151 (ch. Convertibles),Convertible option-adjusted spread,Convertibles,Convertibles Convertible option-adjusted spread
+Kakushadze & Serur 151 (ch. Tax Arbitrage),Municipal bond tax arbitrage,Tax Arbitrage,Tax Arbitrage Municipal bond tax arbitrage
+Kakushadze & Serur 151 (ch. Tax Arbitrage),Cross-border tax arbitrage,Tax Arbitrage,Tax Arbitrage Cross-border tax arbitrage
+Kakushadze & Serur 151 (ch. Tax Arbitrage),Cross-border tax arbitrage with options,Tax Arbitrage,Tax Arbitrage Cross-border tax arbitrage with options
+Kakushadze & Serur 151 (ch. Miscellaneous Assets),Inflation hedging inflation swaps,Miscellaneous Assets,Miscellaneous Assets Inflation hedging inflation swaps
+Kakushadze & Serur 151 (ch. Miscellaneous Assets),TIPS-Treasury arbitrage,Miscellaneous Assets,Miscellaneous Assets TIPS-Treasury arbitrage
+Kakushadze & Serur 151 (ch. Miscellaneous Assets),Weather risk demand hedging,Miscellaneous Assets,Miscellaneous Assets Weather risk demand hedging
+Kakushadze & Serur 151 (ch. Miscellaneous Assets),Energy spark spread,Miscellaneous Assets,Miscellaneous Assets Energy spark spread
+Kakushadze & Serur 151 (ch. Distressed Assets),Buying and holding distressed debt,Distressed Assets,Distressed Assets Buying and holding distressed debt
+Kakushadze & Serur 151 (ch. Distressed Assets),Active distressed investing,Distressed Assets,Distressed Assets Active distressed investing
+Kakushadze & Serur 151 (ch. Distressed Assets),Planning a reorganization,Distressed Assets,Distressed Assets Planning a reorganization
+Kakushadze & Serur 151 (ch. Distressed Assets),Buying outstanding debt,Distressed Assets,Distressed Assets Buying outstanding debt
+Kakushadze & Serur 151 (ch. Distressed Assets),Loan-to-own,Distressed Assets,Distressed Assets Loan-to-own
+Kakushadze & Serur 151 (ch. Distressed Assets),Distress risk puzzle,Distressed Assets,Distressed Assets Distress risk puzzle
+Kakushadze & Serur 151 (ch. Distressed Assets),Distress risk puzzle risk management,Distressed Assets,Distressed Assets Distress risk puzzle risk management
+Kakushadze & Serur 151 (ch. Real Estate),Mixed-asset diversification with real estate,Real Estate,Real Estate Mixed-asset diversification with real estate
+Kakushadze & Serur 151 (ch. Real Estate),Intra-asset diversification within real estate,Real Estate,Real Estate Intra-asset diversification within real estate
+Kakushadze & Serur 151 (ch. Real Estate),Property type diversification,Real Estate,Real Estate Property type diversification
+Kakushadze & Serur 151 (ch. Real Estate),Economic diversification real estate,Real Estate,Real Estate Economic diversification real estate
+Kakushadze & Serur 151 (ch. Real Estate),Property type and geographic diversification,Real Estate,Real Estate Property type and geographic diversification
+Kakushadze & Serur 151 (ch. Real Estate),Real estate momentum regional,Real Estate,Real Estate Real estate momentum regional
+Kakushadze & Serur 151 (ch. Real Estate),Inflation hedging with real estate,Real Estate,Real Estate Inflation hedging with real estate
+Kakushadze & Serur 151 (ch. Real Estate),Fix-and-flip,Real Estate,Real Estate Fix-and-flip
+Kakushadze & Serur 151 (ch. Cash),Money laundering,Cash,Cash Money laundering
+Kakushadze & Serur 151 (ch. Cash),Liquidity management,Cash,Cash Liquidity management
+Kakushadze & Serur 151 (ch. Cash),Repurchase agreement repo,Cash,Cash Repurchase agreement repo
+Kakushadze & Serur 151 (ch. Cash),Pawnbroking,Cash,Cash Pawnbroking
+Kakushadze & Serur 151 (ch. Cash),Loan sharking,Cash,Cash Loan sharking
+Kakushadze & Serur 151 (ch. Cryptocurrencies),Crypto artificial neural network,Cryptocurrencies,Cryptocurrencies Crypto artificial neural network
+Kakushadze & Serur 151 (ch. Cryptocurrencies),Crypto sentiment analysis naive Bayes,Cryptocurrencies,Cryptocurrencies Crypto sentiment analysis naive Bayes
+Kakushadze & Serur 151 (ch. Global Macro),Fundamental macro momentum,Global Macro,Global Macro Fundamental macro momentum
+Kakushadze & Serur 151 (ch. Global Macro),Global macro inflation hedge,Global Macro,Global Macro Global macro inflation hedge
+Kakushadze & Serur 151 (ch. Global Macro),Global fixed-income strategy,Global Macro,Global Macro Global fixed-income strategy
+Kakushadze & Serur 151 (ch. Global Macro),Trading on economic announcements,Global Macro,Global Macro Trading on economic announcements
+Goyal-Welch 2008 predictors,Dividend-price ratio (dp),index timing,market timing equity premium predictor Dividend-price ratio (dp)
+Goyal-Welch 2008 predictors,Dividend yield (dy),index timing,market timing equity premium predictor Dividend yield (dy)
+Goyal-Welch 2008 predictors,Earnings-price ratio (ep),index timing,market timing equity premium predictor Earnings-price ratio (ep)
+Goyal-Welch 2008 predictors,Dividend payout ratio (de),index timing,market timing equity premium predictor Dividend payout ratio (de)
+Goyal-Welch 2008 predictors,Stock variance (svar),index timing,market timing equity premium predictor Stock variance (svar)
+Goyal-Welch 2008 predictors,Cross-sectional beta premium (csp),index timing,market timing equity premium predictor Cross-sectional beta premium (csp)
+Goyal-Welch 2008 predictors,Book-to-market (bm),index timing,market timing equity premium predictor Book-to-market (bm)
+Goyal-Welch 2008 predictors,Net equity expansion (ntis),index timing,market timing equity premium predictor Net equity expansion (ntis)
+Goyal-Welch 2008 predictors,Percent equity issuing (eqis),index timing,market timing equity premium predictor Percent equity issuing (eqis)
+Goyal-Welch 2008 predictors,Treasury bill rate (tbl),index timing,market timing equity premium predictor Treasury bill rate (tbl)
+Goyal-Welch 2008 predictors,Long-term yield (lty),index timing,market timing equity premium predictor Long-term yield (lty)
+Goyal-Welch 2008 predictors,Long-term return (ltr),index timing,market timing equity premium predictor Long-term return (ltr)
+Goyal-Welch 2008 predictors,Term spread (tms),index timing,market timing equity premium predictor Term spread (tms)
+Goyal-Welch 2008 predictors,Default yield spread (dfy),index timing,market timing equity premium predictor Default yield spread (dfy)
+Goyal-Welch 2008 predictors,Default return spread (dfr),index timing,market timing equity premium predictor Default return spread (dfr)
+Goyal-Welch 2008 predictors,Inflation (infl),index timing,market timing equity premium predictor Inflation (infl)
+Goyal-Welch 2008 predictors,Investment-capital ratio (ik),index timing,market timing equity premium predictor Investment-capital ratio (ik)
+Goyal-Welch 2008 predictors,Consumption-wealth-income ratio (cay),index timing,market timing equity premium predictor Consumption-wealth-income ratio (cay)
